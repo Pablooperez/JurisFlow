@@ -1,0 +1,25 @@
+provincia,area,var,origen,order,seasonal_order,aic,converged,fallback,avisos,segundos
+03,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-63.75574854173183,True,False,,0.12717357400015317
+03,civil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-95.86927664289554,True,False,"(0, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.20916903600004844
+03,contencioso,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-13.40956909874739,True,False,,0.12544282499993642
+03,contencioso,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-18.036234637277673,True,False,,0.22127179999984037
+03,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-29.283830848664017,True,False,,0.11808809299986933
+03,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-39.373755680641636,True,False,,0.1534931940000206
+03,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-80.07612421092782,True,False,,0.15263387499999226
+03,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-46.07142217676981,True,False,,0.20949721800002408
+12,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-49.03839110516737,True,False,,0.14252755699999398
+12,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-85.8198679830527,True,False,,0.15245840699981272
+12,contencioso,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-4.258393888976764,True,False,,0.14228574300000218
+12,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",30.919187709975432,True,False,,0.16693003800014594
+12,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",8.549781768116206,True,False,,0.14347330000009606
+12,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",46.50416766140014,True,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.19574106699997174
+12,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-35.91160037386756,True,False,,0.14501787600011085
+12,social,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-59.46972779992926,True,False,,0.19734687699997266
+46,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-63.797661168951365,True,False,"(0, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.159483426999941
+46,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-93.21709365640834,True,False,,0.16487852399995973
+46,contencioso,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-27.984130127611735,True,False,,0.09418785599996227
+46,contencioso,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-43.236043081867756,True,False,"(1, 0, 0)(0, 1, 1, 4): 1 avisos de convergencia",0.1959584740000082
+46,mercantil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-38.828209411669214,True,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.1774615269998776
+46,mercantil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-27.697801608929836,True,False,,0.17646189099991716
+46,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-84.84619133238714,True,False,"(1, 0, 0)(0, 1, 0, 4): 1 avisos de convergencia",0.1679023409999445
+46,social,resueltos,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",-73.2264551968031,True,False,,0.12354957799993826

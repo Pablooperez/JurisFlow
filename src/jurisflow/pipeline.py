@@ -1,199 +1,343 @@
-"""Ejecuta todo el flujo: ETL → backtest → selección → previsión → artefactos.
+"""Ejecuta todo el flujo y publica una versión coherente de resultados.
 
-    python -m jurisflow.pipeline
+    python -m jurisflow.pipeline [--fecha-emision AAAA-MM-DD]
 
-Escribe en models/ los CSV que lee la app y en docs/resultados.md el informe.
+1. ETL validado y disponibilidad a la fecha de emisión.
+2. Backtest de flujos (h = 1…4), selección por objetivo, ablación EPA/reforma.
+3. Pendencia: balance con variantes de ajuste, modelo directo, persistencia, combinación.
+4. Radar (umbral ajustado en validación), ETA evaluado, incertidumbre por trayectorias.
+5. Previsión desde el último dato publicado, con explicación de cada componente.
+Todo se escribe en models/runs/<run_id>/ y solo al terminar se copia a models/ junto con
+run_manifest.json (hashes de entradas y salidas). La app se niega a mezclar versiones.
 """
 from __future__ import annotations
 
+import argparse
+import hashlib
 import json
-import warnings
-from datetime import date
+import platform
+import shutil
+import time
+from datetime import date, datetime
+from importlib.metadata import version
 
 import numpy as np
 import pandas as pd
+from sklearn.linear_model import LogisticRegression
+from sklearn.impute import SimpleImputer
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
 
 from . import data as D
 from . import models as M
 from . import radar as R
-from .indicators import add_indicators
+from . import stock as S
+from . import trayectorias as T
+from .indicators import add_indicators, meses_equivalentes
 
-warnings.filterwarnings("ignore")
 OUT = D.ROOT / "models"
 DOCS = D.ROOT / "docs"
-CANDIDATOS = ["Seasonal Naive", "Ridge (judicial)", "Ridge (judicial + EPA)", "HGB (judicial + EPA)", "SARIMA", M.ENSEMBLE]
+lab = lambda q: str(q).replace("Q", "T")  # noqa: E731
 
 
-def pend_backtest(preds: pd.DataFrame, panel: pd.DataFrame, modelo: str) -> pd.DataFrame:
-    """Evalúa la pendencia encadenando el balance con ingresos y resoluciones previstos."""
-    d = preds[preds["modelo"] == modelo]
-    wide = d.pivot_table(index=["provincia", "area", "origen", "h"], columns="var", values="y_pred").reset_index()
-    stock = panel.set_index(["provincia", "area", "q"])["pend_fin"]
+def sha256(path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def estado_periodo(q: pd.Period, fecha: pd.Timestamp) -> str:
+    if q.end_time < fecha:
+        return "terminado sin publicar (nowcast)"
+    if q.start_time <= fecha:
+        return "en curso"
+    return "futuro"
+
+
+# ── Radar: evaluación ─────────────────────────────────────────────────────────
+def radar_table(flow_sel: pd.DataFrame) -> pd.DataFrame:
+    """Ingresos acumulados t+1…t+h (previstos, reales y referencia del año anterior)."""
+    d = flow_sel[flow_sel["var"] == "ingresados"].sort_values("h")
     rows = []
-    for (p, a, o), g in wide.groupby(["provincia", "area", "origen"]):
+    for (p, a, o), g in d.groupby(["provincia", "area", "origen"]):
         g = g.set_index("h")
-        if not {1, 2}.issubset(g.index) or g[["ingresados", "resueltos"]].isna().any().any():
-            continue
-        p0 = stock.get((p, a, o), np.nan)
-        if np.isnan(p0):
-            continue
-        path = R.balance_pendencia(p0, g.loc[[1, 2], "ingresados"], g.loc[[1, 2], "resueltos"])
-        for h, val in zip((1, 2), path):
-            real = stock.get((p, a, o + h), np.nan)
-            if not np.isnan(real):
-                rows.append({"provincia": p, "area": a, "origen": o, "h": h, "objetivo_q": o + h,
-                             "pend_real": real, "pend_pred": val, "pend_persist": p0, "pend_t": p0})
-    out = pd.DataFrame(rows)
-    out["split"] = out["objetivo_q"].map(M.split_label)
-    return out
+        acc_p = acc_t = acc_r = 0.0
+        for h in M.HORIZONS:
+            if h not in g.index:
+                break
+            acc_p += g.at[h, "y_pred"]
+            acc_t += g.at[h, "y_true"]
+            acc_r += g.at[h, "sn"]
+            rows.append({"provincia": p, "area": a, "origen": o, "h": h, "objetivo_q": o + h, "split": g.at[h, "split"],
+                         "pred_acum": acc_p, "real_acum": acc_t, "ref_acum": acc_r})
+    t = pd.DataFrame(rows)
+    t["clase_real"] = R.clasificar(R._ratio(t["real_acum"], t["ref_acum"]), R.UMBRAL_EPISODIO)
+    return t
 
 
-def main() -> dict:
-    OUT.mkdir(exist_ok=True)
-    DOCS.mkdir(exist_ok=True)
-    panel = D.build_panel()
+def radar_evaluation(flow_sel: pd.DataFrame, panel: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame, dict]:
+    t = radar_table(flow_sel)
+    t["r_pred"] = R._ratio(t["pred_acum"], t["ref_acum"])
+    # Errores del acumulado en validación → rango para «Incierto»
+    t["lerr"] = M._log(t["real_acum"]) - M._log(t["pred_acum"])
+    qerr = t[t["split"] == "validacion"].groupby("h")["lerr"].quantile([0.1, 0.9]).unstack()
+    t["lo"] = M._unlog(M._log(t["pred_acum"]) + t["h"].map(qerr[0.1]))
+    t["hi"] = M._unlog(M._log(t["pred_acum"]) + t["h"].map(qerr[0.9]))
+    # 1) Clasificación por predicción continua: umbral por h elegido en validación (macro-F1)
+    umbral = {}
+    for h, g in t[t["split"] == "validacion"].groupby("h"):
+        sc = {u: R.macro_f1(g["clase_real"], R.clasificar(g["r_pred"], u)) for u in R.UMBRALES_CANDIDATOS}
+        umbral[h] = max(sc, key=sc.get)
+    t["clase_continua"] = [R.clasificar([r], umbral[h])[0] for r, h in zip(t["r_pred"], t["h"])]
+    t["clase_continua_incierto"] = [R.senal_demanda([p], [rf], umbral[h], [lo], [hi])[0]
+                                    for p, rf, h, lo, hi in zip(t["pred_acum"], t["ref_acum"], t["h"], t["lo"], t["hi"])]
+    # 2) Clasificación directa (logística multinomial) con las variables del modelo
+    t["clase_directa"] = "Sin datos"
+    for h in M.HORIZONS:
+        sup = M.make_supervised(panel, "ingresados", h)
+        cols = M.feature_cols(sup)
+        idx = t["h"] == h
+        sub = t[idx].merge(sup[["provincia", "area", "origen"] + cols], on=["provincia", "area", "origen"], how="left")
+        preds = []
+        for o, g in sub.groupby("origen"):
+            tr = t[(t["h"] == h) & (t["objetivo_q"] <= o)].merge(sup[["provincia", "area", "origen"] + cols], on=["provincia", "area", "origen"])
+            tr = tr[tr["clase_real"] != "Sin datos"]
+            if tr["clase_real"].nunique() < 2:
+                preds.append(pd.Series("Sin datos", index=g.index))
+                continue
+            clf = make_pipeline(SimpleImputer(strategy="median"), StandardScaler(), LogisticRegression(max_iter=2000, C=0.5))
+            clf.fit(tr[cols], tr["clase_real"])
+            preds.append(pd.Series(clf.predict(g[cols]), index=g.index))
+        t.loc[idx, "clase_directa"] = pd.concat(preds).sort_index().to_numpy() if preds else "Sin datos"
+    # Puntuaciones
+    rows, conf = [], []
+    for (sp, h), g in t[t["split"] != "train"].groupby(["split", "h"]):
+        for enfoque, col in [("Continua (umbral ajustado)", "clase_continua"), ("Continua + Incierto", "clase_continua_incierto"),
+                             ("Directa (logística)", "clase_directa"), ("Continua (umbral fijo 5 %)", None)]:
+            pred = R.clasificar(g["r_pred"], 0.05) if col is None else g[col]
+            s = R.direction_scores(g["clase_real"], pred)
+            s["macro_F1"] = R.macro_f1(g["clase_real"], pred)
+            rows.append(s.assign(split=sp, h=h, enfoque=enfoque))
+            c = R.confusion(g["clase_real"], pred).stack().rename("n").reset_index()
+            conf.append(c.assign(split=sp, h=h, enfoque=enfoque))
+    scores = pd.concat(rows, ignore_index=True)
+    val = scores[scores["split"] == "validacion"].groupby("enfoque")["macro_F1"].mean()
+    elegido = val[val.index != "Continua + Incierto"].idxmax()
+    info = {"umbral_por_h": umbral, "enfoque_elegido": elegido, "macroF1_validacion": val.round(3).to_dict(),
+            "cuantiles_error_acumulado": {int(h): [float(qerr.loc[h, 0.1]), float(qerr.loc[h, 0.9])] for h in qerr.index}}
+    return scores, pd.concat(conf, ignore_index=True), info
+
+
+# ── ETA: evaluación ───────────────────────────────────────────────────────────
+def eta_evaluation(stock_sel: pd.DataFrame, flow_sel: pd.DataFrame, panel: pd.DataFrame) -> pd.DataFrame:
+    res = flow_sel[flow_sel["var"] == "resueltos"][["provincia", "area", "origen", "h", "y_pred", "y_true"]]
+    d = stock_sel.merge(res, on=["provincia", "area", "origen", "h"])
+    ind = add_indicators(panel).set_index(["provincia", "area", "q"])["eta_meses"]
+    d["eta_real"] = meses_equivalentes(d["P_true"], d["y_true"])
+    d["eta_pred"] = meses_equivalentes(d["P_pred"], d["y_pred"])
+    d["eta_persist"] = [ind.get((p, a, o), np.nan) for p, a, o in zip(d["provincia"], d["area"], d["origen"])]
+    d["eta_estacional"] = [ind.get((p, a, q - 4), np.nan) for p, a, q in zip(d["provincia"], d["area"], d["objetivo_q"])]
+    rows = []
+    for (sp, h), g in d.groupby(["split", "h"]):
+        for nombre, col in [("Modelo (stock y resoluciones previstos)", "eta_pred"), ("Persistencia del ETA", "eta_persist"),
+                            ("ETA del mismo trimestre del año anterior", "eta_estacional")]:
+            e = (g[col] - g["eta_real"]).abs()
+            rows.append({"split": sp, "h": h, "metodo": nombre, "n": int(e.notna().sum()), "MAE_meses": e.mean()})
+    return pd.DataFrame(rows)
+
+
+# ── Cobertura de intervalos ───────────────────────────────────────────────────
+def coverage_flows(resid: pd.DataFrame, qt: pd.DataFrame) -> pd.DataFrame:
+    d = resid[resid["split"] == "diagnostico"].merge(qt, on=["var", "h", "area"], how="left")
+    d["lo_v"] = M._unlog(M._log(d["y_pred"]) + d["lo"])
+    d["hi_v"] = M._unlog(M._log(d["y_pred"]) + d["hi"])
+    d["dentro"] = (d["y_true"] >= d["lo_v"]) & (d["y_true"] <= d["hi_v"])
+    d["anchura_rel_%"] = 100 * (d["hi_v"] - d["lo_v"]) / d["y_pred"]
+    return d.groupby(["var", "h", "area"]).agg(n=("dentro", "size"), cobertura_80=("dentro", "mean"),
+                                               anchura_media_rel_pct=("anchura_rel_%", "mean")).reset_index()
+
+
+def coverage_stock(flow_sel: pd.DataFrame, panel: pd.DataFrame, vecs: list[dict]) -> pd.DataFrame:
+    d = flow_sel[flow_sel["split"] == "diagnostico"]
+    wide = d.pivot_table(index=["provincia", "area", "origen", "h"], columns="var", values="y_pred")
+    P = panel.set_index(["provincia", "area", "q"])["pend_fin"]
+    rows = []
+    for (p, a, o), g in wide.groupby(level=[0, 1, 2]):
+        hs = [h for h in M.HORIZONS if (p, a, o, h) in g.index]
+        hs = [h for i, h in enumerate(hs) if h == i + 1]
+        if not hs or not np.isfinite(P.get((p, a, o), np.nan)):
+            continue
+        gp = g.loc[[(p, a, o, h) for h in hs]]
+        tr = T.simulate(P[(p, a, o)], gp["ingresados"].to_numpy(), gp["resueltos"].to_numpy(), vecs, a)
+        b = T.bands(tr["stock"])
+        for i, h in enumerate(hs):
+            real = P.get((p, a, o + h), np.nan)
+            if np.isfinite(real):
+                rows.append({"h": h, "area": a, "dentro": b[0, i] <= real <= b[2, i], "anchura_rel_%": 100 * (b[2, i] - b[0, i]) / b[1, i]})
+    r = pd.DataFrame(rows)
+    return r.groupby("h").agg(n=("dentro", "size"), cobertura_80=("dentro", "mean"), anchura_media_rel_pct=("anchura_rel_%", "mean")).reset_index()
+
+
+# ── Principal ─────────────────────────────────────────────────────────────────
+def main(fecha_emision: str | None = None) -> dict:
+    t0 = time.time()
+    fecha = pd.Timestamp(fecha_emision or date.today().isoformat())
+    entradas = sorted((D.RAW).rglob("*.csv"))
+    in_hash = hashlib.sha256("".join(sha256(p) for p in entradas).encode()).hexdigest()
+    run_id = f"{datetime.now():%Y%m%d-%H%M%S}-{in_hash[:8]}"
+    run_dir = OUT / "runs" / run_id
+    run_dir.mkdir(parents=True, exist_ok=True)
+
+    panel = D.build_panel(fecha_emision=fecha)
     D.save_processed(panel)
-    ind = add_indicators(panel)
     last = panel.loc[panel["publicado"], "q"].max()
 
-    preds = M.run_backtests(panel)
-    preds.to_csv(OUT / "backtest_predicciones.csv", index=False)
+    # Flujos
+    sar_log: list = []
+    preds = M.rolling_backtest(panel, specs=[M.SPEC[n] for n in M.CANDIDATOS] + M.ABLATION, sarima_log=sar_log)
+    preds.to_csv(run_dir / "backtest_predicciones.csv", index=False)
+    pd.DataFrame(sar_log).to_csv(run_dir / "sarima_ajustes.csv", index=False)
     met = M.metrics(preds, by=("split", "var", "h", "modelo"))
-    met.to_csv(OUT / "metricas_global.csv", index=False)
-    met_area = M.metrics(preds, by=("split", "area", "var", "h", "modelo"))
-    met_area.to_csv(OUT / "metricas_por_area.csv", index=False)
+    met.to_csv(run_dir / "metricas_global.csv", index=False)
+    M.metrics(preds, by=("split", "area", "var", "h", "modelo")).to_csv(run_dir / "metricas_por_area.csv", index=False)
+    sel = M.select_per_target(preds)
+    sel.to_csv(run_dir / "seleccion_modelos.csv", index=False)
+    flow_sel = preds.merge(sel[["var", "h", "modelo"]], on=["var", "h", "modelo"])
 
-    # Selección SOLO con validación: menor WAPE medio (ingresados+resueltos, h=1,2).
-    val = met[(met["split"] == "validacion") & met["modelo"].isin(CANDIDATOS)]
-    ranking = val.groupby("modelo")["WAPE_%"].mean().sort_values()
-    elegido = ranking.index[0]
-    spec = next((s for s in M.SPECS if s.nombre == elegido), elegido)
+    # Ablación EPA y reforma (mismas claves, mismos periodos)
+    pares = [("Ridge (judicial)", "Ridge (judicial + EPA)"), ("Ridge (judicial)", "Ridge (judicial + EPA retardos 1,2,4)"),
+             ("HGB (judicial)", "HGB (judicial + EPA)"), ("HGB (judicial)", "HGB (judicial + EPA retardos 1,2,4)"),
+             ("Ridge (judicial)", "Ridge (judicial + reforma)")]
+    abl = []
+    p2 = preds.assign(periodo_reforma=np.where(preds["objetivo_q"] >= M.REFORMA_VIGOR, "tras la reforma", "antes de la reforma"))
+    for base, alt in pares:
+        d = p2[p2["modelo"].isin([base, alt])]
+        for keys, g in d.groupby(["split", "periodo_reforma", "area", "var", "h"]):
+            m = M.metrics(g, by=("modelo",)).set_index("modelo")
+            if base in m.index and alt in m.index:
+                abl.append(dict(zip(["split", "periodo_reforma", "area", "var", "h"], keys), base=base, alternativa=alt,
+                                WAPE_base=m.at[base, "WAPE_%"], WAPE_alt=m.at[alt, "WAPE_%"], n=int(m.at[base, "n"]),
+                                mejora_pp=m.at[base, "WAPE_%"] - m.at[alt, "WAPE_%"]))
+    abl = pd.DataFrame(abl)
+    abl.to_csv(run_dir / "ablacion_epa_reforma.csv", index=False)
 
-    qtab = M.residual_quantiles(preds, elegido)
-    qtab.to_csv(OUT / "cuantiles_error.csv", index=False)
-
-    # Cobertura del intervalo 80 % en test
-    tst = preds[(preds["modelo"] == elegido) & (preds["split"] == "test")].merge(qtab, on=["var", "h"])
-    lo = np.exp(M._log(tst["y_pred"]) + tst["lo"]) - M.EPS
-    hi = np.exp(M._log(tst["y_pred"]) + tst["hi"]) - M.EPS
-    cobertura = float(((tst["y_true"] >= lo) & (tst["y_true"] <= hi)).mean())
+    # Balance y ajustes (punto 06)
+    aj = panel[panel["publicado"]][["provincia", "area", "periodo", "pend_ini", "pend_fin", "ajustes", "salto_stock", "cambio_no_explicado"]]
+    aj.to_csv(run_dir / "balance_ajustes.csv", index=False)
 
     # Pendencia
-    pb = pend_backtest(preds, panel, elegido)
-    pb_sn = pend_backtest(preds, panel, "Seasonal Naive")
+    allp, stock_info = S.stock_backtest(flow_sel, panel)
+    allp.to_csv(run_dir / "backtest_pendencia.csv", index=False)
+    pend_met = S.stock_metrics(allp)
+    pend_met.to_csv(run_dir / "metricas_pendencia.csv", index=False)
+    stock_sel_tab = S.select_stock(allp)
+    stock_sel_tab.to_csv(run_dir / "seleccion_pendencia.csv", index=False)
+    stock_sel = allp.merge(stock_sel_tab[["h", "metodo"]], on=["h", "metodo"])
+
+    # Radar
+    rscores, rconf, rinfo = radar_evaluation(flow_sel, panel)
+    rscores.to_csv(run_dir / "senales_demanda.csv", index=False)
+    rconf.to_csv(run_dir / "radar_confusion.csv", index=False)
+    ps = stock_sel.copy()
+    ps["real"] = R.senal_pendencia(ps["P_t"], ps["P_true"])
+    ps["pred"] = R.senal_pendencia(ps["P_t"], ps["P_pred"])
+    pscores = pd.concat([R.direction_scores(g["real"], g["pred"], ("Aumento de presión", "Margen para recuperación")).assign(split=sp, h=h)
+                         for (sp, h), g in ps.groupby(["split", "h"])], ignore_index=True)
+    pscores.to_csv(run_dir / "senales_pendencia.csv", index=False)
+
+    # ETA
+    eta_eval = eta_evaluation(stock_sel, flow_sel, panel)
+    eta_eval.to_csv(run_dir / "metricas_eta.csv", index=False)
+
+    # Incertidumbre
+    resid = M.residual_table(preds, sel)
+    qt = M.quantile_table(resid)
+    qt.to_csv(run_dir / "cuantiles_error.csv", index=False)
+    cov = coverage_flows(resid, qt)
+    cov.to_csv(run_dir / "cobertura_intervalos.csv", index=False)
+    vecs = T.error_vectors(flow_sel, panel)
+    pd.DataFrame([{"area": v["area"], "k": k, **{f"e_ing_h{h}": v["e_ing"][h - 1] for h in M.HORIZONS},
+                   **{f"e_res_h{h}": v["e_res"][h - 1] for h in M.HORIZONS}} for k, v in enumerate(vecs)]).to_csv(run_dir / "trayectorias_errores.csv", index=False)
+    cov_stock = coverage_stock(flow_sel, panel, vecs)
+    cov_stock.to_csv(run_dir / "cobertura_pendencia.csv", index=False)
+
+    # Previsión actual
+    fc, expl, fc_log = M.forecast(panel, sel)
+    fc = fc.merge(qt[["var", "h", "area", "lo", "hi"]], on=["var", "h", "area"], how="left")
+    fc["y_lo"] = M._unlog(M._log(fc["y_pred"]) + fc["lo"])
+    fc["y_hi"] = M._unlog(M._log(fc["y_pred"]) + fc["hi"])
+    fc["estado"] = fc["objetivo_q"].map(lambda q: estado_periodo(q, fecha))
+    fc.drop(columns=["lo", "hi"]).to_csv(run_dir / "prevision_flujos.csv", index=False)
+    expl.to_csv(run_dir / "explicacion_prevision.csv", index=False)
+    pd.DataFrame(fc_log).to_csv(run_dir / "sarima_prevision.csv", index=False)
+    dfc = S.direct_forecast(panel)
     pend_rows = []
-    for name, d, col in [(elegido, pb, "pend_pred"), ("Seasonal Naive (balance)", pb_sn, "pend_pred"), ("Persistencia del stock", pb, "pend_persist")]:
-        for (sp, h), g in d.groupby(["split", "h"]):
-            e = g[col] - g["pend_real"]
-            pend_rows.append({"split": sp, "h": h, "modelo": name, "n": len(g), "MAE": e.abs().mean(),
-                              "RMSE": np.sqrt((e ** 2).mean()), "WAPE_%": 100 * e.abs().sum() / g["pend_real"].sum()})
-    pend_met = pd.DataFrame(pend_rows)
-    pend_met.to_csv(OUT / "metricas_pendencia.csv", index=False)
+    P = panel.set_index(["provincia", "area", "q"])
+    for (p, a), g in fc.groupby(["provincia", "area"]):
+        gi = g[g["var"] == "ingresados"].set_index("h").sort_index()
+        gr = g[g["var"] == "resueltos"].set_index("h").sort_index()
+        p0 = P.at[(p, a, last), "pend_fin"]
+        s = panel[(panel.provincia == p) & (panel.area == a)].sort_values("q")
+        aj_var = stock_info["ajuste_elegido"].iloc[0].split("ajuste ")[1].rstrip(")")
+        adj = [S.ajuste_estimado(s, last, last + h, aj_var) for h in M.HORIZONS]
+        bal, _ = S.balance_path(p0, gi["y_pred"], gr["y_pred"], adj)
+        tr = T.simulate(p0, gi["y_pred"].to_numpy(), gr["y_pred"].to_numpy(), vecs, a)
+        sb, eb = T.bands(tr["stock"]), T.bands(tr["eta"])
+        d = dfc[(dfc.provincia == p) & (dfc.area == a)].set_index("h")
+        for i, h in enumerate(M.HORIZONS):
+            metodo = stock_sel_tab.loc[stock_sel_tab["h"] == h, "metodo"].iloc[0]
+            if metodo.startswith("Balance") or metodo.startswith("Combinación"):
+                central = bal[i]
+            elif metodo.startswith("Directo"):
+                central = d.at[h, "directo"]
+            elif metodo.startswith("Estacionalidad"):
+                central = d.at[h, "estacional"]
+            else:
+                central = p0
+            despl = central - sb[1, i]  # la banda se centra en el método elegido
+            pend_rows.append({"provincia": p, "area": a, "origen": last, "h": h, "objetivo_q": last + h,
+                              "estado": estado_periodo(last + h, fecha), "P_t": p0, "metodo": metodo, "P_pred": central,
+                              "P_balance": bal[i], "P_directo": d.at[h, "directo"], "P_estacional": d.at[h, "estacional"],
+                              "P_lo": max(0.0, sb[0, i] + despl), "P_hi": max(0.0, sb[2, i] + despl),
+                              "eta_pred": float(meses_equivalentes(central, gr.at[h, "y_pred"])),
+                              "eta_lo": eb[0, i], "eta_hi": eb[2, i], "ajuste_previsto": adj[i]})
+    pd.DataFrame(pend_rows).to_csv(run_dir / "prevision_pendencia.csv", index=False)
 
-    # Señales de demanda: ¿acierta el Radar la dirección frente al mismo trimestre del año anterior?
-    ing = preds[(preds["modelo"] == elegido) & (preds["var"] == "ingresados")]
-    sig = []
-    for sp, g in ing.groupby("split"):
-        s = R.direction_scores(R.senal_demanda(g["y_true"], g["sn"]), R.senal_demanda(g["y_pred"], g["sn"]))
-        sig.append(s.assign(split=sp))
-    sig = pd.concat(sig, ignore_index=True)
-    sig.to_csv(OUT / "senales_demanda.csv", index=False)
-
-    # Previsión real desde el último trimestre publicado
-    fc = M.forecast(panel, spec, qtab)
-    fc_sn = M.forecast(panel, next(s for s in M.SPECS if s.nombre == "Seasonal Naive"))
-    fc["modelo"] = elegido
-    fc["sn_pred"] = fc_sn["y_pred"].to_numpy()
-    fc.to_csv(OUT / "prevision.csv", index=False)
-
+    # Metadatos y manifiesto
     meta = {
-        "generado": date.today().isoformat(),
-        "ultimo_trimestre_publicado": str(last).replace("Q", "T"),
+        "run_id": run_id, "generado": datetime.now().isoformat(timespec="seconds"), "fecha_emision": fecha.date().isoformat(),
+        "ultimo_trimestre_publicado": lab(last),
         "fecha_publicacion_ultimo": str(panel.loc[panel["q"] == last, "fecha_informe"].max().date()),
-        "modelo_elegido": elegido,
-        "ranking_validacion_WAPE": ranking.round(2).to_dict(),
-        "cobertura_intervalo_80_test": round(cobertura, 3),
-        "train": f"hasta {str(M.TRAIN_END).replace('Q', 'T')}",
-        "validacion": "2023T1–2024T4",
-        "test": f"2025T1–{str(last).replace('Q', 'T')}",
+        "fecha_publicacion_es_aproximada": True,
+        "horizontes": {f"h{h}": {"trimestre": lab(last + h), "estado": estado_periodo(last + h, fecha),
+                                 "dias_hasta_cierre": int((pd.Timestamp((last + h).end_time).normalize() - fecha).days)} for h in M.HORIZONS},
+        "seleccion_flujos": sel[["var", "h", "modelo"]].assign(h=sel["h"].astype(int)).to_dict("records"),
+        "seleccion_pendencia": stock_sel_tab[["h", "metodo"]].assign(h=stock_sel_tab["h"].astype(int)).to_dict("records"),
+        "ajuste_pendencia": stock_info.iloc[0].to_dict(),
+        "radar": {"enfoque": rinfo["enfoque_elegido"], "umbral_por_h": {int(k): v for k, v in rinfo["umbral_por_h"].items()},
+                  "macroF1_validacion": rinfo["macroF1_validacion"], "cuantiles_error_acumulado": rinfo["cuantiles_error_acumulado"],
+                  "umbral_episodio": R.UMBRAL_EPISODIO, "umbral_presion": R.UMBRAL_PRESION},
+        "train": f"hasta {lab(M.TRAIN_END)}", "validacion": "2023T1–2024T4", "diagnostico": f"2025T1–{lab(last)} (ya inspeccionado en v1)",
+        "sarima": {"ajustes": len(sar_log), "con_orden_descartado_por_convergencia": int(sum("convergencia" in s["avisos"] for s in sar_log)),
+                   "fallback_seasonal_naive": int(sum(s["fallback"] for s in sar_log))},
+        "entorno": {"python": platform.python_version(), "sistema": platform.platform(),
+                    **{p: version(p) for p in ["pandas", "numpy", "scikit-learn", "statsmodels", "streamlit"]}},
+        "hash_entradas": in_hash, "segundos": round(time.time() - t0, 1),
     }
-    (OUT / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
-    write_report(meta, met, met_area, pend_met, sig, D.quality_report(panel), ind)
+    (run_dir / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2, default=str), encoding="utf-8")
+    from .report import write_report
+    write_report(run_dir, meta)
+    # Publicación atómica: se copia todo y el manifiesto se escribe el último
+    for f in run_dir.iterdir():
+        if f.is_file() and f.name != "resultados.md":
+            shutil.copy2(f, OUT / f.name)
+    shutil.copy2(run_dir / "resultados.md", DOCS / "resultados.md")
+    manifest = {"run_id": run_id, "ficheros": {f.name: sha256(f) for f in sorted(run_dir.iterdir()) if f.is_file() and f.name != "resultados.md"},
+                "entradas": {str(p.relative_to(D.ROOT)): sha256(p) for p in entradas}}
+    (OUT / "run_manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
     return meta
 
 
-def _fmt(df: pd.DataFrame) -> str:
-    return df.to_markdown(index=False, floatfmt=".1f")
-
-
-def write_report(meta, met, met_area, pend_met, sig, quality, ind):
-    el = meta["modelo_elegido"]
-    g = met[met["modelo"].isin(["Seasonal Naive", "Persistencia", "Ridge (judicial)", "Ridge (judicial + EPA)", "HGB (judicial + EPA)", "SARIMA", M.ENSEMBLE])]
-    piv = lambda sp: g[g["split"] == sp].pivot_table(index="modelo", columns=["var", "h"], values="WAPE_%").round(1)  # noqa: E731
-    a = met_area[(met_area["split"] == "test") & met_area["modelo"].isin(["Seasonal Naive", el])]
-    a = a.pivot_table(index=["area", "var", "h"], columns="modelo", values="WAPE_%").round(1).reset_index()
-    a["mejora_vs_SN_pp"] = (a["Seasonal Naive"] - a[el]).round(1)
-    pm = pend_met.pivot_table(index="modelo", columns=["split", "h"], values="WAPE_%").round(2)
-    lines = [
-        "# JurisFlow · Resultados del prototipo",
-        "",
-        f"Generado el {meta['generado']}. Último trimestre publicado por el CGPJ: **{meta['ultimo_trimestre_publicado']}** "
-        f"(ficha publicada el {meta['fecha_publicacion_ultimo']}).",
-        "",
-        "## Datos",
-        "",
-        "Fichas provinciales trimestrales del CGPJ (2013T1–2026T2) para Alicante, Castellón y Valencia y cuatro áreas, "
-        "más tasas de paro, empleo y actividad de la EPA (INE, tabla 65349). El CGPJ no publicó 2019T2: queda como hueco, no como cero.",
-        "",
-        _fmt(quality),
-        "",
-        "## Diseño de la evaluación",
-        "",
-        f"Entrenamiento {meta['train']}, validación {meta['validacion']}, test {meta['test']}. Origen expansivo: en cada "
-        "trimestre de origen el modelo se reentrena solo con objetivos ya observados. El modelo se elige **solo con validación**; "
-        "el test no se usa para elegir.",
-        "",
-        "Métrica principal: WAPE (error absoluto total / volumen real, en %). También se guardan MAE y RMSE en `models/`.",
-        "",
-        "## Ingresados y resueltos · WAPE % (todas las series)",
-        "",
-        "### Validación (2023–2024)",
-        "",
-        piv("validacion").to_markdown(),
-        "",
-        "### Test (2025–último dato)",
-        "",
-        piv("test").to_markdown(),
-        "",
-        f"Ranking en validación (WAPE medio): {meta['ranking_validacion_WAPE']}. **Modelo elegido: {el}.**",
-        "",
-        "## Test por área: modelo elegido frente a Seasonal Naive",
-        "",
-        _fmt(a),
-        "",
-        "Valores positivos en `mejora_vs_SN_pp` = el modelo mejora a la referencia.",
-        "",
-        "## Pendencia (balance encadenado, ajustes = 0) · WAPE %",
-        "",
-        pm.to_markdown(),
-        "",
-        "## Señales de demanda del Radar (dirección vs. mismo trimestre del año anterior, umbral ±5 %)",
-        "",
-        _fmt(sig),
-        "",
-        f"Cobertura empírica del intervalo del 80 % en test: **{meta['cobertura_intervalo_80_test']:.0%}** "
-        "(calibrado con los errores de validación).",
-        "",
-        "## Lectura honesta",
-        "",
-        "- Los datos económicos (EPA) **no mejoran** al modelo con solo historial judicial en validación. Se documenta y se conserva el modelo más sencillo.",
-        "- **SARIMA** (un modelo por serie, log, diferencia estacional anual, intervención en 2020T2, órdenes elegidos por AIC en cada origen) supera a Ridge en validación, y la **media de Ridge y SARIMA** es aún mejor: combina un modelo conjunto de las 12 series con uno específico de cada serie.",
-        "- 2025 contiene una ruptura estructural: la LO 1/2025 (requisito de MASC previo y tribunales de instancia). En civil se ve un pico de entradas en 2025T1 y una caída en 2025T3. Ningún modelo entrenado con el pasado puede anticiparla; por eso el test es más duro que la validación.",
-        "- Donde el modelo no mejora a la Seasonal Naive, la app lo indica y el usuario puede ver ambas previsiones.",
-        "- Las previsiones son agregadas por provincia y área; no dicen nada de expedientes concretos.",
-    ]
-    (DOCS / "resultados.md").write_text("\n".join(lines), encoding="utf-8")
-
-
 if __name__ == "__main__":
-    print(json.dumps(main(), ensure_ascii=False, indent=2))
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--fecha-emision", default=None, help="AAAA-MM-DD (por defecto, hoy)")
+    m = main(ap.parse_args().fecha_emision)
+    print(json.dumps({k: m[k] for k in ["run_id", "fecha_emision", "ultimo_trimestre_publicado", "horizontes", "segundos"]}, ensure_ascii=False, indent=2))
