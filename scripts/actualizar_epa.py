@@ -23,9 +23,13 @@ sys.path.insert(0, str(ROOT / "src"))
 from jurisflow.provincias import codigo_por_nombre  # noqa: E402
 
 
-def main() -> None:
-    with urllib.request.urlopen(URL, timeout=60) as r:
-        crudo = r.read()
+def main(fichero: str | None = None) -> None:
+    """Sin argumentos descarga de la API; con un fichero usa una respuesta del INE ya descargada."""
+    if fichero:
+        crudo = Path(fichero).read_bytes()
+    else:
+        with urllib.request.urlopen(URL, timeout=60) as r:
+            crudo = r.read()
     # Copia inmutable de la respuesta original del INE + SHA256 (trazabilidad, punto 02)
     copia = OUT.parent / f"respuesta_65349_{date.today().isoformat()}.json"
     copia.write_bytes(crudo)
@@ -37,8 +41,9 @@ def main() -> None:
         if "Ambos sexos" not in name:
             continue
         partes = [x.strip() for x in name.split(".") if x.strip()]
-        # «Tasa de paro de la población. Valencia/València. Ambos sexos. Total.»
-        code = codigo_por_nombre(partes[1]) if len(partes) > 1 else None
+        # El INE escribe «Tasa de actividad. Ambos sexos. Valencia/València. Total.»; la provincia
+        # puede ir en cualquier posición, así que se busca la parte que corresponde a una provincia.
+        code = next((c for c in (codigo_por_nombre(x) for x in partes[1:]) if c), None)
         if code is None:
             continue  # Total Nacional u otros agregados
         kind = "tasa_actividad" if "actividad" in name else "tasa_paro" if "paro" in name else "tasa_empleo"
@@ -63,4 +68,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv[1] if len(sys.argv) > 1 else None)

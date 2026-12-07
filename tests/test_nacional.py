@@ -60,9 +60,9 @@ def test_preparar_extraccion_une_lotes_y_marca_mercantil(tmp_path, monkeypatch):
 
 def test_epa_nacional_lee_todas_las_provincias(tmp_path, monkeypatch):
     serie = lambda nombre, v: {"Nombre": nombre, "Data": [{"Anyo": 2024, "FK_Periodo": 19, "Valor": v}]}  # noqa: E731
-    datos = [serie("Tasa de paro de la población. Melilla. Ambos sexos. Total. ", 20.1),
-             serie("Tasa de paro de la población. Balears, Illes. Ambos sexos. Total. ", 8.0),
-             serie("Tasa de paro de la población. Total Nacional. Ambos sexos. Total. ", 11.0),
+    datos = [serie("Tasa de paro. Ambos sexos. Melilla. Total. ", 20.1),
+             serie("Tasa de paro. Ambos sexos. Balears, Illes. Total. ", 8.0),
+             serie("Tasa de paro. Ambos sexos. Total Nacional. Total. ", 11.0),
              serie("Tasa de paro de la población. Hombres. Melilla. Total. ", 18.0)]
     sys.path.insert(0, str(ROOT / "scripts"))
     import actualizar_epa as A
