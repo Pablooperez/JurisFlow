@@ -1,15 +1,19 @@
 # JurisFlow Justice-ML
 
-Inteligencia predictiva para la planificación de la Justicia en la Comunidad Valenciana
-(Samsung Innovation Campus · Technology for Good).
+Inteligencia predictiva para la planificación de la Justicia en España: 52 provincias, empezando por la
+Comunitat Valenciana (Samsung Innovation Campus · Technology for Good).
 
 JurisFlow anticipa los ingresos, las resoluciones y la pendencia judicial de **+1 a +4 trimestres** desde el último dato
-publicado. Trabaja por provincia (Alicante, Castellón, Valencia) y por área (Social, Mercantil, Contencioso y Civil sin
+publicado. Trabaja por provincia (las 52 que haya en `data/raw/cgpj/`; ahora mismo hay datos reales de Alicante,
+Castellón y Valencia) y por área (Social, Mercantil, Contencioso y Civil sin
 Mercantil). Además, traduce la carga a **meses equivalentes de pendencia** y permite **simular escenarios** que no son
 retroactivos.
 
 > **Versión 2.** Incorpora los 19 puntos de la guía de corrección. Estado y evidencias: `docs/checklist_19_puntos.md`.
 > La versión original está en la etiqueta git `v1-original` y en `baseline/v1_original/`.
+>
+> **Versión 3 (nacional).** Extractor para las 52 provincias, catálogo INE/CGPJ, CatBoost, ETS, ensamblado ponderado
+> móvil y una regla de selección que solo cambia de modelo si la mejora es robusta. Detalle: `docs/version_nacional.md`.
 
 ## Puesta en marcha (Windows)
 
@@ -46,7 +50,8 @@ data/processed/        Panel validado, calidad por serie y filas rechazadas
 src/jurisflow/
   data.py              ETL con validaciones, Civil sin Mercantil y disponibilidad por fecha
   recuperar.py         Derivación de 2019T2 a partir de la ficha anual
-  models.py            Candidatos, SARIMA con control de convergencia, backtest y explicación
+  provincias.py        Catálogo de las 52 provincias (código INE, comunidad y nombres del CGPJ)
+  models.py            Candidatos (Ridge, HGB, CatBoost, SARIMA, ETS, ensamblado), backtest, selección y explicación
   stock.py             Pendencia: balance con ajustes, modelo directo, persistencia y combinación
   radar.py             Señales de demanda y de pendencia, lectura conjunta y métricas
   trayectorias.py      Incertidumbre conjunta (stock, ETA y escenarios)
@@ -56,8 +61,8 @@ src/jurisflow/
 app/streamlit_app.py   Portada · Radar · ETA · Simulator · Explicación · Modelo y datos
 models/                Resultados de la última ejecución publicada
 docs/                  resultados.md, checklist, verificación, protocolo de usuarios y capturas
-scripts/               Extractor del CGPJ (v2), EPA, manifiesto, verificación y evaluación ciega
-tests/                 56 tests
+scripts/               Extractor nacional del CGPJ (v3), preparación de lotes, EPA, verificación y evaluación ciega
+tests/                 72 tests
 baseline/v1_original/  Resultados congelados de la versión 1
 ```
 
@@ -69,14 +74,20 @@ baseline/v1_original/  Resultados congelados de la versión 1
 - **2019T2.** No hay ficha trimestral (404), pero sí anual. Hasta ejecutar el extractor v2 queda como dato desconocido, nunca como cero.
 - **Fechas de publicación.** Se aproximan: la del CGPJ con la fecha del informe y la de la EPA con el cierre del trimestre más 30 días.
 - **Actualizar la EPA:** `python scripts/actualizar_epa.py`. Guarda la respuesta original y su SHA256.
-- **Actualizar el CGPJ:** abre la página de informes por territorios, pega `scripts/extraer_cgpj_navegador.js` en la consola y
-  ejecuta `await jurisflowExtraer(2013, 2026)`. Luego ejecuta `python scripts/verificar_extraccion.py`.
+- **Actualizar el CGPJ (52 provincias):** sigue los pasos de `docs/version_nacional.md`. En resumen: pega
+  `scripts/extraer_cgpj_navegador.js` en la consola de la página de informes por territorios, ejecuta
+  `await jurisflowExtraer()`, copia los CSV descargados a `data/extraccion/` y ejecuta
+  `python scripts/preparar_extraccion.py` y `python scripts/verificar_extraccion.py`.
 
 ## Resultados (resumen honesto)
 
 El detalle está en `docs/resultados.md`. La validación (2023–2024) sirve para elegir; el diagnóstico (2025–2026) ya se
 había inspeccionado, así que no es una prueba ciega.
 
+- **Algoritmos nuevos (v3), solo con datos de la Comunitat Valenciana:** en validación no hay un ganador claro (Ridge
+  9,25 %, CatBoost 9,29 %, media Ridge + SARIMA 9,29 %). En el diagnóstico tampoco bajan el error de la v2: el ensamblado
+  queda en 19,1 % frente a 18,3 % en ingresos a +1T. Con 12 series no hay datos suficientes para que CatBoost aporte; la
+  mejora se medirá cuando se extraigan las 52 provincias.
 - **A +1/+2 trimestres**, la media de Ridge y SARIMA mejora a «repetir el año anterior». Ingresos: 18,3 % frente a 23,3 %.
   Resueltos: 7,2 % frente a 10,9 % (WAPE a +1T).
 - **A +3/+4 trimestres**, los modelos elegidos en validación (con EPA) empeoran tras la reforma de 2025. La app lo avisa y

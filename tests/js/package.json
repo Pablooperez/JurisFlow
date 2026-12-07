@@ -1,0 +1,1 @@
+{ "name": "jurisflow-js-tests", "private": true, "description": "Solo para probar el extractor: npm install en esta carpeta", "devDependencies": { "jsdom": "^24.0.0" } }

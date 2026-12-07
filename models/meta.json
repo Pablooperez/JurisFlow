@@ -1,6 +1,6 @@
 {
-  "run_id": "20261207-174756-e8395340",
-  "generado": "2026-12-07T17:49:51",
+  "run_id": "20261207-194247-e8395340",
+  "generado": "2026-12-07T19:46:17",
   "fecha_emision": "2026-12-07",
   "ultimo_trimestre_publicado": "2026T2",
   "fecha_publicacion_ultimo": "2026-10-06",
@@ -31,17 +31,17 @@
     {
       "var": "ingresados",
       "h": 1,
-      "modelo": "Media Ridge + SARIMA"
+      "modelo": "Ensamblado ponderado"
     },
     {
       "var": "ingresados",
       "h": 2,
-      "modelo": "Media Ridge + SARIMA"
+      "modelo": "Ensamblado ponderado"
     },
     {
       "var": "ingresados",
       "h": 3,
-      "modelo": "HGB (judicial + EPA)"
+      "modelo": "Ensamblado ponderado"
     },
     {
       "var": "ingresados",
@@ -51,12 +51,12 @@
     {
       "var": "resueltos",
       "h": 1,
-      "modelo": "Media Ridge + SARIMA"
+      "modelo": "Ensamblado ponderado"
     },
     {
       "var": "resueltos",
       "h": 2,
-      "modelo": "Media Ridge + SARIMA"
+      "modelo": "Ensamblado ponderado"
     },
     {
       "var": "resueltos",
@@ -72,11 +72,11 @@
   "seleccion_pendencia": [
     {
       "h": 1,
-      "metodo": "Balance (ajuste cero)"
+      "metodo": "Combinación balance + directo"
     },
     {
       "h": 2,
-      "metodo": "Balance (ajuste cero)"
+      "metodo": "Estacionalidad del cambio neto"
     },
     {
       "h": 3,
@@ -84,12 +84,12 @@
     },
     {
       "h": 4,
-      "metodo": "Estacionalidad del cambio neto"
+      "metodo": "Balance (ajuste cero)"
     }
   ],
   "ajuste_pendencia": {
     "ajuste_elegido": "Balance (ajuste cero)",
-    "peso_balance_h1": 1.0,
+    "peso_balance_h1": 0.75,
     "peso_balance_h2": 1.0,
     "peso_balance_h3": 1.0,
     "peso_balance_h4": 1.0
@@ -98,24 +98,24 @@
     {
       "var": "ingresados",
       "h": 1,
-      "modelo": "Media Ridge + SARIMA",
-      "WAPE_diag": 18.3,
+      "modelo": "Ensamblado ponderado",
+      "WAPE_diag": 19.1,
       "WAPE_diag_referencia": 23.3,
       "supera_referencia": true
     },
     {
       "var": "ingresados",
       "h": 2,
-      "modelo": "Media Ridge + SARIMA",
-      "WAPE_diag": 20.0,
+      "modelo": "Ensamblado ponderado",
+      "WAPE_diag": 22.4,
       "WAPE_diag_referencia": 23.3,
       "supera_referencia": true
     },
     {
       "var": "ingresados",
       "h": 3,
-      "modelo": "HGB (judicial + EPA)",
-      "WAPE_diag": 31.6,
+      "modelo": "Ensamblado ponderado",
+      "WAPE_diag": 26.7,
       "WAPE_diag_referencia": 23.3,
       "supera_referencia": false
     },
@@ -130,7 +130,7 @@
     {
       "var": "resueltos",
       "h": 1,
-      "modelo": "Media Ridge + SARIMA",
+      "modelo": "Ensamblado ponderado",
       "WAPE_diag": 7.2,
       "WAPE_diag_referencia": 10.9,
       "supera_referencia": true
@@ -138,8 +138,8 @@
     {
       "var": "resueltos",
       "h": 2,
-      "modelo": "Media Ridge + SARIMA",
-      "WAPE_diag": 9.0,
+      "modelo": "Ensamblado ponderado",
+      "WAPE_diag": 9.3,
       "WAPE_diag_referencia": 10.9,
       "supera_referencia": true
     },
@@ -164,32 +164,32 @@
     "enfoque": "Continua (umbral ajustado)",
     "umbral_por_h": {
       "1": 0.03,
-      "2": 0.04,
+      "2": 0.05,
       "3": 0.02,
       "4": 0.02
     },
     "macroF1_validacion": {
-      "Continua (umbral ajustado)": 0.448,
-      "Continua (umbral fijo 5 %)": 0.403,
-      "Continua + Incierto": 0.152,
-      "Directa (logística)": 0.299
+      "Continua (umbral ajustado)": 0.433,
+      "Continua (umbral fijo 5 %)": 0.382,
+      "Continua + Incierto": 0.117,
+      "Directa (logística)": 0.347
     },
     "cuantiles_error_acumulado": {
       "1": [
-        -0.1662193250414976,
-        0.28316945886123657
+        -0.15136689233913714,
+        0.2515556708665052
       ],
       "2": [
-        -0.11175857000972851,
-        0.25365139108626994
+        -0.15168650537289086,
+        0.257288575716633
       ],
       "3": [
-        -0.13149477089468442,
-        0.24956951118293966
+        -0.10649638593566069,
+        0.2833805782341221
       ],
       "4": [
-        -0.14064069154042852,
-        0.2589775876447483
+        -0.1406436925887231,
+        0.2877533248784041
       ]
     },
     "umbral_episodio": 0.05,
@@ -198,9 +198,12 @@
   "train": "hasta 2022T4",
   "validacion": "2023T1–2024T4",
   "diagnostico": "2025T1–2026T2 (ya inspeccionado en v1)",
+  "n_series": 12,
+  "n_provincias": 3,
+  "regla_seleccion": "Ensamblado ponderado (pesos móviles) por defecto; otro modelo solo si mejora el WAPE de validación con prob. bootstrap ≥ 0,90",
   "sarima": {
-    "ajustes": 408,
-    "con_orden_descartado_por_convergencia": 83,
+    "ajustes": 600,
+    "con_orden_descartado_por_convergencia": 133,
     "fallback_seasonal_naive": 0
   },
   "entorno": {
@@ -213,5 +216,5 @@
     "streamlit": "1.68.0"
   },
   "hash_entradas": "e8395340dc956800d4bad43a7ccd24db1c5a357cb015da12b01f958fd7866a89",
-  "segundos": 115.8
+  "segundos": 209.1
 }

@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 from jurisflow import data as D  # noqa: E402
+from jurisflow.provincias import COMUNIDAD  # noqa: E402,F401
 from jurisflow import radar as R  # noqa: E402
 from jurisflow import trayectorias as T  # noqa: E402
 from jurisflow.indicators import add_indicators, eta_suavizado_futuro  # noqa: E402
@@ -68,7 +69,7 @@ def load(run_id: str):
              "e_res": np.array([row[f"e_res_h{h + 1}"] for h in range(len(H))]), "e_u": np.zeros(len(H))} for _, row in tray.iterrows()]
     out = {n: r(f"{n}.csv") for n in ["metricas_global", "metricas_por_area", "seleccion_modelos", "metricas_pendencia", "seleccion_pendencia",
                                        "senales_demanda", "senales_pendencia", "metricas_eta", "cobertura_intervalos", "cobertura_pendencia",
-                                       "ablacion_epa_reforma", "explicacion_prevision", "radar_confusion"]}
+                                       "ablacion_epa_reforma", "explicacion_prevision", "radar_confusion", "pesos_ensamblado"]}
     return panel, fc, pend, vecs, meta, out
 
 
@@ -93,8 +94,12 @@ def aviso_fiabilidad(h: int) -> None:
 
 # ── Barra lateral ─────────────────────────────────────────────────────────────
 st.sidebar.title("⚖️ JurisFlow")
-st.sidebar.caption("Apoyo a la planificación judicial · Comunidad Valenciana")
-prov = st.sidebar.selectbox("Provincia", list(D.PROVINCIAS), format_func=D.PROVINCIAS.get)
+PROVS = sorted(panel["provincia"].unique())
+COMS = sorted({D.COMUNIDAD[p] for p in PROVS})
+st.sidebar.caption("Apoyo a la planificación judicial · " + (COMS[0] if len(COMS) == 1 else f"España ({len(PROVS)} provincias)"))
+com = st.sidebar.selectbox("Comunidad", COMS, index=COMS.index("Comunitat Valenciana") if "Comunitat Valenciana" in COMS else 0)
+provs_com = [p for p in PROVS if D.COMUNIDAD[p] == com]
+prov = st.sidebar.selectbox("Provincia", provs_com, format_func=D.CATALOGO_PROVINCIAS.get)
 area = st.sidebar.selectbox("Área", list(D.AREAS), format_func=D.AREAS.get, index=list(D.AREAS).index("social"))
 desde = st.sidebar.slider("Histórico desde", 2013, 2025, 2018)
 st.sidebar.divider()
@@ -106,6 +111,11 @@ st.sidebar.warning("Apoyo a la planificación **agregada**. No predice expedient
                    "personas. Una señal de menor demanda no implica que sobre personal. Las decisiones corresponden a los responsables.", icon="⚠️")
 
 serie = panel[(panel.provincia == prov) & (panel.area == area)].sort_values("q")
+NOMBRE = D.CATALOGO_PROVINCIAS[prov]
+if fc[(fc.provincia == prov) & (fc.area == area)].empty:
+    st.title(f"{NOMBRE} · {D.AREAS[area]}")
+    st.warning("Esta serie no se modela: no hay órganos de esta área en la provincia o hay menos de 16 trimestres con actividad.")
+    st.stop()
 hist = serie[serie["q"].dt.year >= desde]
 f = fc[(fc.provincia == prov) & (fc.area == area)]
 fi = f[f["var"] == "ingresados"].set_index("h").sort_index()
@@ -116,7 +126,7 @@ P0 = float(last_row["pend_fin"])
 fut_q = [LAST + h for h in range(1, 5)]
 traj = T.simulate(P0, fi["y_pred"].to_numpy(), fr["y_pred"].to_numpy(), vecs, area)
 
-st.title(f"{D.PROVINCIAS[prov]} · {D.AREAS[area]}")
+st.title(f"{NOMBRE} · {D.AREAS[area]}")
 tabs = st.tabs(["🏠 Portada", "📡 Radar", "⏱️ ETA", "🧪 Simulator", "🔍 Explicación", "📊 Modelo y datos"])
 
 
@@ -171,19 +181,26 @@ with tabs[0]:
     c3.metric("Fecha de publicación", "aproximada", help="Se usa la fecha del informe del CGPJ; la de la EPA, cierre + 30 días.")
     hsel = st.radio("Horizonte de lectura", H_FUTUROS or [1, 2, 3, 4], format_func=hlabel, horizontal=True, key="hp")
     aviso_fiabilidad(hsel)
-    rows = []
-    for p in D.PROVINCIAS:
+    def fila_comparativa(p):
         s_ = panel[(panel.provincia == p) & (panel.area == area) & (panel.q == LAST)].iloc[0]
         sg = senales(hsel, p, area)
         pp = pend[(pend.provincia == p) & (pend.area == area) & (pend.h == hsel)].iloc[0]
-        rows.append({"Provincia": D.PROVINCIAS[p], "Pendientes por órgano": round(s_["pendientes_por_organo"]),
-                     "ETA actual (meses)": round(s_["eta_meses_ma4"], 1), "Tasa de resolución": round(s_["tasa_resolucion"], 2),
-                     f"Pendientes previstos {hlabel(hsel)}": round(pp["P_pred"]),
-                     "Demanda": sg["dem"] + (" (incierta)" if sg["dem_incierta"] else ""),
-                     "Pendencia": sg["pres"] + (" (incierta)" if sg["pres_incierta"] else ""),
-                     "Lectura": R.lectura_conjunta(sg["dem"], sg["pres"])})
-    st.subheader(f"Comparativa provincial · {D.AREAS[area]}")
-    st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
+        return {"Provincia": D.CATALOGO_PROVINCIAS[p], "Pendientes por órgano": round(s_["pendientes_por_organo"]) if np.isfinite(s_["pendientes_por_organo"]) else None,
+                "ETA actual (meses)": round(s_["eta_meses_ma4"], 1), "Tasa de resolución": round(s_["tasa_resolucion"], 2),
+                f"Pendientes previstos {hlabel(hsel)}": round(pp["P_pred"]),
+                "Variación del stock %": round(100 * (pp["P_pred"] / pp["P_t"] - 1), 1) if pp["P_t"] > 0 else None,
+                "Demanda": sg["dem"] + (" (incierta)" if sg["dem_incierta"] else ""),
+                "Pendencia": sg["pres"] + (" (incierta)" if sg["pres_incierta"] else ""),
+                "Lectura": R.lectura_conjunta(sg["dem"], sg["pres"])}
+
+    con_prev = set(pend.loc[pend.area == area, "provincia"])
+    st.subheader(f"Comparativa en {com} · {D.AREAS[area]}")
+    st.dataframe(pd.DataFrame([fila_comparativa(p) for p in provs_com if p in con_prev]), hide_index=True, width="stretch")
+    if len(con_prev) > len(provs_com):
+        st.subheader(f"Ranking nacional · {D.AREAS[area]} · {hlabel(hsel)}")
+        rk = pd.DataFrame([fila_comparativa(p) for p in sorted(con_prev)])
+        orden = st.selectbox("Ordenar por", ["Variación del stock %", "ETA actual (meses)", "Pendientes por órgano"], key="rk")
+        st.dataframe(rk.sort_values(orden, ascending=False), hide_index=True, width="stretch", height=420)
     st.caption("Se comparan indicadores de escala (por órgano, meses equivalentes, tasas), no volúmenes absolutos. "
                "Los órganos de Civil corresponden a toda la jurisdicción civil (no son aditivos). No se suman áreas.")
 
@@ -260,7 +277,7 @@ with tabs[3]:
                 f"{', '.join(lab(q) for q in fut_q)}. Compara el efecto **matemático** de supuestos; no impone decisiones.")
     opciones = list(range(4))
     def_ini = (H_FUTUROS[0] - 1) if H_FUTUROS else 0
-    ini = st.selectbox("La medida empieza a actuar en", opciones, index=def_ini,
+    ini = st.selectbox("La medida empieza a actuar en", opciones, index=def_ini, key="ini",
                        format_func=lambda i: f"{lab(fut_q[i])} ({ESTADO_CORTO[HZ[f'h{i + 1}']['estado']]})")
     if HZ[f"h{ini + 1}"]["estado"] != "futuro":
         st.warning("Ese trimestre ya terminó o está en curso: una medida no puede cambiarlo por completo. Lo prudente es empezar en el primer trimestre futuro completo.")
@@ -312,11 +329,19 @@ with tabs[4]:
         {"Componente": "Mismo trimestre del año anterior (referencia)", "Valor": e["sn"]},
         {"Componente": "Ridge: referencia corregida", "Valor": e["ridge_pred"]},
         {"Componente": f"SARIMA {e['sarima_order']}×{e['sarima_seasonal']} (AIC {fmt(e['sarima_aic'], 1)})", "Valor": e["sarima_pred"]},
+        {"Componente": "ETS (Holt-Winters amortiguado)", "Valor": e.get("ets_pred", np.nan)},
+        {"Componente": "CatBoost (judicial + nacional)", "Valor": e.get("catboost_pred", np.nan)},
         {"Componente": "Media Ridge + SARIMA", "Valor": e["media_pred"]},
+        {"Componente": "Ensamblado ponderado (pesos móviles)", "Valor": e.get("ensamblado_pred", np.nan)},
         {"Componente": f"Previsión final ({e['modelo']})", "Valor": e["final"]},
     ])
     st.dataframe(comp.assign(Valor=comp["Valor"].round(0)), hide_index=True, width="stretch")
     recon = (e["sn"] + 1) * np.exp(e["ridge_correccion"]) - 1
+    if "pesos_ensamblado" in X:
+        pw = X["pesos_ensamblado"]
+        pw = pw[(pw["var"] == var) & (pw["h"] == h) & (pw["peso"] > 0.005)].sort_values("peso", ascending=False)
+        st.markdown("**Pesos del ensamblado** (aprendidos con los errores de todas las previsiones ya comprobadas): "
+                    + ", ".join(f"{m} {100 * w:.0f} %" for m, w in zip(pw["modelo"], pw["peso"])))
     st.markdown(f"**Cómo se reconstruye Ridge:** ({fmt(e['sn'])} + 1) × exp({e['ridge_correccion']:+.3f}) − 1 = **{fmt(recon)}** "
                 f"(valor guardado: {fmt(e['ridge_pred'])}). La corrección es la suma del intercepto ({e['ridge_intercepto']:+.3f}) "
                 "y de las contribuciones de cada variable, en escala logarítmica (no en asuntos).")

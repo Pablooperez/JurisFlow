@@ -36,3 +36,13 @@ Versión 2 (rama `mejoras-19-puntos`). La versión original está congelada en l
 - **Pendencia a corto plazo:** mantener el stock sigue siendo lo más preciso en 2025–2026.
 - **Radar:** la dirección de la demanda es incierta en la mayoría de los casos, porque el rango de error es mayor que los umbrales.
 - **Diagnóstico:** el periodo 2025–2026 ya se había inspeccionado, así que no es una prueba ciega. La primera evaluación ciega será 2026T3.
+
+## Ampliación v3 (7/12/2026)
+
+- [x] Extractor nacional (52 provincias, Ceuta y Melilla vía TSJ), probado con una simulación jsdom de la página del CGPJ.
+- [x] Preparación de lotes con detección de territorios desconocidos y de duplicados contradictorios.
+- [x] EPA de las 52 provincias.
+- [x] CatBoost, ETS y ensamblado ponderado móvil; regla de selección con bootstrap.
+- [x] Prueba de escala con 52 provincias sintéticas: pipeline completo en 925 s con 2 núcleos (modo rápido) y app sin errores.
+- [ ] Extracción real de las 52 provincias (hay que ejecutarla en un navegador con acceso al CGPJ).
+- [ ] Medir la reducción de error con datos nacionales y hacer la prueba ciega en 2026T3.

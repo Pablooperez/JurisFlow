@@ -150,7 +150,7 @@ def test_backtest_integracion_determinista(panel):
     b = M.rolling_backtest(sub, specs=specs, with_sarima=False)
     pd.testing.assert_frame_equal(a.drop(columns="segundos"), b.drop(columns="segundos"))
     assert not a.duplicated(M.KEY + ["modelo"]).any()
-    assert set(a["split"]) == {"validacion", "diagnostico"}
+    assert set(a["split"]) == {"interna", "validacion", "diagnostico"}
     assert set(a["h"]) == {1, 2, 3, 4}
 
 

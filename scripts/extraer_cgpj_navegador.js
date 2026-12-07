@@ -1,25 +1,31 @@
 /*
- * JurisFlow · Extractor de las Fichas Provinciales trimestrales del CGPJ
- * ---------------------------------------------------------------------
- * Es el código usado para construir data/raw/cgpj/*.csv (7-dic-2026).
+ * JurisFlow · Extractor NACIONAL de las Fichas Provinciales del CGPJ (versión 3)
+ * ------------------------------------------------------------------------------
+ * Recorre todas las comunidades y provincias del buscador «Informes por territorios»
+ * (52 provincias, incluidas Ceuta y Melilla) y lee la página «Nº de Asuntos» de cada ficha
+ * trimestral y anual. Sin librerías externas: descomprime los PDF con DecompressionStream.
  *
  * Uso:
  *  1. Abre en el navegador:
  *     https://www.poderjudicial.es/cgpj/es/Temas/Estadistica-Judicial/Estadistica-por-temas/Actividad-de-los-organos-judiciales/Juzgados-y-Tribunales/Informes-por-territorios-sobre-la-actividad-de-los-organos-judiciales/
- *  2. Abre la consola de desarrollador (F12 → Consola), pega este archivo y pulsa Enter.
- *  3. Ejecuta:  await jurisflowExtraer(2013, 2026)
- *     Se descargan (versión 2):
- *       cgpj_<area>.csv            fichas trimestrales (social, mercantil, contencioso, civil)
- *       cgpj_<area>_anual.csv      fichas ANUALES (T1T4): permiten derivar 2019T2
- *       cgpj_detalle_filas.csv     todas las filas de la página «Nº de Asuntos» (control Civil/Mercantil)
- *       manifest.csv               URL, estado HTTP, SHA256, tamaño, periodo leído y fecha de descarga
- *     Copia los cgpj_*.csv a data/raw/cgpj/ y manifest.csv a data/raw/, y ejecuta
- *       python scripts/verificar_extraccion.py   y   python -m jurisflow.pipeline
- *  Nota: la parte de fichas anuales y SHA256 se añadió el 7-dic-2026 sin poder ejecutarla
- *  en el navegador; la lectura de fichas trimestrales es la misma que generó los datos.
- *
- * Sin librerías externas: descomprime los PDF con DecompressionStream (nativo del navegador)
- * y lee los operadores de texto de la página "Nº de Asuntos".
+ *  2. F12 → Consola, pega este archivo entero y pulsa Enter.
+ *     (Chrome puede pedir que escribas «allow pasting» la primera vez.)
+ *  3. Ejecuta una de estas órdenes:
+ *       await jurisflowExtraer()                                   // España completa, 2013–año actual
+ *       await jurisflowExtraer({ comunidades: ['01', '09'] })      // solo Andalucía y Cataluña
+ *       await jurisflowExtraer({ desde: 2024, hasta: 2026 })        // solo años recientes
+ *     Para España completa son unas 3.600 fichas (~1 GB de PDF leídos, no guardados) y puede
+ *     tardar 30–60 minutos. Puedes hacerlo por comunidades en varias sesiones.
+ *     Si el navegador pregunta, permite que la página descargue varios archivos.
+ *  4. Se descargan, con un sufijo por lote:
+ *       jurisflow_filas_<lote>.csv     filas TOTAL de cada jurisdicción y filas de Mercantil
+ *       jurisflow_detalle_<lote>.csv   todas las filas de «Nº de Asuntos» (control Civil/Mercantil)
+ *       jurisflow_manifest_<lote>.csv  URL, HTTP, SHA256, tamaño, periodo leído y fecha de descarga
+ *       jurisflow_errores_<lote>.csv   fichas no encontradas o ilegibles
+ *  5. Copia todos esos ficheros a data/extraccion/ y ejecuta:
+ *       python scripts/preparar_extraccion.py     (une lotes, asigna códigos INE y valida)
+ *       python scripts/verificar_extraccion.py
+ *       python -m jurisflow.pipeline
  */
 (() => {
   const PER = {
@@ -31,7 +37,10 @@
   };
   const FORM = '/cgpj/es/Temas/Estadistica-Judicial/Estadistica-por-temas/Actividad-de-los-organos-judiciales/Juzgados-y-Tribunales/Informes-por-territorios-sobre-la-actividad-de-los-organos-judiciales/';
   const MES = { ene: '01', jan: '01', feb: '02', mar: '03', abr: '04', apr: '04', may: '05', jun: '06', jul: '07', ago: '08', aug: '08', sep: '09', oct: '10', nov: '11', dic: '12', dec: '12' };
-  const JMAP = { 'Civil': 'civil', 'Cont.-Admva.': 'contencioso', 'Mercantil': 'mercantil', 'Social': 'social' };
+  const JMAP = { 'Civil': 'civil', 'Cont.-Admva.': 'contencioso', 'Social': 'social' };
+  // Fila propia de los juzgados/secciones de lo Mercantil (no «1ª Inst. con competencia mercantil»)
+  const RE_MERCANTIL = /^(Jdos\.?|Juzgados?|Secci[oó]n)\s+de\s+lo\s+Mercantil/i;
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
 
   async function inflate(bytes) {
     const ds = new DecompressionStream('deflate');
@@ -111,71 +120,120 @@
     return { fecha, rows: out };
   }
 
-  async function fichaUrl(prov, anio, q) {
-    const fd = new URLSearchParams({ comunidad: '19', provincia: prov, filtroAnio: String(anio), periodo: PER[q], esLimpiar: '' });
-    const html = await fetch(FORM, { method: 'POST', body: fd, headers: { 'Content-Type': 'application/x-www-form-urlencoded' } }).then(r => r.text());
-    const doc = new DOMParser().parseFromString(html, 'text/html');
-    const a = [...doc.querySelectorAll('a')].find(a => /Ficha Provincial/.test(a.textContent));
-    return a ? a.getAttribute('href') : null;
-  }
 
-  const iso = f => { const m = f.toLowerCase().replace(/\./g, '').match(/(\d{1,2})\s*([a-z]{3})\s*(\d{4})/); return m ? `${m[3]}-${MES[m[2]]}-${m[1].padStart(2, '0')}` : ''; };
+  const iso = f => { const m = String(f).toLowerCase().replace(/\./g, '').match(/(\d{1,2})\s*([a-z]{3})\s*(\d{4})/); return m ? `${m[3]}-${MES[m[2]]}-${m[1].padStart(2, '0')}` : ''; };
+  const csvCell = v => (v === undefined || v === null ? '' : /[",\n]/.test(String(v)) ? '"' + String(v).replace(/"/g, '""') + '"' : String(v));
+  const toCsv = (cols, rows) => cols.join(',') + '\n' + rows.map(r => cols.map(c => csvCell(r[c])).join(',')).join('\n') + '\n';
 
   function descargar(nombre, texto) {
     const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([texto], { type: 'text/csv' }));
+    a.href = URL.createObjectURL(new Blob([texto], { type: 'text/csv;charset=utf-8' }));
     a.download = nombre; a.click();
   }
 
-  const csvCell = v => (v === undefined || v === null ? '' : /[",\n]/.test(String(v)) ? '"' + String(v).replace(/"/g, '""') + '"' : String(v));
+  async function conReintentos(fn, intentos = 3) {
+    let ultimo;
+    for (let i = 0; i < intentos; i++) {
+      try { return await fn(); } catch (e) { ultimo = e; await sleep(1500 * (i + 1)); }
+    }
+    throw ultimo;
+  }
 
-  async function procesarFicha(prov, y, q, filas, detalle, manifest, errores) {
+  /** Comunidades y provincias tal como las ofrece el buscador (código y nombre del CGPJ). */
+  async function listarTerritorios(comunidades) {
+    const selCom = document.getElementById('comunidad');
+    const selProv = document.querySelector('select[name=provincia]');
+    if (!selCom || !selProv || typeof actualizarComboProv !== 'function') throw new Error('Abre la página de «Informes por territorios» del CGPJ antes de ejecutar el extractor');
+    const out = [];
+    for (const o of [...selCom.options].filter(o => o.value)) {
+      if (comunidades && !comunidades.includes(o.value)) continue;
+      selCom.value = o.value;
+      actualizarComboProv();
+      let provs = [];
+      for (let i = 0; i < 40; i++) {  // espera a que el combo de provincias se rellene
+        await sleep(100);
+        provs = [...selProv.options].map(p => ({ codigo: p.value, nombre: p.text.trim() }));
+        if (provs.some(p => p.codigo && p.codigo !== '00') || i > 15) break;
+      }
+      const reales = provs.filter(p => p.codigo && p.codigo !== '00');
+      // Ceuta y Melilla (u otra comunidad sin provincias en el combo): se usa el nivel TSJ
+      const lista = reales.length ? reales : [{ codigo: '00', nombre: o.text.trim() }];
+      for (const p of lista) out.push({ comunidad: o.value, comunidad_nombre: o.text.trim(), provincia_cgpj: p.codigo, nombre_cgpj: p.nombre });
+    }
+    return out;
+  }
+
+  async function fichaUrl(t, anio, q) {
+    const fd = new URLSearchParams({ comunidad: t.comunidad, provincia: t.provincia_cgpj, filtroAnio: String(anio), periodo: PER[q], esLimpiar: '' });
+    const html = await conReintentos(() => fetch(FORM, { method: 'POST', body: fd, headers: { 'Content-Type': 'application/x-www-form-urlencoded' } }).then(r => r.text()));
+    const doc = new DOMParser().parseFromString(html, 'text/html');
+    const links = [...doc.querySelectorAll('a')].filter(a => /FICHERO\/.*\.pdf/i.test(a.getAttribute('href') || ''));
+    const a = links.find(a => /Ficha Provincial/i.test(a.textContent)) || (t.provincia_cgpj === '00' ? links.find(a => /Ficha/i.test(a.textContent)) : null);
+    return a ? a.getAttribute('href') : null;
+  }
+
+  async function procesarFicha(t, y, q, res) {
     const etiqueta = q === 'A' ? `${y}A` : `${y}T${q}`;
-    const u = await fichaUrl(prov, y, q);
-    if (!u) { errores.push(`${prov} ${etiqueta}: sin ficha en el buscador`); manifest.push({ prov, periodo: etiqueta, url: '', http: 'sin_enlace' }); return; }
-    const d = await descargarPdf(u);
-    const m = { prov, periodo: etiqueta, url: location.origin + u, http: d.status, sha256: d.hash, bytes: d.buf.length, descargado: new Date().toISOString() };
-    manifest.push(m);
-    if (d.status !== 200) { errores.push(`${prov} ${etiqueta}: HTTP ${d.status}`); return; }
+    const base = { comunidad: t.comunidad, provincia_cgpj: t.provincia_cgpj, nombre_cgpj: t.nombre_cgpj, periodo: etiqueta };
+    const u = await fichaUrl(t, y, q);
+    if (!u) { res.errores.push({ ...base, motivo: 'sin ficha en el buscador' }); return; }
+    const d = await conReintentos(() => descargarPdf(u));
+    const m = { ...base, url: location.origin + u, http: d.status, sha256: d.hash, bytes: d.buf.length, fecha_descarga: new Date().toISOString() };
+    res.manifest.push(m);
+    if (d.status !== 200) { res.errores.push({ ...base, motivo: `HTTP ${d.status}` }); return; }
     const pages = await pdfLines(d.buf);
-    const pg = pages.find(p => p.some(l => /Nº de Asuntos/.test(l))) || pages[0];
+    const pg = pages.find(p => p.some(l => /Nº de Asuntos/.test(l)));
+    if (!pg) { res.errores.push({ ...base, motivo: 'sin página «Nº de Asuntos»' }); return; }
     const per = (pg.find(l => /Trimestre/.test(l)) || '').match(/Trimestre\s+(\d)\s+al\s+(\d)/);
     const esperado = q === 'A' ? ['1', '4'] : [String(q), String(q)];
     m.periodo_leido = per ? `${per[1]}-${per[2]}` : '';
-    if (!per || per[1] !== esperado[0] || per[2] !== esperado[1]) { errores.push(`${prov} ${etiqueta}: periodo inesperado`); return; }
+    if (!per || per[1] !== esperado[0] || per[2] !== esperado[1]) { res.errores.push({ ...base, motivo: `periodo inesperado (${m.periodo_leido})` }); return; }
     const r = parseFicha(pg);
-    m.fecha_informe = iso(r.fecha); m.pagina = 1; m.tabla = 'Nº de Asuntos';
+    m.fecha_informe = iso(r.fecha);
+    m.titulo = (pg.find(l => /Resumenes por|Resúmenes por/i.test(l)) || '').slice(0, 120);
     for (const x of r.rows) {
-      detalle.push({ prov, periodo: etiqueta, jur: x.jur, fila: x.label, ...x, fecha: iso(r.fecha) });
-      const jur = /Mercantil/.test(x.label) ? 'Mercantil' : x.jur;
-      if (!(jur in JMAP) || (jur !== 'Mercantil' && x.label !== 'TOTAL')) continue;
-      filas.push({ area: JMAP[jur], prov, periodo: etiqueta, anual: q === 'A', ...x, fecha: iso(r.fecha) });
+      res.detalle.push({ ...base, jurisdiccion: x.jur, fila: x.label, organos: x.organos, pend_ini: x.pend_ini, ingresados: x.ingresados,
+                         resueltos: x.resueltos, pend_fin: x.pend_fin, fecha_informe: iso(r.fecha) });
+      let area = null;
+      if (x.jur === 'Civil' && RE_MERCANTIL.test(x.label)) area = 'mercantil';
+      else if (x.label === 'TOTAL' && x.jur in JMAP) area = JMAP[x.jur];
+      if (area) res.filas.push({ ...base, area, fila: x.label, organos: x.organos, pend_ini: x.pend_ini, ingresados: x.ingresados,
+                                 resueltos: x.resueltos, pend_fin: x.pend_fin, fecha_informe: iso(r.fecha) });
     }
   }
 
-  window.jurisflowExtraer = async function (desde = 2013, hasta = new Date().getFullYear(), provincias = ['03', '12', '46'], conAnual = true) {
-    const filas = [], detalle = [], manifest = [], errores = [];
-    for (let y = desde; y <= hasta; y++) {
-      const periodos = conAnual ? [1, 2, 3, 4, 'A'] : [1, 2, 3, 4];
-      await Promise.all(provincias.flatMap(prov => periodos.map(q =>
-        procesarFicha(prov, y, q, filas, detalle, manifest, errores).catch(e => errores.push(`${prov} ${y}${q}: ${e}`)))));
-      console.log(`JurisFlow: ${y} listo (${filas.length} filas)`);
+  async function enParalelo(tareas, n, alAvanzar) {
+    let i = 0, hechas = 0;
+    const trabajador = async () => {
+      while (i < tareas.length) { const k = i++; await tareas[k](); hechas++; if (alAvanzar) alAvanzar(hechas, tareas.length); }
+    };
+    await Promise.all(Array.from({ length: Math.min(n, tareas.length) }, trabajador));
+  }
+
+  window.jurisflowExtraer = async function (opciones = {}) {
+    const { desde = 2013, hasta = new Date().getFullYear(), comunidades = null, conAnual = true, paralelo = 6, lote = null } = opciones;
+    const t0 = Date.now();
+    const territorios = await listarTerritorios(comunidades);
+    console.log(`JurisFlow: ${territorios.length} territorios`, territorios.map(t => t.nombre_cgpj).join(', '));
+    const res = { filas: [], detalle: [], manifest: [], errores: [] };
+    const periodos = conAnual ? [1, 2, 3, 4, 'A'] : [1, 2, 3, 4];
+    const tareas = [];
+    for (const t of territorios) for (let y = desde; y <= hasta; y++) for (const q of periodos) {
+      tareas.push(() => procesarFicha(t, y, q, res).catch(e => res.errores.push({ comunidad: t.comunidad, provincia_cgpj: t.provincia_cgpj, nombre_cgpj: t.nombre_cgpj, periodo: `${y}${q === 'A' ? 'A' : 'T' + q}`, motivo: String(e) })));
     }
-    const cab = 'provincia,periodo,organos,pend_ini,ingresados,resueltos,pend_fin,fecha_informe\n';
-    for (const area of Object.values(JMAP)) {
-      for (const anual of [false, true]) {
-        const rows = filas.filter(f => f.area === area && f.anual === anual).sort((a, b) => (a.prov + a.periodo).localeCompare(b.prov + b.periodo));
-        if (!rows.length) continue;
-        const csv = cab + rows.map(f => [f.prov, anual ? `${f.periodo.slice(0, 4)}T1T4` : f.periodo, f.organos, f.pend_ini, f.ingresados, f.resueltos, f.pend_fin, f.fecha].join(',')).join('\n') + '\n';
-        descargar(`cgpj_${area}${anual ? '_anual' : ''}.csv`, csv);
-      }
-    }
-    descargar('cgpj_detalle_filas.csv', 'provincia,periodo,jurisdiccion,fila,organos,pend_ini,ingresados,resueltos,pend_fin,fecha_informe\n' +
-      detalle.map(f => [f.prov, f.periodo, f.jur, f.fila, f.organos, f.pend_ini, f.ingresados, f.resueltos, f.pend_fin, f.fecha].map(csvCell).join(',')).join('\n') + '\n');
-    descargar('manifest.csv', 'provincia,periodo,url,http,sha256,bytes,periodo_leido,pagina,tabla,fecha_informe,fecha_descarga\n' +
-      manifest.map(m => [m.prov, m.periodo, m.url, m.http, m.sha256, m.bytes, m.periodo_leido, m.pagina, m.tabla, m.fecha_informe, m.descargado].map(csvCell).join(',')).join('\n') + '\n');
-    console.table(errores);
-    return { filas: filas.length, errores };
+    await enParalelo(tareas, paralelo, (h, n) => { if (h % 50 === 0 || h === n) console.log(`JurisFlow: ${h}/${n} fichas (${Math.round((Date.now() - t0) / 1000)} s)`); });
+    const sufijo = lote || (comunidades ? comunidades.join('-') : 'espana') + `_${desde}-${hasta}`;
+    const cb = ['comunidad', 'provincia_cgpj', 'nombre_cgpj', 'periodo'];
+    const cn = ['organos', 'pend_ini', 'ingresados', 'resueltos', 'pend_fin', 'fecha_informe'];
+    descargar(`jurisflow_filas_${sufijo}.csv`, toCsv([...cb, 'area', 'fila', ...cn], res.filas));
+    await sleep(400);
+    descargar(`jurisflow_detalle_${sufijo}.csv`, toCsv([...cb, 'jurisdiccion', 'fila', ...cn], res.detalle));
+    await sleep(400);
+    descargar(`jurisflow_manifest_${sufijo}.csv`, toCsv([...cb, 'url', 'http', 'sha256', 'bytes', 'periodo_leido', 'fecha_informe', 'titulo', 'fecha_descarga'], res.manifest));
+    await sleep(400);
+    descargar(`jurisflow_errores_${sufijo}.csv`, toCsv([...cb, 'motivo'], res.errores));
+    console.log(`JurisFlow: terminado en ${Math.round((Date.now() - t0) / 60000)} min · ${res.filas.length} filas · ${res.errores.length} incidencias`);
+    return { territorios: territorios.length, fichas: res.manifest.length, filas: res.filas.length, errores: res.errores.length };
   };
-  console.log('JurisFlow v2: ejecuta  await jurisflowExtraer(2013, 2026)');
+  console.log('JurisFlow v3 (nacional) listo. Ejecuta:  await jurisflowExtraer()');
 })();

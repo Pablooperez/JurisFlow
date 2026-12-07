@@ -19,8 +19,11 @@ def write_report(run_dir: Path, meta: dict) -> None:
     sig, psig, cov, covs = r("senales_demanda.csv"), r("senales_pendencia.csv"), r("cobertura_intervalos.csv"), r("cobertura_pendencia.csv")
     calidad = pd.read_csv(run_dir.parents[2] / "data" / "processed" / "calidad_por_serie.csv")
 
-    principales = ["Persistencia", "Seasonal Naive", "Ridge (judicial)", "Ridge (judicial + EPA)", "HGB (judicial)",
-                   "HGB (judicial + EPA)", "SARIMA", "Media Ridge + SARIMA"]
+    principales = ["Persistencia", "Seasonal Naive", "Ridge (judicial)", "Ridge (judicial + EPA)", "Ridge (judicial + nacional)",
+                   "HGB (judicial)", "HGB (judicial + EPA)", "CatBoost (judicial + nacional)", "CatBoost (judicial + nacional + EPA)",
+                   "SARIMA", "ETS (Holt-Winters amortiguado)", "Media Ridge + SARIMA", "Ensamblado ponderado"]
+    pesos = r("pesos_ensamblado.csv").pivot_table(index="modelo", columns=["var", "h"], values="peso").round(2)
+    v2 = r("seleccion_regla_v2.csv")
     piv = lambda sp: met[(met["split"] == sp) & met["modelo"].isin(principales)].pivot_table(  # noqa: E731
         index="modelo", columns=["var", "h"], values="WAPE_%").round(1)
 
@@ -66,7 +69,16 @@ def write_report(run_dir: Path, meta: dict) -> None:
         "## Flujos: ingresados y resueltos (WAPE %, menor es mejor)", "",
         "### Validación 2023–2024", "", piv("validacion").to_markdown(), "",
         "### Diagnóstico 2025–2026", "", piv("diagnostico").to_markdown(), "",
-        "### Modelo elegido por objetivo (solo validación)", "", _md(sel, ".2f"), "",
+        "### Regla de selección", "",
+        "Por defecto se usa el **ensamblado ponderado con pesos móviles**: en cada origen, los pesos (≥ 0 y que suman 1) se "
+        "recalculan con los errores de todas las previsiones cuyo resultado ya se conocía, así que se adaptan a cambios de régimen "
+        "usando solo el pasado. Otro candidato lo sustituye solo si mejora el WAPE de validación con probabilidad ≥ 0,90 en un "
+        "bootstrap por orígenes. **Transparencia:** esta regla, la variante del ensamblado (elegida en validación entre pesos fijos o "
+        "móviles, con o sin componentes EPA) y los nuevos algoritmos se añadieron el 7-dic-2026 tras haber visto los resultados de "
+        "2025–2026 de la versión 2. Por eso el diagnóstico tampoco es ciego para esta versión; la prueba ciega será 2026T3.", "",
+        "### Modelo elegido por objetivo", "", _md(sel, ".2f"), "",
+        "Regla de la versión 2 (menor WAPE de validación, sin protección frente al ruido), para comparar:", "", _md(v2, ".2f"), "",
+        "### Pesos actuales del ensamblado (con todo lo observado)", "", pesos.to_markdown(), "",
         "### Fiabilidad en el diagnóstico (informativa, no se usa para elegir)", "", _md(pd.DataFrame(meta["fiabilidad_flujos"]), ".1f"), "",
         "Donde el modelo elegido no supera a la referencia en el diagnóstico, la app lo marca como de baja fiabilidad y muestra la referencia. "
         "A +3 y +4 trimestres, los modelos con EPA elegidos en validación empeoran tras la reforma de 2025.", "",

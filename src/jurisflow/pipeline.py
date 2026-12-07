@@ -186,8 +186,9 @@ def main(fecha_emision: str | None = None) -> dict:
     run_dir = OUT / "runs" / run_id
     run_dir.mkdir(parents=True, exist_ok=True)
 
-    panel = D.build_panel(fecha_emision=fecha)
-    D.save_processed(panel)
+    panel_todo = D.build_panel(fecha_emision=fecha)
+    D.save_processed(panel_todo)
+    panel = panel_todo[panel_todo["modelable"]].copy()  # excluye Mercantil donde no hay juzgados
     last = panel.loc[panel["publicado"], "q"].max()
 
     # Flujos
@@ -200,6 +201,9 @@ def main(fecha_emision: str | None = None) -> dict:
     M.metrics(preds, by=("split", "area", "var", "h", "modelo")).to_csv(run_dir / "metricas_por_area.csv", index=False)
     sel = M.select_per_target(preds)
     sel.to_csv(run_dir / "seleccion_modelos.csv", index=False)
+    M.select_min_wape(preds).to_csv(run_dir / "seleccion_regla_v2.csv", index=False)
+    pesos = M.ensemble_weights(preds)  # pesos con todo lo ya observado: se usan para prever el futuro
+    pesos.to_csv(run_dir / "pesos_ensamblado.csv", index=False)
     flow_sel = preds.merge(sel[["var", "h", "modelo"]], on=["var", "h", "modelo"])
     # Fiabilidad: ¿el modelo elegido en validación supera a la referencia en el diagnóstico?
     # (Se informa; NO se usa para volver a elegir, porque el diagnóstico ya no es ciego.)
@@ -214,7 +218,8 @@ def main(fecha_emision: str | None = None) -> dict:
     # Ablación EPA y reforma (mismas claves, mismos periodos)
     pares = [("Ridge (judicial)", "Ridge (judicial + EPA)"), ("Ridge (judicial)", "Ridge (judicial + EPA retardos 1,2,4)"),
              ("HGB (judicial)", "HGB (judicial + EPA)"), ("HGB (judicial)", "HGB (judicial + EPA retardos 1,2,4)"),
-             ("Ridge (judicial)", "Ridge (judicial + reforma)")]
+             ("Ridge (judicial)", "Ridge (judicial + reforma)"), ("Ridge (judicial)", "Ridge (judicial + nacional)"),
+             ("CatBoost (judicial + nacional)", "CatBoost (judicial + nacional + EPA)")]
     abl = []
     p2 = preds.assign(periodo_reforma=np.where(preds["objetivo_q"] >= M.REFORMA_VIGOR, "tras la reforma", "antes de la reforma"))
     for base, alt in pares:
@@ -269,7 +274,7 @@ def main(fecha_emision: str | None = None) -> dict:
     cov_stock.to_csv(run_dir / "cobertura_pendencia.csv", index=False)
 
     # Previsión actual
-    fc, expl, fc_log = M.forecast(panel, sel)
+    fc, expl, fc_log = M.forecast(panel, sel, pesos)
     fc = fc.merge(qt[["var", "h", "area", "lo", "hi"]], on=["var", "h", "area"], how="left")
     fc["y_lo"] = M._unlog(M._log(fc["y_pred"]) + fc["lo"])
     fc["y_hi"] = M._unlog(M._log(fc["y_pred"]) + fc["hi"])
@@ -326,6 +331,8 @@ def main(fecha_emision: str | None = None) -> dict:
                   "macroF1_validacion": rinfo["macroF1_validacion"], "cuantiles_error_acumulado": rinfo["cuantiles_error_acumulado"],
                   "umbral_episodio": R.UMBRAL_EPISODIO, "umbral_presion": R.UMBRAL_PRESION},
         "train": f"hasta {lab(M.TRAIN_END)}", "validacion": "2023T1–2024T4", "diagnostico": f"2025T1–{lab(last)} (ya inspeccionado en v1)",
+        "n_series": int(panel.groupby(["provincia", "area"]).ngroups), "n_provincias": int(panel["provincia"].nunique()),
+        "regla_seleccion": "Ensamblado ponderado (pesos móviles) por defecto; otro modelo solo si mejora el WAPE de validación con prob. bootstrap ≥ 0,90",
         "sarima": {"ajustes": len(sar_log), "con_orden_descartado_por_convergencia": int(sum("convergencia" in s["avisos"] for s in sar_log)),
                    "fallback_seasonal_naive": int(sum(s["fallback"] for s in sar_log))},
         "entorno": {"python": platform.python_version(), "sistema": platform.platform(),

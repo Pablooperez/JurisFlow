@@ -1,5 +1,5 @@
-"""Descarga las tasas de paro, empleo y actividad de la EPA (INE, tabla 65349) para
-Alicante, Castellón y Valencia y escribe data/raw/ine/epa_65349_cv.csv.
+"""Descarga las tasas de paro, empleo y actividad de la EPA (INE, tabla 65349) para las
+52 provincias y escribe data/raw/ine/epa_65349.csv (y epa_65349_cv.csv con la Comunitat Valenciana).
 
     python scripts/actualizar_epa.py
 
@@ -16,8 +16,11 @@ import urllib.request
 from pathlib import Path
 
 URL = "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/65349?nult=80"
-OUT = Path(__file__).resolve().parents[1] / "data" / "raw" / "ine" / "epa_65349_cv.csv"
-PROV = {"Alicante": "03", "Castell": "12", "Valencia/": "46"}
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "data" / "raw" / "ine" / "epa_65349.csv"
+import sys  # noqa: E402
+sys.path.insert(0, str(ROOT / "src"))
+from jurisflow.provincias import codigo_por_nombre  # noqa: E402
 
 
 def main() -> None:
@@ -33,9 +36,11 @@ def main() -> None:
         name = s["Nombre"]
         if "Ambos sexos" not in name:
             continue
-        code = next((c for k, c in PROV.items() if k in name), None)
+        partes = [x.strip() for x in name.split(".") if x.strip()]
+        # «Tasa de paro de la población. Valencia/València. Ambos sexos. Total.»
+        code = codigo_por_nombre(partes[1]) if len(partes) > 1 else None
         if code is None:
-            continue
+            continue  # Total Nacional u otros agregados
         kind = "tasa_actividad" if "actividad" in name else "tasa_paro" if "paro" in name else "tasa_empleo"
         for x in s["Data"]:
             if x["Anyo"] < 2012 or x["Valor"] is None:
@@ -49,7 +54,12 @@ def main() -> None:
         for (code, per) in sorted(rows):
             v = rows[(code, per)]
             w.writerow([code, per, v.get("tasa_actividad"), v.get("tasa_paro"), v.get("tasa_empleo")])
-    print(f"{OUT}: {len(rows)} filas")
+    print(f"{OUT}: {len(rows)} filas · {len({c for c, _ in rows})} provincias")
+    cv = OUT.parent / "epa_65349_cv.csv"
+    with OUT.open(encoding="utf-8") as f, cv.open("w", encoding="utf-8", newline="") as g:
+        for i, line in enumerate(f):
+            if i == 0 or line[:2] in ("03", "12", "46"):
+                g.write(line)
 
 
 if __name__ == "__main__":

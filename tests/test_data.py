@@ -13,7 +13,7 @@ def panel():
 
 
 def test_rejilla_completa_sin_expansion(panel):
-    assert len(panel) == 3 * 4 * 54 == 648
+    assert len(panel) == len(D.PROVINCIAS) * 4 * 54
     assert not panel.duplicated(D.KEYS).any()
     assert set(panel.groupby(["provincia", "area"]).size()) == {54}
 

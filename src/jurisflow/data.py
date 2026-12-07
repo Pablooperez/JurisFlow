@@ -23,7 +23,19 @@ ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data" / "raw"
 PROCESSED = ROOT / "data" / "processed"
 
-PROVINCIAS = {"03": "Alicante", "12": "Castellón", "46": "Valencia"}
+from .provincias import COMUNIDAD, PROVINCIAS as CATALOGO_PROVINCIAS  # noqa: E402
+
+
+def _provincias_en_datos() -> dict[str, str]:
+    """Provincias con datos en data/raw/cgpj (3 en la Comunitat Valenciana, 52 tras el extractor nacional)."""
+    f = RAW / "cgpj" / "cgpj_social.csv"
+    if not f.exists():
+        return dict(CATALOGO_PROVINCIAS)
+    cods = sorted(pd.read_csv(f, dtype={"provincia": str}, usecols=["provincia"])["provincia"].unique())
+    return {c: CATALOGO_PROVINCIAS.get(c, c) for c in cods}
+
+
+PROVINCIAS = _provincias_en_datos()
 AREAS = {
     "social": "Social",
     "mercantil": "Mercantil",
@@ -56,7 +68,7 @@ def _check_unique(df: pd.DataFrame, keys: list[str], fuente: str) -> None:
 
 
 def _check_codes(df: pd.DataFrame, fuente: str) -> None:
-    bad = ~df["provincia"].isin(PROVINCIAS)
+    bad = ~df["provincia"].isin(CATALOGO_PROVINCIAS)
     if bad.any():
         raise DataValidationError(f"Códigos de provincia desconocidos en {fuente}: {sorted(df.loc[bad, 'provincia'].unique())}")
 
@@ -79,6 +91,8 @@ def validate_cgpj_rows(d: pd.DataFrame, fuente: str) -> tuple[pd.DataFrame, pd.D
 
 def load_cgpj_raw(area: str) -> tuple[pd.DataFrame, pd.DataFrame]:
     d = pd.read_csv(RAW / "cgpj" / f"cgpj_{area}.csv", dtype={"provincia": str})
+    if "sin_organos" not in d:
+        d["sin_organos"] = 0
     d, rej = validate_cgpj_rows(d, f"cgpj_{area}.csv")
     d = d.assign(origen_dato="ficha_trimestral")
     anual = RAW / "cgpj" / f"cgpj_{area}_anual.csv"
@@ -118,7 +132,8 @@ def load_cgpj() -> tuple[pd.DataFrame, pd.DataFrame]:
 
 
 def load_epa() -> pd.DataFrame:
-    e = pd.read_csv(RAW / "ine" / "epa_65349_cv.csv", dtype={"provincia": str})
+    nacional = RAW / "ine" / "epa_65349.csv"
+    e = pd.read_csv(nacional if nacional.exists() else RAW / "ine" / "epa_65349_cv.csv", dtype={"provincia": str})
     _check_codes(e, "EPA")
     _check_unique(e, ["provincia", "periodo"], "EPA")
     for c in ["tasa_actividad", "tasa_paro", "tasa_empleo"]:
@@ -156,8 +171,23 @@ def build_panel(last_q: str | None = None, fecha_emision: str | pd.Timestamp | N
     df["trimestre"] = df["q"].dt.quarter
     df["anio"] = df["q"].dt.year
     df["periodo"] = df["q"].astype(str).str.replace("Q", "T")
-    df["provincia_nombre"] = df["provincia"].map(PROVINCIAS)
+    df["provincia_nombre"] = df["provincia"].map(CATALOGO_PROVINCIAS)
+    df["comunidad"] = df["provincia"].map(COMUNIDAD)
+    df = _variables_nacionales(df)
+    # Series modelables: con datos y con actividad (excluye Mercantil donde no hay juzgados)
+    act = df.groupby(["provincia", "area"])["ingresados"].transform(lambda x: (x.fillna(0) > 0).sum())
+    df["modelable"] = act >= 16
     return df
+
+
+def _variables_nacionales(df: pd.DataFrame) -> pd.DataFrame:
+    """Variación interanual mediana del área en todas las provincias (señal común, publicada a la vez)."""
+    out = df.copy()
+    g = out.groupby(["provincia", "area"], sort=False)
+    for c, n in [("ingresados", "nac_yoy_ing"), ("resueltos", "nac_yoy_res")]:
+        yoy = np.log(out[c] + 1) - np.log(g[c].shift(4) + 1)
+        out[n] = yoy.groupby([out["area"], out["q"]]).transform("median")
+    return out
 
 
 def mask_unavailable(df: pd.DataFrame, fecha_emision) -> pd.DataFrame:

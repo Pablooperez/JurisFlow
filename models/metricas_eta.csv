@@ -1,25 +1,34 @@
 split,h,metodo,n,MAE_meses
-diagnostico,1,Modelo (stock y resoluciones previstos),72,1.6686853456732864
+diagnostico,1,Modelo (stock y resoluciones previstos),72,1.9437792279786825
 diagnostico,1,Persistencia del ETA,72,2.3951529292889866
 diagnostico,1,ETA del mismo trimestre del año anterior,72,1.7907947701642049
-diagnostico,2,Modelo (stock y resoluciones previstos),72,1.999330330631345
+diagnostico,2,Modelo (stock y resoluciones previstos),72,2.321294810977497
 diagnostico,2,Persistencia del ETA,72,2.999275239731278
 diagnostico,2,ETA del mismo trimestre del año anterior,72,1.7907947701642049
 diagnostico,3,Modelo (stock y resoluciones previstos),72,2.239009875554407
 diagnostico,3,Persistencia del ETA,72,3.030233160978746
 diagnostico,3,ETA del mismo trimestre del año anterior,72,1.7907947701642049
-diagnostico,4,Modelo (stock y resoluciones previstos),72,2.5436815776573476
+diagnostico,4,Modelo (stock y resoluciones previstos),72,3.0178893089212044
 diagnostico,4,Persistencia del ETA,72,1.7907947701642049
 diagnostico,4,ETA del mismo trimestre del año anterior,72,1.7907947701642049
-validacion,1,Modelo (stock y resoluciones previstos),96,2.6600974270817366
+interna,1,Modelo (stock y resoluciones previstos),36,2.116111517376902
+interna,1,Persistencia del ETA,36,2.6788406385156875
+interna,1,ETA del mismo trimestre del año anterior,36,2.2017715839126257
+interna,2,Modelo (stock y resoluciones previstos),24,2.008528336322889
+interna,2,Persistencia del ETA,24,2.9385494506541234
+interna,2,ETA del mismo trimestre del año anterior,24,2.1323030804254413
+interna,3,Modelo (stock y resoluciones previstos),12,1.3899205455758548
+interna,3,Persistencia del ETA,12,1.7185499076601651
+interna,3,ETA del mismo trimestre del año anterior,12,1.1640827686308535
+validacion,1,Modelo (stock y resoluciones previstos),96,2.7225891105073594
 validacion,1,Persistencia del ETA,96,3.728604841602555
 validacion,1,ETA del mismo trimestre del año anterior,96,3.3287071124813044
-validacion,2,Modelo (stock y resoluciones previstos),84,2.2421911293802492
-validacion,2,Persistencia del ETA,84,2.9459455330523565
-validacion,2,ETA del mismo trimestre del año anterior,84,2.926267398258914
-validacion,3,Modelo (stock y resoluciones previstos),72,2.422384340469676
-validacion,3,Persistencia del ETA,72,3.337686189138848
-validacion,3,ETA del mismo trimestre del año anterior,72,2.979712875748362
-validacion,4,Modelo (stock y resoluciones previstos),60,3.0152299569580636
-validacion,4,Persistencia del ETA,60,3.097736693619803
-validacion,4,ETA del mismo trimestre del año anterior,60,3.097736693619803
+validacion,2,Modelo (stock y resoluciones previstos),96,3.0807829764111943
+validacion,2,Persistencia del ETA,96,3.082648430725539
+validacion,2,ETA del mismo trimestre del año anterior,96,3.3287071124813044
+validacion,3,Modelo (stock y resoluciones previstos),96,2.8891977867048184
+validacion,3,Persistencia del ETA,96,3.506342129811404
+validacion,3,ETA del mismo trimestre del año anterior,96,3.3287071124813044
+validacion,4,Modelo (stock y resoluciones previstos),96,3.1744435165671825
+validacion,4,Persistencia del ETA,96,3.3287071124813044
+validacion,4,ETA del mismo trimestre del año anterior,96,3.3287071124813044

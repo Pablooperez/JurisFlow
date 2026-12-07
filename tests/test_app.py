@@ -12,8 +12,8 @@ APP = str(Path(__file__).resolve().parents[1] / "app" / "streamlit_app.py")
 def test_app_sin_errores(prov, area):
     at = st_testing.AppTest.from_file(APP, default_timeout=120)
     at.run()
-    at.sidebar.selectbox[0].set_value(prov)
-    at.sidebar.selectbox[1].set_value(area)
+    at.sidebar.selectbox[1].set_value(prov)
+    at.sidebar.selectbox[2].set_value(area)
     at.run()
     assert not at.exception, at.exception
     for key in ["hr", "he", "hx"]:
@@ -21,7 +21,7 @@ def test_app_sin_errores(prov, area):
             at.radio(key=key).set_value(h)
             at.run()
             assert not at.exception, (key, h, at.exception)
-    at.selectbox[0].set_value(0)  # intervención en un trimestre pasado: debe avisar, no fallar
+    at.selectbox(key="ini").set_value(0)  # intervención en un trimestre pasado: debe avisar, no fallar
     at.run()
     assert not at.exception
     assert any("ya terminó" in w.value for w in at.warning)

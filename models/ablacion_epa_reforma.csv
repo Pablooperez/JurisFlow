@@ -63,6 +63,38 @@ diagnostico,tras la reforma,social,resueltos,1,Ridge (judicial),Ridge (judicial 
 diagnostico,tras la reforma,social,resueltos,2,Ridge (judicial),Ridge (judicial + EPA),10.529451286023933,16.22119515598705,15,-5.691743869963117
 diagnostico,tras la reforma,social,resueltos,3,Ridge (judicial),Ridge (judicial + EPA),13.628014556989003,17.801994850992166,15,-4.173980294003163
 diagnostico,tras la reforma,social,resueltos,4,Ridge (judicial),Ridge (judicial + EPA),10.878233694475911,17.973617937018396,15,-7.095384242542485
+interna,antes de la reforma,civil,ingresados,1,Ridge (judicial),Ridge (judicial + EPA),13.092979223811666,11.796870026263148,24,1.2961091975485175
+interna,antes de la reforma,civil,ingresados,2,Ridge (judicial),Ridge (judicial + EPA),14.893141528807226,12.4822845668891,24,2.4108569619181264
+interna,antes de la reforma,civil,ingresados,3,Ridge (judicial),Ridge (judicial + EPA),17.29282937164528,17.38163580212436,24,-0.08880643047908165
+interna,antes de la reforma,civil,ingresados,4,Ridge (judicial),Ridge (judicial + EPA),10.658350089398768,10.175011047093937,24,0.4833390423048307
+interna,antes de la reforma,civil,resueltos,1,Ridge (judicial),Ridge (judicial + EPA),21.557990136615775,21.126555921271063,24,0.43143421534471216
+interna,antes de la reforma,civil,resueltos,2,Ridge (judicial),Ridge (judicial + EPA),21.414502789427253,20.093580469359917,24,1.3209223200673357
+interna,antes de la reforma,civil,resueltos,3,Ridge (judicial),Ridge (judicial + EPA),23.91244866853773,24.87919318273148,24,-0.9667445141937492
+interna,antes de la reforma,civil,resueltos,4,Ridge (judicial),Ridge (judicial + EPA),13.049688903366693,13.339177069629766,24,-0.28948816626307305
+interna,antes de la reforma,contencioso,ingresados,1,Ridge (judicial),Ridge (judicial + EPA),17.151319863389407,17.014355171387,24,0.13696469200240813
+interna,antes de la reforma,contencioso,ingresados,2,Ridge (judicial),Ridge (judicial + EPA),21.072910643399606,22.43365043514633,24,-1.3607397917467239
+interna,antes de la reforma,contencioso,ingresados,3,Ridge (judicial),Ridge (judicial + EPA),14.006032498823185,13.999823926590897,24,0.006208572232287324
+interna,antes de la reforma,contencioso,ingresados,4,Ridge (judicial),Ridge (judicial + EPA),18.10289770014379,21.739018246982887,24,-3.6361205468390985
+interna,antes de la reforma,contencioso,resueltos,1,Ridge (judicial),Ridge (judicial + EPA),31.465838785558734,29.55563577316414,24,1.910203012394593
+interna,antes de la reforma,contencioso,resueltos,2,Ridge (judicial),Ridge (judicial + EPA),26.801863784469585,26.841860256759986,24,-0.03999647229040093
+interna,antes de la reforma,contencioso,resueltos,3,Ridge (judicial),Ridge (judicial + EPA),27.630946710948297,29.322571295423913,24,-1.6916245844756155
+interna,antes de la reforma,contencioso,resueltos,4,Ridge (judicial),Ridge (judicial + EPA),20.07796612593321,19.587835924830674,24,0.49013020110253436
+interna,antes de la reforma,mercantil,ingresados,1,Ridge (judicial),Ridge (judicial + EPA),15.466441553488178,13.57408931147583,24,1.8923522420123469
+interna,antes de la reforma,mercantil,ingresados,2,Ridge (judicial),Ridge (judicial + EPA),22.212970756891718,20.78149502709999,24,1.4314757297917282
+interna,antes de la reforma,mercantil,ingresados,3,Ridge (judicial),Ridge (judicial + EPA),23.58214220457591,22.45097909147627,24,1.131163113099639
+interna,antes de la reforma,mercantil,ingresados,4,Ridge (judicial),Ridge (judicial + EPA),14.83477585760683,17.551707776513382,24,-2.7169319189065515
+interna,antes de la reforma,mercantil,resueltos,1,Ridge (judicial),Ridge (judicial + EPA),25.48158614330458,24.10739337352733,24,1.374192769777249
+interna,antes de la reforma,mercantil,resueltos,2,Ridge (judicial),Ridge (judicial + EPA),23.41746267089752,22.513749384104944,24,0.903713286792577
+interna,antes de la reforma,mercantil,resueltos,3,Ridge (judicial),Ridge (judicial + EPA),23.99702723526066,23.789450011154226,24,0.20757722410643353
+interna,antes de la reforma,mercantil,resueltos,4,Ridge (judicial),Ridge (judicial + EPA),18.467911964341912,18.79109929565194,24,-0.3231873313100273
+interna,antes de la reforma,social,ingresados,1,Ridge (judicial),Ridge (judicial + EPA),12.056716066729724,11.352698931130606,24,0.704017135599118
+interna,antes de la reforma,social,ingresados,2,Ridge (judicial),Ridge (judicial + EPA),15.594267807388114,14.24315642345061,24,1.3511113839375035
+interna,antes de la reforma,social,ingresados,3,Ridge (judicial),Ridge (judicial + EPA),12.275439331290018,11.765005393534796,24,0.5104339377552218
+interna,antes de la reforma,social,ingresados,4,Ridge (judicial),Ridge (judicial + EPA),14.733480718491572,10.563589113287305,24,4.169891605204267
+interna,antes de la reforma,social,resueltos,1,Ridge (judicial),Ridge (judicial + EPA),30.189619464261444,29.18934270306061,24,1.0002767612008334
+interna,antes de la reforma,social,resueltos,2,Ridge (judicial),Ridge (judicial + EPA),29.951741347692916,28.625375004662512,24,1.3263663430304042
+interna,antes de la reforma,social,resueltos,3,Ridge (judicial),Ridge (judicial + EPA),32.48685649257722,34.30674422441368,24,-1.8198877318364595
+interna,antes de la reforma,social,resueltos,4,Ridge (judicial),Ridge (judicial + EPA),24.660966805385723,24.890754886918998,24,-0.22978808153327535
 validacion,antes de la reforma,civil,ingresados,1,Ridge (judicial),Ridge (judicial + EPA),9.395374496516562,9.932536944082957,24,-0.537162447566395
 validacion,antes de la reforma,civil,ingresados,2,Ridge (judicial),Ridge (judicial + EPA),8.443083553390759,8.462677895783141,24,-0.019594342392382558
 validacion,antes de la reforma,civil,ingresados,3,Ridge (judicial),Ridge (judicial + EPA),8.79863987433601,8.261510173221913,24,0.5371297011140967
@@ -159,6 +191,38 @@ diagnostico,tras la reforma,social,resueltos,1,Ridge (judicial),"Ridge (judicial
 diagnostico,tras la reforma,social,resueltos,2,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",10.529451286023933,10.277519910542448,15,0.2519313754814849
 diagnostico,tras la reforma,social,resueltos,3,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",13.628014556989003,13.950059764486843,15,-0.3220452074978404
 diagnostico,tras la reforma,social,resueltos,4,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",10.878233694475911,11.763657561890147,15,-0.8854238674142358
+interna,antes de la reforma,civil,ingresados,1,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",13.092979223811666,13.001779129795858,24,0.09120009401580731
+interna,antes de la reforma,civil,ingresados,2,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",14.893141528807226,14.619791877303319,24,0.27334965150390644
+interna,antes de la reforma,civil,ingresados,3,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",17.29282937164528,18.056658932558424,24,-0.7638295609131447
+interna,antes de la reforma,civil,ingresados,4,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",10.658350089398768,10.565085016237646,24,0.0932650731611222
+interna,antes de la reforma,civil,resueltos,1,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",21.557990136615775,22.52683876617157,24,-0.9688486295557937
+interna,antes de la reforma,civil,resueltos,2,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",21.414502789427253,21.69167854083755,24,-0.27717575141029727
+interna,antes de la reforma,civil,resueltos,3,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",23.91244866853773,25.47852180900513,24,-1.5660731404673989
+interna,antes de la reforma,civil,resueltos,4,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",13.049688903366693,14.13532402657641,24,-1.0856351232097161
+interna,antes de la reforma,contencioso,ingresados,1,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",17.151319863389407,17.97498717012078,24,-0.8236673067313731
+interna,antes de la reforma,contencioso,ingresados,2,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",21.072910643399606,21.650715754726118,24,-0.5778051113265121
+interna,antes de la reforma,contencioso,ingresados,3,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",14.006032498823185,13.969032487929308,24,0.037000010893876834
+interna,antes de la reforma,contencioso,ingresados,4,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",18.10289770014379,19.838031712316685,24,-1.735134012172896
+interna,antes de la reforma,contencioso,resueltos,1,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",31.465838785558734,32.48882706508781,24,-1.022988279529077
+interna,antes de la reforma,contencioso,resueltos,2,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",26.801863784469585,27.50992671826046,24,-0.7080629337908739
+interna,antes de la reforma,contencioso,resueltos,3,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",27.630946710948297,29.273839978621226,24,-1.6428932676729282
+interna,antes de la reforma,contencioso,resueltos,4,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",20.07796612593321,20.72146633499504,24,-0.6435002090618305
+interna,antes de la reforma,mercantil,ingresados,1,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",15.466441553488178,14.623241542560553,24,0.8432000109276245
+interna,antes de la reforma,mercantil,ingresados,2,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",22.212970756891718,22.04678318861744,24,0.16618756827427816
+interna,antes de la reforma,mercantil,ingresados,3,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",23.58214220457591,24.619621787714717,24,-1.0374795831388077
+interna,antes de la reforma,mercantil,ingresados,4,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",14.83477585760683,16.89455546430305,24,-2.0597796066962193
+interna,antes de la reforma,mercantil,resueltos,1,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",25.48158614330458,26.151368939322765,24,-0.6697827960181861
+interna,antes de la reforma,mercantil,resueltos,2,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",23.41746267089752,23.74316361751904,24,-0.32570094662152016
+interna,antes de la reforma,mercantil,resueltos,3,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",23.99702723526066,26.01371686155609,24,-2.016689626295431
+interna,antes de la reforma,mercantil,resueltos,4,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",18.467911964341912,19.07200751844286,24,-0.6040955541009474
+interna,antes de la reforma,social,ingresados,1,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",12.056716066729724,12.792409768786206,24,-0.7356937020564818
+interna,antes de la reforma,social,ingresados,2,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",15.594267807388114,15.33738976867294,24,0.2568780387151737
+interna,antes de la reforma,social,ingresados,3,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",12.275439331290018,12.57480691592347,24,-0.29936758463345114
+interna,antes de la reforma,social,ingresados,4,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",14.733480718491572,12.431499765596309,24,2.3019809528952635
+interna,antes de la reforma,social,resueltos,1,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",30.189619464261444,31.24798897361603,24,-1.0583695093545877
+interna,antes de la reforma,social,resueltos,2,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",29.951741347692916,30.050593634804866,24,-0.09885228711194927
+interna,antes de la reforma,social,resueltos,3,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",32.48685649257722,34.68088033831823,24,-2.1940238457410146
+interna,antes de la reforma,social,resueltos,4,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",24.660966805385723,25.2461430744455,24,-0.5851762690597759
 validacion,antes de la reforma,civil,ingresados,1,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",9.395374496516562,9.749721830113884,24,-0.35434733359732284
 validacion,antes de la reforma,civil,ingresados,2,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",8.443083553390759,8.563664548256797,24,-0.1205809948660388
 validacion,antes de la reforma,civil,ingresados,3,Ridge (judicial),"Ridge (judicial + EPA retardos 1,2,4)",8.79863987433601,9.043670658983878,24,-0.24503078464786832
@@ -255,6 +319,38 @@ diagnostico,tras la reforma,social,resueltos,1,HGB (judicial),HGB (judicial + EP
 diagnostico,tras la reforma,social,resueltos,2,HGB (judicial),HGB (judicial + EPA),23.259215065568423,30.475727175765453,15,-7.21651211019703
 diagnostico,tras la reforma,social,resueltos,3,HGB (judicial),HGB (judicial + EPA),21.343992623041366,19.131851300255622,15,2.212141322785744
 diagnostico,tras la reforma,social,resueltos,4,HGB (judicial),HGB (judicial + EPA),24.506846986669157,25.116379281775263,15,-0.6095322951061064
+interna,antes de la reforma,civil,ingresados,1,HGB (judicial),HGB (judicial + EPA),10.849999615690052,11.259746266668767,24,-0.40974665097871465
+interna,antes de la reforma,civil,ingresados,2,HGB (judicial),HGB (judicial + EPA),8.581751038073628,8.309728382733072,24,0.2720226553405567
+interna,antes de la reforma,civil,ingresados,3,HGB (judicial),HGB (judicial + EPA),15.895108036940165,15.540514736456746,24,0.35459330048341897
+interna,antes de la reforma,civil,ingresados,4,HGB (judicial),HGB (judicial + EPA),14.637081134545642,14.664503310561152,24,-0.027422176015509336
+interna,antes de la reforma,civil,resueltos,1,HGB (judicial),HGB (judicial + EPA),19.755391111820067,19.88564398936575,24,-0.13025287754568282
+interna,antes de la reforma,civil,resueltos,2,HGB (judicial),HGB (judicial + EPA),19.185762661042393,17.250216315882668,24,1.9355463451597252
+interna,antes de la reforma,civil,resueltos,3,HGB (judicial),HGB (judicial + EPA),21.637066224375182,21.712343746640318,24,-0.07527752226513584
+interna,antes de la reforma,civil,resueltos,4,HGB (judicial),HGB (judicial + EPA),17.561530284707416,18.386193942092653,24,-0.8246636573852371
+interna,antes de la reforma,contencioso,ingresados,1,HGB (judicial),HGB (judicial + EPA),18.556599600478457,20.682060377435967,24,-2.1254607769575102
+interna,antes de la reforma,contencioso,ingresados,2,HGB (judicial),HGB (judicial + EPA),23.027252180448098,24.126923055551657,24,-1.099670875103559
+interna,antes de la reforma,contencioso,ingresados,3,HGB (judicial),HGB (judicial + EPA),14.496897774008811,13.193076374819883,24,1.3038213991889283
+interna,antes de la reforma,contencioso,ingresados,4,HGB (judicial),HGB (judicial + EPA),19.47787822356118,20.144167061599827,24,-0.6662888380386462
+interna,antes de la reforma,contencioso,resueltos,1,HGB (judicial),HGB (judicial + EPA),36.8894866697223,31.65127998205853,24,5.238206687663773
+interna,antes de la reforma,contencioso,resueltos,2,HGB (judicial),HGB (judicial + EPA),26.111117617214116,26.39321268418404,24,-0.2820950669699229
+interna,antes de la reforma,contencioso,resueltos,3,HGB (judicial),HGB (judicial + EPA),30.1645651946438,30.49619450027421,24,-0.33162930563041115
+interna,antes de la reforma,contencioso,resueltos,4,HGB (judicial),HGB (judicial + EPA),22.51343096910519,23.92338914010719,24,-1.4099581710019997
+interna,antes de la reforma,mercantil,ingresados,1,HGB (judicial),HGB (judicial + EPA),10.978297987153264,14.803046716564678,24,-3.8247487294114144
+interna,antes de la reforma,mercantil,ingresados,2,HGB (judicial),HGB (judicial + EPA),14.684991519627987,15.435510567927862,24,-0.7505190482998749
+interna,antes de la reforma,mercantil,ingresados,3,HGB (judicial),HGB (judicial + EPA),19.93245106069989,19.234841394770466,24,0.6976096659294235
+interna,antes de la reforma,mercantil,ingresados,4,HGB (judicial),HGB (judicial + EPA),12.50884869729053,12.556119122700347,24,-0.04727042540981685
+interna,antes de la reforma,mercantil,resueltos,1,HGB (judicial),HGB (judicial + EPA),32.34412459930516,29.994822573107054,24,2.3493020261981066
+interna,antes de la reforma,mercantil,resueltos,2,HGB (judicial),HGB (judicial + EPA),23.843078895584373,24.436928551364048,24,-0.5938496557796746
+interna,antes de la reforma,mercantil,resueltos,3,HGB (judicial),HGB (judicial + EPA),24.37827512718093,24.963771743084852,24,-0.5854966159039208
+interna,antes de la reforma,mercantil,resueltos,4,HGB (judicial),HGB (judicial + EPA),23.611409671754224,27.130052496115393,24,-3.5186428243611694
+interna,antes de la reforma,social,ingresados,1,HGB (judicial),HGB (judicial + EPA),14.34108973302929,13.43442385125673,24,0.906665881772561
+interna,antes de la reforma,social,ingresados,2,HGB (judicial),HGB (judicial + EPA),14.206227450162014,15.463251611357174,24,-1.2570241611951598
+interna,antes de la reforma,social,ingresados,3,HGB (judicial),HGB (judicial + EPA),13.699517575805192,12.160289023556594,24,1.5392285522485984
+interna,antes de la reforma,social,ingresados,4,HGB (judicial),HGB (judicial + EPA),9.578917171502397,9.638079507321427,24,-0.059162335819030076
+interna,antes de la reforma,social,resueltos,1,HGB (judicial),HGB (judicial + EPA),31.513485252996837,29.045395162725043,24,2.4680900902717937
+interna,antes de la reforma,social,resueltos,2,HGB (judicial),HGB (judicial + EPA),29.47800866199994,25.82271574567123,24,3.655292916328712
+interna,antes de la reforma,social,resueltos,3,HGB (judicial),HGB (judicial + EPA),22.791051811746637,24.720331639250695,24,-1.9292798275040575
+interna,antes de la reforma,social,resueltos,4,HGB (judicial),HGB (judicial + EPA),25.72171295663976,27.47703000645878,24,-1.7553170498190198
 validacion,antes de la reforma,civil,ingresados,1,HGB (judicial),HGB (judicial + EPA),10.929803175393442,11.054291882554564,24,-0.12448870716112204
 validacion,antes de la reforma,civil,ingresados,2,HGB (judicial),HGB (judicial + EPA),8.802473776679337,9.005184524150451,24,-0.20271074747111406
 validacion,antes de la reforma,civil,ingresados,3,HGB (judicial),HGB (judicial + EPA),8.217461356885954,8.236636226822464,24,-0.019174869936509964
@@ -351,6 +447,38 @@ diagnostico,tras la reforma,social,resueltos,1,HGB (judicial),"HGB (judicial + E
 diagnostico,tras la reforma,social,resueltos,2,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",23.259215065568423,26.83780955580513,15,-3.578594490236707
 diagnostico,tras la reforma,social,resueltos,3,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",21.343992623041366,17.972898606191812,15,3.371094016849554
 diagnostico,tras la reforma,social,resueltos,4,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",24.506846986669157,23.350761624045933,15,1.156085362623223
+interna,antes de la reforma,civil,ingresados,1,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",10.849999615690052,10.828896098530992,24,0.02110351715906056
+interna,antes de la reforma,civil,ingresados,2,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",8.581751038073628,10.827838559909678,24,-2.246087521836049
+interna,antes de la reforma,civil,ingresados,3,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",15.895108036940165,15.461232724390111,24,0.43387531255005385
+interna,antes de la reforma,civil,ingresados,4,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",14.637081134545642,13.780356788629861,24,0.8567243459157812
+interna,antes de la reforma,civil,resueltos,1,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",19.755391111820067,18.553248778616723,24,1.2021423332033443
+interna,antes de la reforma,civil,resueltos,2,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",19.185762661042393,23.30324144373697,24,-4.117478782694576
+interna,antes de la reforma,civil,resueltos,3,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",21.637066224375182,24.173321257570695,24,-2.5362550331955127
+interna,antes de la reforma,civil,resueltos,4,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",17.561530284707416,21.163144533967685,24,-3.601614249260269
+interna,antes de la reforma,contencioso,ingresados,1,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",18.556599600478457,20.441461129912813,24,-1.8848615294343567
+interna,antes de la reforma,contencioso,ingresados,2,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",23.027252180448098,20.72623469960312,24,2.3010174808449797
+interna,antes de la reforma,contencioso,ingresados,3,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",14.496897774008811,15.243810116812726,24,-0.746912342803915
+interna,antes de la reforma,contencioso,ingresados,4,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",19.47787822356118,19.819890618859816,24,-0.34201239529863514
+interna,antes de la reforma,contencioso,resueltos,1,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",36.8894866697223,32.16965211829174,24,4.719834551430566
+interna,antes de la reforma,contencioso,resueltos,2,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",26.111117617214116,30.496684794979362,24,-4.385567177765246
+interna,antes de la reforma,contencioso,resueltos,3,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",30.1645651946438,29.780516387050735,24,0.38404880759306437
+interna,antes de la reforma,contencioso,resueltos,4,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",22.51343096910519,25.089790896638423,24,-2.5763599275332325
+interna,antes de la reforma,mercantil,ingresados,1,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",10.978297987153264,12.689386880063116,24,-1.7110888929098529
+interna,antes de la reforma,mercantil,ingresados,2,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",14.684991519627987,14.914237632580619,24,-0.22924611295263198
+interna,antes de la reforma,mercantil,ingresados,3,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",19.93245106069989,17.93418307348374,24,1.998267987216149
+interna,antes de la reforma,mercantil,ingresados,4,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",12.50884869729053,11.986262449846729,24,0.522586247443801
+interna,antes de la reforma,mercantil,resueltos,1,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",32.34412459930516,27.8188972221103,24,4.5252273771948595
+interna,antes de la reforma,mercantil,resueltos,2,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",23.843078895584373,26.38262199547255,24,-2.539543099888178
+interna,antes de la reforma,mercantil,resueltos,3,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",24.37827512718093,27.147382151043068,24,-2.769107023862137
+interna,antes de la reforma,mercantil,resueltos,4,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",23.611409671754224,28.58741569752779,24,-4.9760060257735645
+interna,antes de la reforma,social,ingresados,1,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",14.34108973302929,15.513592333512022,24,-1.1725026004827317
+interna,antes de la reforma,social,ingresados,2,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",14.206227450162014,13.026001721886791,24,1.1802257282752233
+interna,antes de la reforma,social,ingresados,3,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",13.699517575805192,12.62819893080655,24,1.0713186449986427
+interna,antes de la reforma,social,ingresados,4,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",9.578917171502397,9.494471936340771,24,0.08444523516162583
+interna,antes de la reforma,social,resueltos,1,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",31.513485252996837,27.754428947735445,24,3.7590563052613923
+interna,antes de la reforma,social,resueltos,2,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",29.47800866199994,32.31865582383879,24,-2.8406471618388487
+interna,antes de la reforma,social,resueltos,3,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",22.791051811746637,26.53465185964091,24,-3.7436000478942724
+interna,antes de la reforma,social,resueltos,4,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",25.72171295663976,29.23881179779404,24,-3.5170988411542794
 validacion,antes de la reforma,civil,ingresados,1,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",10.929803175393442,10.077459993409668,24,0.8523431819837732
 validacion,antes de la reforma,civil,ingresados,2,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",8.802473776679337,8.790712556375146,24,0.0117612203041908
 validacion,antes de la reforma,civil,ingresados,3,HGB (judicial),"HGB (judicial + EPA retardos 1,2,4)",8.217461356885954,8.611678980351908,24,-0.3942176234659538
@@ -447,6 +575,38 @@ diagnostico,tras la reforma,social,resueltos,1,Ridge (judicial),Ridge (judicial 
 diagnostico,tras la reforma,social,resueltos,2,Ridge (judicial),Ridge (judicial + reforma),10.529451286023933,15.427185350119894,15,-4.89773406409596
 diagnostico,tras la reforma,social,resueltos,3,Ridge (judicial),Ridge (judicial + reforma),13.628014556989003,13.730946532729085,15,-0.1029319757400824
 diagnostico,tras la reforma,social,resueltos,4,Ridge (judicial),Ridge (judicial + reforma),10.878233694475911,10.878233694475911,15,0.0
+interna,antes de la reforma,civil,ingresados,1,Ridge (judicial),Ridge (judicial + reforma),13.092979223811666,13.092979223811666,24,0.0
+interna,antes de la reforma,civil,ingresados,2,Ridge (judicial),Ridge (judicial + reforma),14.893141528807226,14.893141528807226,24,0.0
+interna,antes de la reforma,civil,ingresados,3,Ridge (judicial),Ridge (judicial + reforma),17.29282937164528,17.29282937164528,24,0.0
+interna,antes de la reforma,civil,ingresados,4,Ridge (judicial),Ridge (judicial + reforma),10.658350089398768,10.658350089398768,24,0.0
+interna,antes de la reforma,civil,resueltos,1,Ridge (judicial),Ridge (judicial + reforma),21.557990136615775,21.557990136615775,24,0.0
+interna,antes de la reforma,civil,resueltos,2,Ridge (judicial),Ridge (judicial + reforma),21.414502789427253,21.414502789427253,24,0.0
+interna,antes de la reforma,civil,resueltos,3,Ridge (judicial),Ridge (judicial + reforma),23.91244866853773,23.91244866853773,24,0.0
+interna,antes de la reforma,civil,resueltos,4,Ridge (judicial),Ridge (judicial + reforma),13.049688903366693,13.049688903366693,24,0.0
+interna,antes de la reforma,contencioso,ingresados,1,Ridge (judicial),Ridge (judicial + reforma),17.151319863389407,17.151319863389404,24,3.552713678800501e-15
+interna,antes de la reforma,contencioso,ingresados,2,Ridge (judicial),Ridge (judicial + reforma),21.072910643399606,21.072910643399606,24,0.0
+interna,antes de la reforma,contencioso,ingresados,3,Ridge (judicial),Ridge (judicial + reforma),14.006032498823185,14.006032498823185,24,0.0
+interna,antes de la reforma,contencioso,ingresados,4,Ridge (judicial),Ridge (judicial + reforma),18.10289770014379,18.10289770014379,24,0.0
+interna,antes de la reforma,contencioso,resueltos,1,Ridge (judicial),Ridge (judicial + reforma),31.465838785558734,31.465838785558727,24,7.105427357601002e-15
+interna,antes de la reforma,contencioso,resueltos,2,Ridge (judicial),Ridge (judicial + reforma),26.801863784469585,26.801863784469578,24,7.105427357601002e-15
+interna,antes de la reforma,contencioso,resueltos,3,Ridge (judicial),Ridge (judicial + reforma),27.630946710948297,27.630946710948297,24,0.0
+interna,antes de la reforma,contencioso,resueltos,4,Ridge (judicial),Ridge (judicial + reforma),20.07796612593321,20.07796612593322,24,-1.0658141036401503e-14
+interna,antes de la reforma,mercantil,ingresados,1,Ridge (judicial),Ridge (judicial + reforma),15.466441553488178,15.466441553488178,24,0.0
+interna,antes de la reforma,mercantil,ingresados,2,Ridge (judicial),Ridge (judicial + reforma),22.212970756891718,22.212970756891718,24,0.0
+interna,antes de la reforma,mercantil,ingresados,3,Ridge (judicial),Ridge (judicial + reforma),23.58214220457591,23.582142204575902,24,7.105427357601002e-15
+interna,antes de la reforma,mercantil,ingresados,4,Ridge (judicial),Ridge (judicial + reforma),14.83477585760683,14.83477585760683,24,0.0
+interna,antes de la reforma,mercantil,resueltos,1,Ridge (judicial),Ridge (judicial + reforma),25.48158614330458,25.48158614330458,24,0.0
+interna,antes de la reforma,mercantil,resueltos,2,Ridge (judicial),Ridge (judicial + reforma),23.41746267089752,23.41746267089752,24,0.0
+interna,antes de la reforma,mercantil,resueltos,3,Ridge (judicial),Ridge (judicial + reforma),23.99702723526066,23.99702723526066,24,0.0
+interna,antes de la reforma,mercantil,resueltos,4,Ridge (judicial),Ridge (judicial + reforma),18.467911964341912,18.467911964341912,24,0.0
+interna,antes de la reforma,social,ingresados,1,Ridge (judicial),Ridge (judicial + reforma),12.056716066729724,12.056716066729724,24,0.0
+interna,antes de la reforma,social,ingresados,2,Ridge (judicial),Ridge (judicial + reforma),15.594267807388114,15.594267807388114,24,0.0
+interna,antes de la reforma,social,ingresados,3,Ridge (judicial),Ridge (judicial + reforma),12.275439331290018,12.275439331290018,24,0.0
+interna,antes de la reforma,social,ingresados,4,Ridge (judicial),Ridge (judicial + reforma),14.733480718491572,14.733480718491572,24,0.0
+interna,antes de la reforma,social,resueltos,1,Ridge (judicial),Ridge (judicial + reforma),30.189619464261444,30.189619464261437,24,7.105427357601002e-15
+interna,antes de la reforma,social,resueltos,2,Ridge (judicial),Ridge (judicial + reforma),29.951741347692916,29.951741347692916,24,0.0
+interna,antes de la reforma,social,resueltos,3,Ridge (judicial),Ridge (judicial + reforma),32.48685649257722,32.48685649257721,24,7.105427357601002e-15
+interna,antes de la reforma,social,resueltos,4,Ridge (judicial),Ridge (judicial + reforma),24.660966805385723,24.660966805385723,24,0.0
 validacion,antes de la reforma,civil,ingresados,1,Ridge (judicial),Ridge (judicial + reforma),9.395374496516562,9.395374496516562,24,0.0
 validacion,antes de la reforma,civil,ingresados,2,Ridge (judicial),Ridge (judicial + reforma),8.443083553390759,8.443083553390759,24,0.0
 validacion,antes de la reforma,civil,ingresados,3,Ridge (judicial),Ridge (judicial + reforma),8.79863987433601,8.79863987433601,24,0.0
@@ -479,3 +639,259 @@ validacion,antes de la reforma,social,resueltos,1,Ridge (judicial),Ridge (judici
 validacion,antes de la reforma,social,resueltos,2,Ridge (judicial),Ridge (judicial + reforma),13.756874566749364,13.756874566749364,24,0.0
 validacion,antes de la reforma,social,resueltos,3,Ridge (judicial),Ridge (judicial + reforma),11.558822660702791,11.558822660702791,24,0.0
 validacion,antes de la reforma,social,resueltos,4,Ridge (judicial),Ridge (judicial + reforma),10.948370912460376,10.94837091246036,24,1.5987211554602254e-14
+diagnostico,antes de la reforma,civil,ingresados,1,Ridge (judicial),Ridge (judicial + nacional),13.715641022820982,12.587469393974434,3,1.1281716288465482
+diagnostico,antes de la reforma,civil,ingresados,2,Ridge (judicial),Ridge (judicial + nacional),16.557721779100746,16.201933504525293,3,0.3557882745754526
+diagnostico,antes de la reforma,civil,ingresados,3,Ridge (judicial),Ridge (judicial + nacional),15.953629995869752,15.305293714751214,3,0.6483362811185387
+diagnostico,antes de la reforma,civil,ingresados,4,Ridge (judicial),Ridge (judicial + nacional),19.109409533921983,17.06541084775108,3,2.0439986861709016
+diagnostico,antes de la reforma,civil,resueltos,1,Ridge (judicial),Ridge (judicial + nacional),5.743792391165134,5.66418717703738,3,0.07960521412775368
+diagnostico,antes de la reforma,civil,resueltos,2,Ridge (judicial),Ridge (judicial + nacional),2.679775409280498,2.7085632296098234,3,-0.028787820329325253
+diagnostico,antes de la reforma,civil,resueltos,3,Ridge (judicial),Ridge (judicial + nacional),6.048341841635368,5.6373331980489425,3,0.41100864358642575
+diagnostico,antes de la reforma,civil,resueltos,4,Ridge (judicial),Ridge (judicial + nacional),6.327040171991734,10.207187423458718,3,-3.880147251466984
+diagnostico,antes de la reforma,contencioso,ingresados,1,Ridge (judicial),Ridge (judicial + nacional),2.540960705178562,3.5743453962800746,3,-1.0333846911015128
+diagnostico,antes de la reforma,contencioso,ingresados,2,Ridge (judicial),Ridge (judicial + nacional),12.02036241016877,12.468512808868372,3,-0.4481503986996014
+diagnostico,antes de la reforma,contencioso,ingresados,3,Ridge (judicial),Ridge (judicial + nacional),16.48846173810437,22.438469391224558,3,-5.950007653120188
+diagnostico,antes de la reforma,contencioso,ingresados,4,Ridge (judicial),Ridge (judicial + nacional),18.71924370149636,28.56584097798375,3,-9.84659727648739
+diagnostico,antes de la reforma,contencioso,resueltos,1,Ridge (judicial),Ridge (judicial + nacional),10.758394923794654,8.826333768261856,3,1.9320611555327982
+diagnostico,antes de la reforma,contencioso,resueltos,2,Ridge (judicial),Ridge (judicial + nacional),19.49190826251995,18.16485655488014,3,1.3270517076398107
+diagnostico,antes de la reforma,contencioso,resueltos,3,Ridge (judicial),Ridge (judicial + nacional),29.156945350979242,31.50514080673151,3,-2.3481954557522684
+diagnostico,antes de la reforma,contencioso,resueltos,4,Ridge (judicial),Ridge (judicial + nacional),23.22116621373206,27.133356002284575,3,-3.9121897885525136
+diagnostico,antes de la reforma,mercantil,ingresados,1,Ridge (judicial),Ridge (judicial + nacional),13.150944923643786,11.833146312458284,3,1.317798611185502
+diagnostico,antes de la reforma,mercantil,ingresados,2,Ridge (judicial),Ridge (judicial + nacional),14.111320133630441,15.268125591125992,3,-1.156805457495551
+diagnostico,antes de la reforma,mercantil,ingresados,3,Ridge (judicial),Ridge (judicial + nacional),11.782057335844016,10.629614012208542,3,1.1524433236354739
+diagnostico,antes de la reforma,mercantil,ingresados,4,Ridge (judicial),Ridge (judicial + nacional),26.686644080776144,29.82406413011632,3,-3.137420049340175
+diagnostico,antes de la reforma,mercantil,resueltos,1,Ridge (judicial),Ridge (judicial + nacional),25.497961442610066,25.52511048199832,3,-0.027149039388252305
+diagnostico,antes de la reforma,mercantil,resueltos,2,Ridge (judicial),Ridge (judicial + nacional),23.52861030034423,20.170355670228872,3,3.3582546301153577
+diagnostico,antes de la reforma,mercantil,resueltos,3,Ridge (judicial),Ridge (judicial + nacional),36.1930114766728,31.759143296917614,3,4.433868179755187
+diagnostico,antes de la reforma,mercantil,resueltos,4,Ridge (judicial),Ridge (judicial + nacional),37.38887476488137,36.70623498743434,3,0.6826397774470294
+diagnostico,antes de la reforma,social,ingresados,1,Ridge (judicial),Ridge (judicial + nacional),10.908654026181294,9.97641836225017,3,0.9322356639311238
+diagnostico,antes de la reforma,social,ingresados,2,Ridge (judicial),Ridge (judicial + nacional),10.566942666200138,11.629068909366037,3,-1.062126243165899
+diagnostico,antes de la reforma,social,ingresados,3,Ridge (judicial),Ridge (judicial + nacional),10.823235596612271,13.167828180959308,3,-2.344592584347037
+diagnostico,antes de la reforma,social,ingresados,4,Ridge (judicial),Ridge (judicial + nacional),7.365516896626764,5.673000053858835,3,1.6925168427679296
+diagnostico,antes de la reforma,social,resueltos,1,Ridge (judicial),Ridge (judicial + nacional),7.091736074628285,7.378567768249062,3,-0.2868316936207771
+diagnostico,antes de la reforma,social,resueltos,2,Ridge (judicial),Ridge (judicial + nacional),10.304157093035789,11.47547259655864,3,-1.1713155035228517
+diagnostico,antes de la reforma,social,resueltos,3,Ridge (judicial),Ridge (judicial + nacional),12.286437305106672,15.108845945685767,3,-2.822408640579095
+diagnostico,antes de la reforma,social,resueltos,4,Ridge (judicial),Ridge (judicial + nacional),10.656722753830431,10.631792709626957,3,0.02493004420347411
+diagnostico,tras la reforma,civil,ingresados,1,Ridge (judicial),Ridge (judicial + nacional),21.979838472870338,20.709754754032765,15,1.2700837188375722
+diagnostico,tras la reforma,civil,ingresados,2,Ridge (judicial),Ridge (judicial + nacional),24.3751798733236,24.270110457236296,15,0.10506941608730358
+diagnostico,tras la reforma,civil,ingresados,3,Ridge (judicial),Ridge (judicial + nacional),31.71447093063186,32.049997128373434,15,-0.3355261977415722
+diagnostico,tras la reforma,civil,ingresados,4,Ridge (judicial),Ridge (judicial + nacional),37.61364966469292,38.38257150090774,15,-0.7689218362148154
+diagnostico,tras la reforma,civil,resueltos,1,Ridge (judicial),Ridge (judicial + nacional),8.179544964565636,8.058816423745961,15,0.12072854081967499
+diagnostico,tras la reforma,civil,resueltos,2,Ridge (judicial),Ridge (judicial + nacional),11.242362205756034,9.65622562812239,15,1.5861365776336438
+diagnostico,tras la reforma,civil,resueltos,3,Ridge (judicial),Ridge (judicial + nacional),13.362923161639568,11.910270574421471,15,1.4526525872180969
+diagnostico,tras la reforma,civil,resueltos,4,Ridge (judicial),Ridge (judicial + nacional),15.707959289765101,15.923725414353832,15,-0.2157661245887308
+diagnostico,tras la reforma,contencioso,ingresados,1,Ridge (judicial),Ridge (judicial + nacional),19.382144785366698,19.81297673138082,15,-0.43083194601412345
+diagnostico,tras la reforma,contencioso,ingresados,2,Ridge (judicial),Ridge (judicial + nacional),16.117448846705983,15.208681173922152,15,0.9087676727838314
+diagnostico,tras la reforma,contencioso,ingresados,3,Ridge (judicial),Ridge (judicial + nacional),16.008693947378674,15.710838010827027,15,0.2978559365516471
+diagnostico,tras la reforma,contencioso,ingresados,4,Ridge (judicial),Ridge (judicial + nacional),13.13294923792458,13.246297781010217,15,-0.11334854308563713
+diagnostico,tras la reforma,contencioso,resueltos,1,Ridge (judicial),Ridge (judicial + nacional),10.91240200908657,10.686996594852316,15,0.2254054142342543
+diagnostico,tras la reforma,contencioso,resueltos,2,Ridge (judicial),Ridge (judicial + nacional),8.072971917190161,7.924655401691464,15,0.1483165154986974
+diagnostico,tras la reforma,contencioso,resueltos,3,Ridge (judicial),Ridge (judicial + nacional),8.079502890409477,8.704974105255877,15,-0.6254712148463994
+diagnostico,tras la reforma,contencioso,resueltos,4,Ridge (judicial),Ridge (judicial + nacional),11.213345335787773,10.280577440261103,15,0.9327678955266698
+diagnostico,tras la reforma,mercantil,ingresados,1,Ridge (judicial),Ridge (judicial + nacional),12.243760015791281,13.778142584372022,15,-1.5343825685807406
+diagnostico,tras la reforma,mercantil,ingresados,2,Ridge (judicial),Ridge (judicial + nacional),15.9555359203827,16.928855416972873,15,-0.9733194965901735
+diagnostico,tras la reforma,mercantil,ingresados,3,Ridge (judicial),Ridge (judicial + nacional),17.481800630505127,20.854338410613877,15,-3.3725377801087504
+diagnostico,tras la reforma,mercantil,ingresados,4,Ridge (judicial),Ridge (judicial + nacional),13.985164864886412,18.000044150358754,15,-4.014879285472341
+diagnostico,tras la reforma,mercantil,resueltos,1,Ridge (judicial),Ridge (judicial + nacional),19.30986400452689,20.11755929021254,15,-0.8076952856856501
+diagnostico,tras la reforma,mercantil,resueltos,2,Ridge (judicial),Ridge (judicial + nacional),21.122895710677152,20.026598705486236,15,1.096297005190916
+diagnostico,tras la reforma,mercantil,resueltos,3,Ridge (judicial),Ridge (judicial + nacional),18.196862126763676,13.96592063475418,15,4.230941492009496
+diagnostico,tras la reforma,mercantil,resueltos,4,Ridge (judicial),Ridge (judicial + nacional),17.96676972239824,14.936657751287338,15,3.0301119711109017
+diagnostico,tras la reforma,social,ingresados,1,Ridge (judicial),Ridge (judicial + nacional),9.46419722949455,9.274664117507976,15,0.18953311198657374
+diagnostico,tras la reforma,social,ingresados,2,Ridge (judicial),Ridge (judicial + nacional),10.458624262161942,10.515786761069547,15,-0.05716249890760494
+diagnostico,tras la reforma,social,ingresados,3,Ridge (judicial),Ridge (judicial + nacional),13.812356081353954,13.149025021541496,15,0.6633310598124584
+diagnostico,tras la reforma,social,ingresados,4,Ridge (judicial),Ridge (judicial + nacional),10.216613883145314,10.660952272373057,15,-0.4443383892277435
+diagnostico,tras la reforma,social,resueltos,1,Ridge (judicial),Ridge (judicial + nacional),11.877167588916604,11.94740229454291,15,-0.07023470562630507
+diagnostico,tras la reforma,social,resueltos,2,Ridge (judicial),Ridge (judicial + nacional),10.529451286023933,10.346156484868123,15,0.1832948011558102
+diagnostico,tras la reforma,social,resueltos,3,Ridge (judicial),Ridge (judicial + nacional),13.628014556989003,14.900010160608575,15,-1.2719956036195725
+diagnostico,tras la reforma,social,resueltos,4,Ridge (judicial),Ridge (judicial + nacional),10.878233694475911,11.89978771540097,15,-1.021554020925059
+interna,antes de la reforma,civil,ingresados,1,Ridge (judicial),Ridge (judicial + nacional),13.092979223811666,12.633650020367208,24,0.45932920344445805
+interna,antes de la reforma,civil,ingresados,2,Ridge (judicial),Ridge (judicial + nacional),14.893141528807226,13.951063885758723,24,0.9420776430485027
+interna,antes de la reforma,civil,ingresados,3,Ridge (judicial),Ridge (judicial + nacional),17.29282937164528,17.469519809116985,24,-0.17669043747170576
+interna,antes de la reforma,civil,ingresados,4,Ridge (judicial),Ridge (judicial + nacional),10.658350089398768,12.052448490765126,24,-1.3940984013663584
+interna,antes de la reforma,civil,resueltos,1,Ridge (judicial),Ridge (judicial + nacional),21.557990136615775,24.767258227965034,24,-3.2092680913492586
+interna,antes de la reforma,civil,resueltos,2,Ridge (judicial),Ridge (judicial + nacional),21.414502789427253,22.34529998748594,24,-0.9307971980586878
+interna,antes de la reforma,civil,resueltos,3,Ridge (judicial),Ridge (judicial + nacional),23.91244866853773,25.435732222521366,24,-1.5232835539836351
+interna,antes de la reforma,civil,resueltos,4,Ridge (judicial),Ridge (judicial + nacional),13.049688903366693,13.648738231918129,24,-0.5990493285514358
+interna,antes de la reforma,contencioso,ingresados,1,Ridge (judicial),Ridge (judicial + nacional),17.151319863389407,15.700993841982836,24,1.4503260214065712
+interna,antes de la reforma,contencioso,ingresados,2,Ridge (judicial),Ridge (judicial + nacional),21.072910643399606,21.83613865259196,24,-0.7632280091923533
+interna,antes de la reforma,contencioso,ingresados,3,Ridge (judicial),Ridge (judicial + nacional),14.006032498823185,15.893629809101492,24,-1.8875973102783075
+interna,antes de la reforma,contencioso,ingresados,4,Ridge (judicial),Ridge (judicial + nacional),18.10289770014379,26.19756937455924,24,-8.094671674415451
+interna,antes de la reforma,contencioso,resueltos,1,Ridge (judicial),Ridge (judicial + nacional),31.465838785558734,34.749118127147035,24,-3.283279341588301
+interna,antes de la reforma,contencioso,resueltos,2,Ridge (judicial),Ridge (judicial + nacional),26.801863784469585,27.121356864526994,24,-0.3194930800574092
+interna,antes de la reforma,contencioso,resueltos,3,Ridge (judicial),Ridge (judicial + nacional),27.630946710948297,27.598427586388127,24,0.03251912456017081
+interna,antes de la reforma,contencioso,resueltos,4,Ridge (judicial),Ridge (judicial + nacional),20.07796612593321,20.78614093817891,24,-0.7081748122457014
+interna,antes de la reforma,mercantil,ingresados,1,Ridge (judicial),Ridge (judicial + nacional),15.466441553488178,15.704263461022231,24,-0.23782190753405352
+interna,antes de la reforma,mercantil,ingresados,2,Ridge (judicial),Ridge (judicial + nacional),22.212970756891718,21.581995339084777,24,0.6309754178069404
+interna,antes de la reforma,mercantil,ingresados,3,Ridge (judicial),Ridge (judicial + nacional),23.58214220457591,25.464600182280883,24,-1.8824579777049735
+interna,antes de la reforma,mercantil,ingresados,4,Ridge (judicial),Ridge (judicial + nacional),14.83477585760683,18.094941398609894,24,-3.2601655410030634
+interna,antes de la reforma,mercantil,resueltos,1,Ridge (judicial),Ridge (judicial + nacional),25.48158614330458,26.451722069810348,24,-0.970135926505769
+interna,antes de la reforma,mercantil,resueltos,2,Ridge (judicial),Ridge (judicial + nacional),23.41746267089752,23.785202616113928,24,-0.36773994521640674
+interna,antes de la reforma,mercantil,resueltos,3,Ridge (judicial),Ridge (judicial + nacional),23.99702723526066,24.33778810705448,24,-0.34076087179381886
+interna,antes de la reforma,mercantil,resueltos,4,Ridge (judicial),Ridge (judicial + nacional),18.467911964341912,18.162577930997532,24,0.3053340333443799
+interna,antes de la reforma,social,ingresados,1,Ridge (judicial),Ridge (judicial + nacional),12.056716066729724,11.680394793513578,24,0.3763212732161456
+interna,antes de la reforma,social,ingresados,2,Ridge (judicial),Ridge (judicial + nacional),15.594267807388114,19.08280058396947,24,-3.488532776581355
+interna,antes de la reforma,social,ingresados,3,Ridge (judicial),Ridge (judicial + nacional),12.275439331290018,13.647458929378853,24,-1.3720195980888352
+interna,antes de la reforma,social,ingresados,4,Ridge (judicial),Ridge (judicial + nacional),14.733480718491572,17.446260127387855,24,-2.7127794088962833
+interna,antes de la reforma,social,resueltos,1,Ridge (judicial),Ridge (judicial + nacional),30.189619464261444,35.42270269187843,24,-5.233083227616984
+interna,antes de la reforma,social,resueltos,2,Ridge (judicial),Ridge (judicial + nacional),29.951741347692916,32.084233433148434,24,-2.1324920854555174
+interna,antes de la reforma,social,resueltos,3,Ridge (judicial),Ridge (judicial + nacional),32.48685649257722,34.71324572625075,24,-2.2263892336735296
+interna,antes de la reforma,social,resueltos,4,Ridge (judicial),Ridge (judicial + nacional),24.660966805385723,25.20808951527769,24,-0.5471227098919655
+validacion,antes de la reforma,civil,ingresados,1,Ridge (judicial),Ridge (judicial + nacional),9.395374496516562,9.677566079148773,24,-0.2821915826322119
+validacion,antes de la reforma,civil,ingresados,2,Ridge (judicial),Ridge (judicial + nacional),8.443083553390759,8.84102337785245,24,-0.39793982446169096
+validacion,antes de la reforma,civil,ingresados,3,Ridge (judicial),Ridge (judicial + nacional),8.79863987433601,9.22646530846746,24,-0.42782543413145113
+validacion,antes de la reforma,civil,ingresados,4,Ridge (judicial),Ridge (judicial + nacional),7.698906228412324,7.495824300308562,24,0.2030819281037619
+validacion,antes de la reforma,civil,resueltos,1,Ridge (judicial),Ridge (judicial + nacional),7.578625883917398,7.600148650601964,24,-0.02152276668456654
+validacion,antes de la reforma,civil,resueltos,2,Ridge (judicial),Ridge (judicial + nacional),7.697446194832866,7.583196682161741,24,0.11424951267112426
+validacion,antes de la reforma,civil,resueltos,3,Ridge (judicial),Ridge (judicial + nacional),8.774977686833585,9.760692008176022,24,-0.9857143213424369
+validacion,antes de la reforma,civil,resueltos,4,Ridge (judicial),Ridge (judicial + nacional),6.1186680816213705,6.101475246111017,24,0.017192835510353888
+validacion,antes de la reforma,contencioso,ingresados,1,Ridge (judicial),Ridge (judicial + nacional),19.68733037673118,21.64876931386875,24,-1.9614389371375722
+validacion,antes de la reforma,contencioso,ingresados,2,Ridge (judicial),Ridge (judicial + nacional),19.008505090956454,21.29333810844716,24,-2.2848330174907048
+validacion,antes de la reforma,contencioso,ingresados,3,Ridge (judicial),Ridge (judicial + nacional),23.13037019901356,24.12126444180192,24,-0.9908942427883609
+validacion,antes de la reforma,contencioso,ingresados,4,Ridge (judicial),Ridge (judicial + nacional),22.1605976446586,22.50957252657452,24,-0.3489748819159182
+validacion,antes de la reforma,contencioso,resueltos,1,Ridge (judicial),Ridge (judicial + nacional),22.599025478687047,24.325637835727743,24,-1.7266123570406968
+validacion,antes de la reforma,contencioso,resueltos,2,Ridge (judicial),Ridge (judicial + nacional),20.254346332802232,20.930855181007814,24,-0.6765088482055823
+validacion,antes de la reforma,contencioso,resueltos,3,Ridge (judicial),Ridge (judicial + nacional),17.176378005072916,17.019054256181665,24,0.15732374889125111
+validacion,antes de la reforma,contencioso,resueltos,4,Ridge (judicial),Ridge (judicial + nacional),16.157347509615494,16.31553683833869,24,-0.15818932872319635
+validacion,antes de la reforma,mercantil,ingresados,1,Ridge (judicial),Ridge (judicial + nacional),19.423789459021396,19.235272614102527,24,0.188516844918869
+validacion,antes de la reforma,mercantil,ingresados,2,Ridge (judicial),Ridge (judicial + nacional),19.63211051957744,20.57941109853685,24,-0.9473005789594069
+validacion,antes de la reforma,mercantil,ingresados,3,Ridge (judicial),Ridge (judicial + nacional),23.608847101798002,22.5435456753228,24,1.0653014264752017
+validacion,antes de la reforma,mercantil,ingresados,4,Ridge (judicial),Ridge (judicial + nacional),29.397952710667234,29.402667959956716,24,-0.004715249289482415
+validacion,antes de la reforma,mercantil,resueltos,1,Ridge (judicial),Ridge (judicial + nacional),23.670660203009586,23.860309352160204,24,-0.18964914915061826
+validacion,antes de la reforma,mercantil,resueltos,2,Ridge (judicial),Ridge (judicial + nacional),22.959925447593854,23.314397064967384,24,-0.3544716173735303
+validacion,antes de la reforma,mercantil,resueltos,3,Ridge (judicial),Ridge (judicial + nacional),23.879996275253745,22.019333343753612,24,1.8606629315001335
+validacion,antes de la reforma,mercantil,resueltos,4,Ridge (judicial),Ridge (judicial + nacional),25.10880562904825,23.138661809717526,24,1.9701438193307226
+validacion,antes de la reforma,social,ingresados,1,Ridge (judicial),Ridge (judicial + nacional),10.746293506341154,10.6213004270897,24,0.12499307925145331
+validacion,antes de la reforma,social,ingresados,2,Ridge (judicial),Ridge (judicial + nacional),13.475271530420395,13.631322910142124,24,-0.15605137972172933
+validacion,antes de la reforma,social,ingresados,3,Ridge (judicial),Ridge (judicial + nacional),14.72304411422859,13.857585109133412,24,0.8654590050951789
+validacion,antes de la reforma,social,ingresados,4,Ridge (judicial),Ridge (judicial + nacional),17.94443784092303,16.580814234235834,24,1.3636236066871952
+validacion,antes de la reforma,social,resueltos,1,Ridge (judicial),Ridge (judicial + nacional),13.146458819033521,12.728563974960922,24,0.4178948440725989
+validacion,antes de la reforma,social,resueltos,2,Ridge (judicial),Ridge (judicial + nacional),13.756874566749364,13.544293960539079,24,0.21258060621028463
+validacion,antes de la reforma,social,resueltos,3,Ridge (judicial),Ridge (judicial + nacional),11.558822660702791,12.480298994473417,24,-0.9214763337706255
+validacion,antes de la reforma,social,resueltos,4,Ridge (judicial),Ridge (judicial + nacional),10.948370912460376,10.96951423717509,24,-0.02114332471471414
+diagnostico,antes de la reforma,civil,ingresados,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),13.458357377221855,12.97019934552634,3,0.48815803169551586
+diagnostico,antes de la reforma,civil,ingresados,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),13.69530015192621,12.365822402628392,3,1.3294777492978174
+diagnostico,antes de la reforma,civil,ingresados,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),16.395740985023338,7.707304775883818,3,8.68843620913952
+diagnostico,antes de la reforma,civil,ingresados,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),21.24116779676897,17.040461464803766,3,4.200706331965204
+diagnostico,antes de la reforma,civil,resueltos,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),8.525067719348517,8.556905644639139,3,-0.03183792529062224
+diagnostico,antes de la reforma,civil,resueltos,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),6.604268646715648,6.540967068070171,3,0.06330157864547736
+diagnostico,antes de la reforma,civil,resueltos,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),7.5418671251363545,7.126655697190539,3,0.4152114279458159
+diagnostico,antes de la reforma,civil,resueltos,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),8.860631806721722,9.779218753045308,3,-0.9185869463235861
+diagnostico,antes de la reforma,contencioso,ingresados,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),5.707955668484245,4.072935782685646,3,1.6350198857985987
+diagnostico,antes de la reforma,contencioso,ingresados,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),13.896841224096676,13.958981478643253,3,-0.06214025454657701
+diagnostico,antes de la reforma,contencioso,ingresados,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),9.894303883364104,11.454707940919235,3,-1.5604040575551306
+diagnostico,antes de la reforma,contencioso,ingresados,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),29.732817720214975,27.00678901374375,3,2.726028706471226
+diagnostico,antes de la reforma,contencioso,resueltos,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),6.971597820587965,10.419921688895302,3,-3.4483238683073374
+diagnostico,antes de la reforma,contencioso,resueltos,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),15.068190615535762,15.376275557064005,3,-0.30808494152824295
+diagnostico,antes de la reforma,contencioso,resueltos,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),25.775859665132277,23.72498095730794,3,2.050878707824335
+diagnostico,antes de la reforma,contencioso,resueltos,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),30.458546238678604,27.615192917344114,3,2.84335332133449
+diagnostico,antes de la reforma,mercantil,ingresados,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),11.496281227147266,10.875560707006382,3,0.6207205201408836
+diagnostico,antes de la reforma,mercantil,ingresados,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),17.499191423720774,19.314697701259586,3,-1.8155062775388124
+diagnostico,antes de la reforma,mercantil,ingresados,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),12.619889147296865,16.504006282485346,3,-3.8841171351884807
+diagnostico,antes de la reforma,mercantil,ingresados,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),34.276481558981466,27.735309939554732,3,6.541171619426734
+diagnostico,antes de la reforma,mercantil,resueltos,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),23.110552005961317,20.996135246139634,3,2.114416759821683
+diagnostico,antes de la reforma,mercantil,resueltos,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),26.173318608736675,28.291618817737408,3,-2.118300209000733
+diagnostico,antes de la reforma,mercantil,resueltos,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),40.33924648090229,34.18081944382614,3,6.158427037076152
+diagnostico,antes de la reforma,mercantil,resueltos,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),41.27473679263939,37.87538435036126,3,3.399352442278129
+diagnostico,antes de la reforma,social,ingresados,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),16.63995089364147,17.79392177243854,3,-1.1539708787970717
+diagnostico,antes de la reforma,social,ingresados,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),26.75115873946185,31.820337320787704,3,-5.069178581325854
+diagnostico,antes de la reforma,social,ingresados,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),22.16429999146713,34.048456550630654,3,-11.884156559163525
+diagnostico,antes de la reforma,social,ingresados,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),9.611576655711604,8.927573762802744,3,0.6840028929088593
+diagnostico,antes de la reforma,social,resueltos,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),3.6436614903648437,8.52140842710453,3,-4.877746936739687
+diagnostico,antes de la reforma,social,resueltos,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),11.018247908379422,9.216643989568206,3,1.8016039188112156
+diagnostico,antes de la reforma,social,resueltos,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),18.450928208257874,12.479117490232692,3,5.971810718025182
+diagnostico,antes de la reforma,social,resueltos,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),14.715265441475614,16.58560956982438,3,-1.8703441283487674
+diagnostico,tras la reforma,civil,ingresados,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),28.37617527165413,30.671834539281836,15,-2.2956592676277054
+diagnostico,tras la reforma,civil,ingresados,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),29.632669542887704,33.750881306622624,15,-4.118211763734919
+diagnostico,tras la reforma,civil,ingresados,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),32.73395229551273,37.80506006594942,15,-5.07110777043669
+diagnostico,tras la reforma,civil,ingresados,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),32.883863379514224,44.27465044394999,15,-11.390787064435763
+diagnostico,tras la reforma,civil,resueltos,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),7.711792768548537,8.862708461322407,15,-1.1509156927738706
+diagnostico,tras la reforma,civil,resueltos,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),8.70729656718813,10.170930622847246,15,-1.4636340556591154
+diagnostico,tras la reforma,civil,resueltos,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),10.078015161160277,14.575665673710608,15,-4.497650512550331
+diagnostico,tras la reforma,civil,resueltos,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),13.493087877143296,14.65868968897311,15,-1.1656018118298146
+diagnostico,tras la reforma,contencioso,ingresados,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),21.141689289734863,21.862617062074825,15,-0.7209277723399623
+diagnostico,tras la reforma,contencioso,ingresados,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),15.642062975149853,16.31947974544374,15,-0.6774167702938865
+diagnostico,tras la reforma,contencioso,ingresados,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),15.524417945870512,15.563163860021985,15,-0.038745914151473215
+diagnostico,tras la reforma,contencioso,ingresados,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),14.60870950752304,12.619053004560298,15,1.9896565029627418
+diagnostico,tras la reforma,contencioso,resueltos,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),10.418530539440637,11.230179423260678,15,-0.8116488838200411
+diagnostico,tras la reforma,contencioso,resueltos,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),7.146513838767701,7.120450442776942,15,0.02606339599075902
+diagnostico,tras la reforma,contencioso,resueltos,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),7.93825124532589,7.007754842470834,15,0.9304964028550566
+diagnostico,tras la reforma,contencioso,resueltos,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),8.32270503219771,9.155028609825154,15,-0.8323235776274434
+diagnostico,tras la reforma,mercantil,ingresados,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),14.23721846200828,12.056012089971341,15,2.1812063720369377
+diagnostico,tras la reforma,mercantil,ingresados,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),14.337978073780015,19.47675364700999,15,-5.1387755732299745
+diagnostico,tras la reforma,mercantil,ingresados,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),13.02141594360505,19.610692784508274,15,-6.589276840903224
+diagnostico,tras la reforma,mercantil,ingresados,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),15.807059874980238,21.892027166386455,15,-6.084967291406217
+diagnostico,tras la reforma,mercantil,resueltos,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),19.59433680582014,19.77429482916337,15,-0.17995802334322875
+diagnostico,tras la reforma,mercantil,resueltos,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),21.867545748995095,21.164607215991186,15,0.7029385330039091
+diagnostico,tras la reforma,mercantil,resueltos,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),17.791261806874466,20.110497150878523,15,-2.3192353440040563
+diagnostico,tras la reforma,mercantil,resueltos,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),17.766290687795372,19.499794520644073,15,-1.733503832848701
+diagnostico,tras la reforma,social,ingresados,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),10.192257027886557,11.263880418585051,15,-1.0716233906984947
+diagnostico,tras la reforma,social,ingresados,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),13.136017609057292,13.786726162976583,15,-0.6507085539192907
+diagnostico,tras la reforma,social,ingresados,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),17.155837435250493,18.60902980809808,15,-1.4531923728475853
+diagnostico,tras la reforma,social,ingresados,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),13.08861853014784,19.930122078547704,15,-6.841503548399864
+diagnostico,tras la reforma,social,resueltos,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),12.730511321920174,12.05852653732348,15,0.6719847845966935
+diagnostico,tras la reforma,social,resueltos,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),14.370773416486024,15.006927996988876,15,-0.6361545805028523
+diagnostico,tras la reforma,social,resueltos,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),16.701901387092715,18.060117965413905,15,-1.3582165783211906
+diagnostico,tras la reforma,social,resueltos,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),12.894766011492237,15.624034309591352,15,-2.7292682980991145
+interna,antes de la reforma,civil,ingresados,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),11.588517381861557,11.858243600987525,24,-0.2697262191259675
+interna,antes de la reforma,civil,ingresados,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),10.533917996376166,11.776680784921597,24,-1.2427627885454307
+interna,antes de la reforma,civil,ingresados,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),16.90098242987462,14.037047914127877,24,2.8639345157467435
+interna,antes de la reforma,civil,ingresados,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),13.655562294599996,12.246900365832293,24,1.4086619287677031
+interna,antes de la reforma,civil,resueltos,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),16.175599584302017,16.06512154807377,24,0.11047803622824759
+interna,antes de la reforma,civil,resueltos,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),23.656252260216935,20.71782428375158,24,2.9384279764653556
+interna,antes de la reforma,civil,resueltos,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),24.541710716693512,24.904529696167845,24,-0.3628189794743335
+interna,antes de la reforma,civil,resueltos,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),18.313206203406953,17.823049893324104,24,0.490156310082849
+interna,antes de la reforma,contencioso,ingresados,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),16.2412297437171,17.31933645473118,24,-1.0781067110140796
+interna,antes de la reforma,contencioso,ingresados,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),19.420266231371006,18.565465661336695,24,0.8548005700343104
+interna,antes de la reforma,contencioso,ingresados,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),13.054754094358989,11.348350301296906,24,1.7064037930620835
+interna,antes de la reforma,contencioso,ingresados,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),20.263334159201424,18.904436861542436,24,1.358897297658988
+interna,antes de la reforma,contencioso,resueltos,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),26.80855973601896,27.645044468579037,24,-0.836484732560077
+interna,antes de la reforma,contencioso,resueltos,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),26.394414861279525,27.82527526778853,24,-1.4308604065090051
+interna,antes de la reforma,contencioso,resueltos,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),29.639959411924075,33.527583947725795,24,-3.88762453580172
+interna,antes de la reforma,contencioso,resueltos,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),24.651826559919662,23.804602808810465,24,0.8472237511091976
+interna,antes de la reforma,mercantil,ingresados,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),14.866503100301097,14.567755549730254,24,0.2987475505708428
+interna,antes de la reforma,mercantil,ingresados,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),17.983572962136204,16.969731233202307,24,1.0138417289338975
+interna,antes de la reforma,mercantil,ingresados,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),19.81250254021276,19.588961175269,24,0.22354136494375965
+interna,antes de la reforma,mercantil,ingresados,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),13.687443077923685,14.360788562504359,24,-0.6733454845806737
+interna,antes de la reforma,mercantil,resueltos,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),29.62909278755353,29.798195209065913,24,-0.16910242151238108
+interna,antes de la reforma,mercantil,resueltos,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),27.625537290392465,27.523318615221953,24,0.10221867517051209
+interna,antes de la reforma,mercantil,resueltos,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),24.64917214131709,25.758003828751505,24,-1.1088316874344137
+interna,antes de la reforma,mercantil,resueltos,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),24.225202784712206,23.9704765603165,24,0.25472622439570713
+interna,antes de la reforma,social,ingresados,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),13.936887746837353,13.819064917319668,24,0.11782282951768508
+interna,antes de la reforma,social,ingresados,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),15.715060414481396,15.87581004085779,24,-0.16074962637639345
+interna,antes de la reforma,social,ingresados,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),8.760807948174547,9.039027900355295,24,-0.27821995218074846
+interna,antes de la reforma,social,ingresados,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),11.427030538071117,12.01902654616724,24,-0.5919960080961228
+interna,antes de la reforma,social,resueltos,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),27.373708094525828,25.9920528254315,24,1.3816552690943276
+interna,antes de la reforma,social,resueltos,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),36.03937685196573,33.003943800601284,24,3.0354330513644427
+interna,antes de la reforma,social,resueltos,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),27.874936950735204,30.193813895356218,24,-2.318876944621014
+interna,antes de la reforma,social,resueltos,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),28.199870067473615,28.29038942941632,24,-0.09051936194270382
+validacion,antes de la reforma,civil,ingresados,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),10.276332060963234,10.700162005277742,24,-0.42382994431450705
+validacion,antes de la reforma,civil,ingresados,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),8.242739503861463,9.663786009952231,24,-1.421046506090768
+validacion,antes de la reforma,civil,ingresados,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),8.123447392315907,8.530232894264904,24,-0.4067855019489972
+validacion,antes de la reforma,civil,ingresados,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),7.806213997264267,8.455045685678822,24,-0.6488316884145551
+validacion,antes de la reforma,civil,resueltos,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),6.396818582023256,6.64671983674327,24,-0.24990125472001434
+validacion,antes de la reforma,civil,resueltos,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),9.70205941648781,10.586325054831724,24,-0.8842656383439138
+validacion,antes de la reforma,civil,resueltos,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),8.534429374092436,10.255574044314521,24,-1.7211446702220847
+validacion,antes de la reforma,civil,resueltos,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),5.8028977627980085,5.704334473110304,24,0.09856328968770445
+validacion,antes de la reforma,contencioso,ingresados,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),19.948787797643064,19.749343914630995,24,0.19944388301206928
+validacion,antes de la reforma,contencioso,ingresados,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),23.968542165613123,23.919557271397558,24,0.04898489421556462
+validacion,antes de la reforma,contencioso,ingresados,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),22.357371371641037,23.591332228208966,24,-1.2339608565679292
+validacion,antes de la reforma,contencioso,ingresados,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),20.280702696082095,21.221156207818883,24,-0.9404535117367878
+validacion,antes de la reforma,contencioso,resueltos,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),22.942318520832785,23.57166140934747,24,-0.6293428885146852
+validacion,antes de la reforma,contencioso,resueltos,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),21.81402298697615,25.194608876408203,24,-3.380585889432055
+validacion,antes de la reforma,contencioso,resueltos,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),22.036426366608538,24.672335416621944,24,-2.6359090500134066
+validacion,antes de la reforma,contencioso,resueltos,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),17.932183104153967,18.584077786690028,24,-0.6518946825360601
+validacion,antes de la reforma,mercantil,ingresados,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),21.578049916914487,21.97841446301368,24,-0.40036454609919403
+validacion,antes de la reforma,mercantil,ingresados,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),20.8734836008845,19.33981235410022,24,1.5336712467842801
+validacion,antes de la reforma,mercantil,ingresados,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),23.970724315659556,24.29259849311526,24,-0.32187417745570457
+validacion,antes de la reforma,mercantil,ingresados,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),28.956238308235086,28.699919810530872,24,0.2563184977042141
+validacion,antes de la reforma,mercantil,resueltos,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),20.91545430357546,20.298275267146895,24,0.6171790364285634
+validacion,antes de la reforma,mercantil,resueltos,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),22.67696463342886,21.821100202294623,24,0.8558644311342363
+validacion,antes de la reforma,mercantil,resueltos,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),22.799857708280534,24.070216293226583,24,-1.2703585849460488
+validacion,antes de la reforma,mercantil,resueltos,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),25.008084379196433,24.421479819700554,24,0.5866045594958784
+validacion,antes de la reforma,social,ingresados,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),10.173802262618354,10.671157346906417,24,-0.4973550842880634
+validacion,antes de la reforma,social,ingresados,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),11.86671252175932,11.98779024598741,24,-0.12107772422809049
+validacion,antes de la reforma,social,ingresados,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),14.379880971973977,13.725313954225639,24,0.654567017748338
+validacion,antes de la reforma,social,ingresados,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),14.08290449111329,12.86250330021992,24,1.2204011908933694
+validacion,antes de la reforma,social,resueltos,1,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),14.372334774190746,14.477699471237027,24,-0.10536469704628182
+validacion,antes de la reforma,social,resueltos,2,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),13.07933292824234,15.150540347501092,24,-2.0712074192587515
+validacion,antes de la reforma,social,resueltos,3,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),13.047946092410198,12.151453401883229,24,0.8964926905269692
+validacion,antes de la reforma,social,resueltos,4,CatBoost (judicial + nacional),CatBoost (judicial + nacional + EPA),12.963602956957386,12.949375435013895,24,0.014227521943491084

@@ -15,6 +15,8 @@ import pandas as pd
 from .models import HORIZONS, _log, _unlog
 from .stock import balance_path
 
+MAX_VECTORES = 400
+
 
 def error_vectors(flow_preds_sel: pd.DataFrame, panel: pd.DataFrame, split: str = "validacion") -> list[dict]:
     d = flow_preds_sel[flow_preds_sel["split"] == split]
@@ -48,6 +50,9 @@ def simulate(p0: float, ing: np.ndarray, res: np.ndarray, vecs: list[dict], area
     v = [x for x in vecs if area is None or x["area"] == area]
     if len(v) < 10:
         v = vecs
+    if len(v) > MAX_VECTORES:  # submuestra fija para que la escala nacional sea rápida
+        idx = np.random.default_rng(0).choice(len(v), MAX_VECTORES, replace=False)
+        v = [v[i] for i in sorted(idx)]
     H = len(ing)
     I = np.array([_unlog(_log(ing) + x["e_ing"][:H]) for x in v])
     R = np.array([_unlog(_log(res) + x["e_res"][:H]) for x in v])
