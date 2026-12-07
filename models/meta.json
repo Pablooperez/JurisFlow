@@ -1,0 +1,18 @@
+{
+  "generado": "2026-12-07",
+  "ultimo_trimestre_publicado": "2026T2",
+  "fecha_publicacion_ultimo": "2026-10-06",
+  "modelo_elegido": "Media Ridge + SARIMA",
+  "ranking_validacion_WAPE": {
+    "Media Ridge + SARIMA": 8.61,
+    "SARIMA": 8.97,
+    "Ridge (judicial)": 9.34,
+    "Ridge (judicial + EPA)": 10.26,
+    "HGB (judicial + EPA)": 11.46,
+    "Seasonal Naive": 11.47
+  },
+  "cobertura_intervalo_80_test": 0.809,
+  "train": "hasta 2022T4",
+  "validacion": "2023T1–2024T4",
+  "test": "2025T1–2026T2"
+}
