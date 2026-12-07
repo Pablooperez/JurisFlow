@@ -1,0 +1,6 @@
+893d890ae20e60d2acc6627742bb67cacd5577818a26256d1abed3bf1b7234b2  ../JurisFlow.zip
+db1d907c14fe0ce97d5c87803ad4405cf3b8e96647de899de9ac833191eeeb29  data/raw/cgpj/cgpj_civil.csv
+2fa7f1931705a3ccdcb79201a04983e5c23f60d7ba73e3b3d5e9c752a0a17fd1  data/raw/cgpj/cgpj_contencioso.csv
+438ae7c7f2ca921fe74510b0fd8888612b49c5688e6ac62245ab22013ba4b8d1  data/raw/cgpj/cgpj_mercantil.csv
+571c1de7b5f3050c2b634a7940107c62d32237bede3e715a99b87e7bb387cd96  data/raw/cgpj/cgpj_social.csv
+b7027bf1b9a62713934088d50956af1437237185d1b79245e87221d536600fa8  data/raw/ine/epa_65349_cv.csv

@@ -8,7 +8,9 @@ Usa la API pública JSON del INE (servicios.ine.es/wstempus). Necesita conexión
 from __future__ import annotations
 
 import csv
+import hashlib
 import json
+from datetime import date
 import re
 import urllib.request
 from pathlib import Path
@@ -20,7 +22,12 @@ PROV = {"Alicante": "03", "Castell": "12", "Valencia/": "46"}
 
 def main() -> None:
     with urllib.request.urlopen(URL, timeout=60) as r:
-        series = json.load(r)
+        crudo = r.read()
+    # Copia inmutable de la respuesta original del INE + SHA256 (trazabilidad, punto 02)
+    copia = OUT.parent / f"respuesta_65349_{date.today().isoformat()}.json"
+    copia.write_bytes(crudo)
+    print(f"{copia.name}  sha256={hashlib.sha256(crudo).hexdigest()}")
+    series = json.loads(crudo)
     rows: dict[tuple[str, str], dict[str, float]] = {}
     for s in series:
         name = s["Nombre"]

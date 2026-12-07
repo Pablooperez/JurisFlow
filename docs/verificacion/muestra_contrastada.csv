@@ -1,0 +1,9 @@
+provincia,periodo,area,fuente_fila,organos,pend_ini,ingresados,resueltos,pend_fin,documento
+46,2013T3,civil,TOTAL Jurisdicción Civil,128,59800,22535,20441,61363,PROV-2013-19-46-VALENCIA-T3T3_1.0.0.pdf
+46,2013T3,mercantil,Jdos. de lo Mercantil,3,3445,647,577,3492,PROV-2013-19-46-VALENCIA-T3T3_1.0.0.pdf
+46,2013T3,contencioso,TOTAL Jurisdicción Cont.-Admva.,10,5892,1425,1324,6029,PROV-2013-19-46-VALENCIA-T3T3_1.0.0.pdf
+46,2013T3,social,TOTAL Jurisdicción Social,17,19403,5390,3203,20813,PROV-2013-19-46-VALENCIA-T3T3_1.0.0.pdf
+03,2026T1,civil,TOTAL Jurisdicción Civil,95,108009,31571,32492,107235,PROV-2026-19-03-ALICANTE-T1T1_1.0.0.pdf
+03,2026T1,mercantil,Sección de lo Mercantil del TI,4,2447,1364,1057,2750,PROV-2026-19-03-ALICANTE-T1T1_1.0.0.pdf
+03,2026T1,contencioso,TOTAL Jurisdicción Cont.-Admva.,6,2196,552,1211,1843,PROV-2026-19-03-ALICANTE-T1T1_1.0.0.pdf
+03,2026T1,social,TOTAL Jurisdicción Social,13,20719,3535,3437,20821,PROV-2026-19-03-ALICANTE-T1T1_1.0.0.pdf

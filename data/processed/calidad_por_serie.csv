@@ -1,0 +1,13 @@
+provincia,area,trimestres_rejilla,trimestres_con_dato,huecos,derivados_de_anual,primer,ultimo,ajuste_abs_medio_%,saltos_apertura,epa_cobertura_%
+Alicante,civil,54,53,2019T2,ninguno,2013T1,2026T2,0.54,9,100.0
+Alicante,contencioso,54,53,2019T2,ninguno,2013T1,2026T2,2.48,0,100.0
+Alicante,mercantil,54,53,2019T2,ninguno,2013T1,2026T2,0.95,13,100.0
+Alicante,social,54,53,2019T2,ninguno,2013T1,2026T2,0.95,0,100.0
+Castellón,civil,54,53,2019T2,ninguno,2013T1,2026T2,0.85,10,100.0
+Castellón,contencioso,54,53,2019T2,ninguno,2013T1,2026T2,1.26,1,100.0
+Castellón,mercantil,54,53,2019T2,ninguno,2013T1,2026T2,0.49,12,100.0
+Castellón,social,54,53,2019T2,ninguno,2013T1,2026T2,2.25,0,100.0
+Valencia,civil,54,53,2019T2,ninguno,2013T1,2026T2,0.49,11,100.0
+Valencia,contencioso,54,53,2019T2,ninguno,2013T1,2026T2,1.36,1,100.0
+Valencia,mercantil,54,53,2019T2,ninguno,2013T1,2026T2,1.42,13,100.0
+Valencia,social,54,53,2019T2,ninguno,2013T1,2026T2,1.91,0,100.0

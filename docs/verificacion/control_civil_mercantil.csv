@@ -1,0 +1,19 @@
+provincia,periodo,estructura,fila,organos,pend_ini,ingresados,resueltos,pend_fin
+46,2013T3,juzgados,Jdos. 1ª Instancia,35,22497,9048,8467,22979
+46,2013T3,juzgados,Jdos. de lo Mercantil,3,3445,647,577,3492
+46,2013T3,juzgados,Jdos. Violencia contra la mujer,22,621,278,267,632
+46,2013T3,juzgados,Jdos. Familia,4,2009,1272,1194,1893
+46,2013T3,juzgados,Jdos. 1ª Instª. e Instr.,69,29408,10286,8853,30619
+46,2013T3,juzgados,Jdos. de Menores,4,0,0,0,0
+46,2013T3,juzgados,A.P. Secciones Civiles,6,1820,1004,1083,1748
+46,2013T3,juzgados,A.P. Secciones Mixtas,0,,,,
+46,2013T3,juzgados,TOTAL,128,59800,22535,20441,61363
+03,2026T1,tribunales_instancia,Sección Civil del T.I,40,64128,19322,20906,62954
+03,2026T1,tribunales_instancia,Sección de lo Mercantil del TI,4,2447,1364,1057,2750
+03,2026T1,tribunales_instancia,Sección De Violencia sobre la Mujer del TI,18,977,341,360,958
+03,2026T1,tribunales_instancia,Sección de Familia infancia e incapacidad del TI,7,1840,1780,1863,1757
+03,2026T1,tribunales_instancia,Sección Civil y de Inst. TI,25,27417,6226,6647,26737
+03,2026T1,tribunales_instancia,Sección de Menores del TI,3,0,0,0,0
+03,2026T1,tribunales_instancia,Seccion De La Audiencia Prov.- Comp. Excl. Civil,5,11200,2538,1659,12079
+03,2026T1,tribunales_instancia,Seccion De La Audiencia Prov.- Comp. Civil Y Penal,0,,,,
+03,2026T1,tribunales_instancia,TOTAL,95,108009,31571,32492,107235
