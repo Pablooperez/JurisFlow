@@ -1,9 +1,10 @@
-"""JurisFlow Justice-ML · demo interactiva (Radar, ETA, Simulator).
+"""JurisFlow Justice-ML · demo interactiva.
 
     streamlit run app/streamlit_app.py
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -18,240 +19,343 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from jurisflow import data as D  # noqa: E402
 from jurisflow import radar as R  # noqa: E402
-from jurisflow.indicators import add_indicators, meses_equivalentes  # noqa: E402
-from jurisflow.simulator import Escenario, aplicar_escenario, capacidad_para_estabilizar  # noqa: E402
+from jurisflow import trayectorias as T  # noqa: E402
+from jurisflow.indicators import add_indicators, eta_suavizado_futuro  # noqa: E402
+from jurisflow.simulator import Escenario, aplicar_escenario, capacidad_para_estabilizar, capacidad_para_objetivo  # noqa: E402
 
 st.set_page_config(page_title="JurisFlow Justice-ML", page_icon="⚖️", layout="wide")
+C_HIST, C_PRED, C_SN, C_BAND, C_ALT = "#1f4e79", "#d9822b", "#7f8c8d", "rgba(217,130,43,0.18)", "#5b8c5a"
+MODELS = ROOT / "models"
+lab = lambda q: str(q).replace("Q", "T")  # noqa: E731
 
-C_HIST, C_PRED, C_SN, C_BAND = "#1f4e79", "#d9822b", "#7f8c8d", "rgba(217,130,43,0.18)"
+
+def fmt(x, dec=0):
+    if x is None or (isinstance(x, float) and not np.isfinite(x)):
+        return "no disponible"
+    return f"{x:,.{dec}f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+# ── Coherencia de versión (run_id + hashes) ───────────────────────────────────
+def verificar_version() -> dict:
+    man_path = MODELS / "run_manifest.json"
+    if not man_path.exists():
+        st.error("Falta models/run_manifest.json: ejecuta `python -m jurisflow.pipeline`.")
+        st.stop()
+    man = json.loads(man_path.read_text(encoding="utf-8"))
+    malos = [f for f, h in man["ficheros"].items()
+             if not (MODELS / f).exists() or hashlib.sha256((MODELS / f).read_bytes()).hexdigest() != h]
+    if malos:
+        st.error(f"Los resultados no pertenecen a la misma ejecución ({man['run_id']}). Ficheros alterados o ausentes: {malos}. "
+                 "Vuelve a ejecutar el pipeline.")
+        st.stop()
+    return man
 
 
 @st.cache_data
-def load():
-    panel = add_indicators(D.build_panel())
-    fc = pd.read_csv(ROOT / "models" / "prevision.csv", dtype={"provincia": str})
-    for c in ("origen", "objetivo_q"):
-        fc[c] = pd.PeriodIndex(fc[c], freq="Q")
-    meta = json.loads((ROOT / "models" / "meta.json").read_text(encoding="utf-8"))
-    met_area = pd.read_csv(ROOT / "models" / "metricas_por_area.csv")
-    met = pd.read_csv(ROOT / "models" / "metricas_global.csv")
-    pend = pd.read_csv(ROOT / "models" / "metricas_pendencia.csv")
-    sig = pd.read_csv(ROOT / "models" / "senales_demanda.csv")
-    return panel, fc, meta, met_area, met, pend, sig
+def load(run_id: str):
+    r = lambda n: pd.read_csv(MODELS / n, dtype={"provincia": str})  # noqa: E731
+    meta = json.loads((MODELS / "meta.json").read_text(encoding="utf-8"))
+    if meta["run_id"] != run_id:
+        raise RuntimeError("meta.json no corresponde al manifiesto")
+    panel = add_indicators(D.build_panel(fecha_emision=meta["fecha_emision"]))
+    fc, pend = r("prevision_flujos.csv"), r("prevision_pendencia.csv")
+    for df in (fc, pend):
+        for c in ("origen", "objetivo_q"):
+            df[c] = pd.PeriodIndex(df[c], freq="Q")
+    tray = r("trayectorias_errores.csv")
+    H = [c for c in tray.columns if c.startswith("e_ing_h")]
+    vecs = [{"area": row.area, "e_ing": np.array([row[f"e_ing_h{h + 1}"] for h in range(len(H))]),
+             "e_res": np.array([row[f"e_res_h{h + 1}"] for h in range(len(H))]), "e_u": np.zeros(len(H))} for _, row in tray.iterrows()]
+    out = {n: r(f"{n}.csv") for n in ["metricas_global", "metricas_por_area", "seleccion_modelos", "metricas_pendencia", "seleccion_pendencia",
+                                       "senales_demanda", "senales_pendencia", "metricas_eta", "cobertura_intervalos", "cobertura_pendencia",
+                                       "ablacion_epa_reforma", "explicacion_prevision", "radar_confusion"]}
+    return panel, fc, pend, vecs, meta, out
 
 
-panel, fc, meta, met_area, met, pend_met, sig = load()
+man = verificar_version()
+panel, fc, pend, vecs, meta, X = load(man["run_id"])
 LAST = pd.Period(meta["ultimo_trimestre_publicado"].replace("T", "Q"), "Q")
-lab = lambda q: str(q).replace("Q", "T")  # noqa: E731
-fmt = lambda x: "no disponible" if x is None or (isinstance(x, float) and np.isnan(x)) else f"{x:,.0f}".replace(",", ".")  # noqa: E731
+EMISION = pd.Timestamp(meta["fecha_emision"])
+HZ = meta["horizontes"]
+ESTADO_CORTO = {"terminado sin publicar (nowcast)": "nowcast", "en curso": "en curso", "futuro": "futuro"}
+hlabel = lambda h: f"{HZ[f'h{h}']['trimestre']} · {ESTADO_CORTO[HZ[f'h{h}']['estado']]}"  # noqa: E731
+H_FUTUROS = [h for h in range(1, 5) if HZ[f"h{h}"]["estado"] == "futuro"]
+FIAB = {(f["var"], f["h"]): f for f in meta.get("fiabilidad_flujos", [])}
 
-# ── Barra lateral ──────────────────────────────────────────────────────────────
+
+def aviso_fiabilidad(h: int) -> None:
+    malos = [f for v in ("ingresados", "resueltos") if not (f := FIAB.get((v, h), {"supera_referencia": True}))["supera_referencia"]]
+    if malos:
+        st.warning("**Baja fiabilidad a este horizonte.** " + " ".join(
+            f"Para {f['var']}, el modelo elegido en validación ({f['modelo']}) tuvo un error del {fmt(f['WAPE_diag'], 1)} % en 2025–2026, "
+            f"peor que repetir el año anterior ({fmt(f['WAPE_diag_referencia'], 1)} %)." for f in malos)
+            + " Compara con la línea gris (mismo trimestre del año anterior).", icon="⚠️")
+
+# ── Barra lateral ─────────────────────────────────────────────────────────────
 st.sidebar.title("⚖️ JurisFlow")
-st.sidebar.caption("Inteligencia predictiva para la planificación de la Justicia · Comunidad Valenciana")
-prov = st.sidebar.selectbox("Provincia", list(D.PROVINCIAS), format_func=D.PROVINCIAS.get, index=0)
+st.sidebar.caption("Apoyo a la planificación judicial · Comunidad Valenciana")
+prov = st.sidebar.selectbox("Provincia", list(D.PROVINCIAS), format_func=D.PROVINCIAS.get)
 area = st.sidebar.selectbox("Área", list(D.AREAS), format_func=D.AREAS.get, index=list(D.AREAS).index("social"))
-horiz = st.sidebar.radio("Horizonte", [1, 2], format_func=lambda h: f"+{3*h} meses ({h} trim.)", index=1)
 desde = st.sidebar.slider("Histórico desde", 2013, 2025, 2018)
 st.sidebar.divider()
 st.sidebar.markdown(
-    f"**Último dato publicado:** {meta['ultimo_trimestre_publicado']} "
-    f"(CGPJ, {pd.Timestamp(meta['fecha_publicacion_ultimo']):%d/%m/%Y})  \n"
-    f"**Modelo:** {meta['modelo_elegido']}  \n"
-    "**Fuentes:** CGPJ (fichas provinciales trimestrales) · INE EPA"
+    f"**Fecha de emisión:** {EMISION:%d/%m/%Y}  \n**Último dato publicado:** {meta['ultimo_trimestre_publicado']} "
+    f"(informe del {pd.Timestamp(meta['fecha_publicacion_ultimo']):%d/%m/%Y})  \n**Ejecución:** `{meta['run_id']}`"
 )
-st.sidebar.warning(
-    "Herramienta de apoyo a la planificación **agregada**. No predice expedientes, sentencias ni plazos individuales, "
-    "ni evalúa a personas. Las decisiones corresponden a los responsables competentes.",
-    icon="⚠️",
-)
+st.sidebar.warning("Apoyo a la planificación **agregada**. No predice expedientes, sentencias ni plazos individuales, ni evalúa a "
+                   "personas. Una señal de menor demanda no implica que sobre personal. Las decisiones corresponden a los responsables.", icon="⚠️")
 
-serie = panel[(panel["provincia"] == prov) & (panel["area"] == area)].sort_values("q")
+serie = panel[(panel.provincia == prov) & (panel.area == area)].sort_values("q")
 hist = serie[serie["q"].dt.year >= desde]
-f = fc[(fc["provincia"] == prov) & (fc["area"] == area)]
-fi = f[f["var"] == "ingresados"].set_index("h")
-fr = f[f["var"] == "resueltos"].set_index("h")
-last_row = serie[serie["q"] == LAST].iloc[0]
-pend_t = float(last_row["pend_fin"])
-path = R.balance_pendencia(pend_t, fi.loc[[1, 2], "y_pred"], fr.loc[[1, 2], "y_pred"])
-path_sn = R.balance_pendencia(pend_t, fi.loc[[1, 2], "sn_pred"], fr.loc[[1, 2], "sn_pred"])
-fut_q = [LAST + 1, LAST + 2]
+f = fc[(fc.provincia == prov) & (fc.area == area)]
+fi = f[f["var"] == "ingresados"].set_index("h").sort_index()
+fr = f[f["var"] == "resueltos"].set_index("h").sort_index()
+pe = pend[(pend.provincia == prov) & (pend.area == area)].set_index("h").sort_index()
+last_row = serie[serie.q == LAST].iloc[0]
+P0 = float(last_row["pend_fin"])
+fut_q = [LAST + h for h in range(1, 5)]
+traj = T.simulate(P0, fi["y_pred"].to_numpy(), fr["y_pred"].to_numpy(), vecs, area)
 
 st.title(f"{D.PROVINCIAS[prov]} · {D.AREAS[area]}")
-pub_lag = (pd.Timestamp(meta["fecha_publicacion_ultimo"]) - LAST.end_time).days
-st.info(
-    f"El último trimestre publicado es **{lab(LAST)}**; el CGPJ lo publicó {pub_lag} días después de cerrarse. "
-    f"Por eso **{lab(LAST+1)} ya ha terminado pero aún no se conoce**: la previsión a +3 meses funciona como *nowcast* "
-    f"y la de +6 meses ({lab(LAST+2)}) es la que realmente anticipa.",
-    icon="🗓️",
-)
-
-tab_radar, tab_eta, tab_sim, tab_modelo = st.tabs(["📡 Radar", "⏱️ ETA", "🧪 Simulator", "📊 Modelo y datos"])
+tabs = st.tabs(["🏠 Portada", "📡 Radar", "⏱️ ETA", "🧪 Simulator", "🔍 Explicación", "📊 Modelo y datos"])
 
 
-def add_series(fig, x, y, name, color, dash=None, mode="lines+markers"):
-    fig.add_trace(go.Scatter(x=[lab(q) for q in x], y=y, name=name, mode=mode, line=dict(color=color, dash=dash)))
+def add_line(fig, x, y, name, color, dash=None, mode="lines+markers"):
+    fig.add_trace(go.Scatter(x=[lab(q) for q in x], y=list(y), name=name, mode=mode, line=dict(color=color, dash=dash)))
 
 
-# ── RADAR ──────────────────────────────────────────────────────────────────────
-with tab_radar:
-    h = horiz
-    ing_p, res_p = float(fi.loc[h, "y_pred"]), float(fr.loc[h, "y_pred"])
-    ing_ref = float(fi.loc[h, "sn"])
-    dem = R.senal_demanda([ing_p], [ing_ref])[0]
-    pres = R.senal_pendencia([pend_t], [path[h - 1]], [ing_p], [res_p])[0]
+def add_band(fig, x, lo, hi, name="Rango 80 %"):
+    xs = [lab(q) for q in x]
+    fig.add_trace(go.Scatter(x=xs + xs[::-1], y=list(hi) + list(lo)[::-1], fill="toself", fillcolor=C_BAND, mode="lines",
+                             line=dict(width=0), name=name, hoverinfo="skip"))
 
-    c1, c2, c3, c4 = st.columns(4)
-    c1.metric(f"Pendientes al cierre de {lab(LAST)}", fmt(pend_t))
-    c2.metric(f"Ingresos previstos {lab(LAST+h)}", fmt(ing_p), f"{100*(ing_p/ing_ref-1):+.1f} % vs {lab(LAST+h-4)}")
-    c3.metric(f"Resoluciones previstas {lab(LAST+h)}", fmt(res_p))
-    c4.metric(f"Pendientes previstos {lab(LAST+h)}", fmt(path[h - 1]), f"{path[h-1]-pend_t:+,.0f}".replace(",", "."), delta_color="inverse")
 
-    s1, s2 = st.columns(2)
-    icon_d = {"Aumento": "🔺", "Descenso": "🔻", "Estable": "▪️"}[dem]
-    icon_p = {"Aumento de presión": "🔴", "Margen para recuperación": "🟢", "Estabilidad": "🟡"}[pres]
-    s1.markdown(f"#### {icon_d} Demanda: **{dem}**")
-    s1.caption("Ingresos previstos frente al mismo trimestre del año anterior (umbral ±5 %, supuesto del prototipo).")
-    s2.markdown(f"#### {icon_p} Pendencia: **{pres}**")
-    s2.caption("Variación prevista del stock (umbral ±2 %). Las señales de demanda y de pendencia se leen por separado.")
-    if dem == "Descenso" and pres != "Margen para recuperación":
-        st.warning("Llegan menos asuntos, pero la capacidad prevista no basta para reducir la bolsa: **menos entradas no significa menos trabajo total**.")
-    if pres == "Margen para recuperación":
-        st.success("Ventana favorable: se resolvería más de lo que entra. Podría aprovecharse para reducir atrasos. **No es una recomendación de retirar recursos.**")
+def layout(fig, title=None, ytitle=None, h=340):
+    fig.update_layout(title=title, height=h, margin=dict(l=10, r=10, t=40 if title else 10, b=10), yaxis_title=ytitle,
+                      legend=dict(orientation="h", y=-0.3))
+    fig.update_xaxes(tickangle=-45, tickfont=dict(size=10), automargin=True)
+    return fig
 
-    for var, title, frame in [("ingresados", "Asuntos ingresados", fi), ("resueltos", "Asuntos resueltos", fr)]:
-        fig = go.Figure()
-        add_series(fig, hist["q"], hist[var], "Histórico (CGPJ)", C_HIST)
-        xq = [lab(LAST)] + [lab(q) for q in fut_q]
-        lo = [hist[var].iloc[-1]] + list(frame.loc[[1, 2], "y_lo"])
-        hi = [hist[var].iloc[-1]] + list(frame.loc[[1, 2], "y_hi"])
-        fig.add_trace(go.Scatter(x=xq + xq[::-1], y=hi + lo[::-1], fill="toself", fillcolor=C_BAND, mode="lines", line=dict(width=0), name="Rango 80 %", hoverinfo="skip"))
-        add_series(fig, [LAST] + fut_q, [hist[var].iloc[-1]] + list(frame.loc[[1, 2], "y_pred"]), meta["modelo_elegido"], C_PRED, "dash")
-        add_series(fig, fut_q, list(frame.loc[[1, 2], "sn_pred"]), "Seasonal Naive", C_SN, "dot", "markers")
-        fig.update_layout(title=title, height=330, margin=dict(l=10, r=10, t=40, b=10), legend=dict(orientation="h", y=-0.25))
-        st.plotly_chart(fig, width="stretch")
 
-    fig = go.Figure()
-    add_series(fig, hist["q"], hist["pend_fin"], "Pendientes al cierre (CGPJ)", C_HIST)
-    add_series(fig, [LAST] + fut_q, [pend_t] + path, "Previsión (balance)", C_PRED, "dash")
-    add_series(fig, [LAST] + fut_q, [pend_t] + path_sn, "Balance con Seasonal Naive", C_SN, "dot")
-    fig.update_layout(title="Asuntos pendientes (stock)", height=330, margin=dict(l=10, r=10, t=40, b=10), legend=dict(orientation="h", y=-0.25))
-    st.plotly_chart(fig, width="stretch")
-    st.caption("Pendencia futura = pendencia anterior + ingresos previstos − resoluciones previstas. Se supone ajustes = 0 "
-               "(reinicios, acumulaciones, traslados), ya que no se pueden anticipar. Las salidas se limitan al stock disponible.")
+def senales(h: int, p: str = prov, a: str = area):
+    """Señales del Radar para (provincia, área, h) con su nivel de confianza."""
+    g = fc[(fc.provincia == p) & (fc.area == a)]
+    gi = g[g["var"] == "ingresados"].set_index("h").sort_index()
+    pp = pend[(pend.provincia == p) & (pend.area == a)].set_index("h").sort_index()
+    acc, ref = gi.loc[1:h, "y_pred"].sum(), gi.loc[1:h, "sn"].sum()
+    q = meta["radar"]["cuantiles_error_acumulado"][str(h)]
+    lo, hi = (acc + 1) * np.exp(q[0]) - 1, (acc + 1) * np.exp(q[1]) - 1
+    u = meta["radar"]["umbral_por_h"][str(h)]
+    dem = R.senal_demanda([acc], [ref], u)[0]
+    dem_conf = R.senal_demanda([acc], [ref], u, [lo], [hi])[0]
+    p0 = pp.at[h, "P_t"]
+    pres = R.senal_pendencia([p0], [pp.at[h, "P_pred"]])[0]
+    pres_conf = R.senal_pendencia([p0], [pp.at[h, "P_pred"]], lo=[pp.at[h, "P_lo"]], hi=[pp.at[h, "P_hi"]])[0]
+    return dict(dem=dem, dem_incierta=dem_conf == "Incierto", r_dem=acc / ref - 1 if ref > 0 else np.nan,
+                pres=pres, pres_incierta=pres_conf == "Incierto", r_pres=pp.at[h, "P_pred"] / p0 - 1 if p0 > 0 else np.nan)
 
-    st.subheader("Comparativa provincial")
+
+# ── PORTADA ───────────────────────────────────────────────────────────────────
+with tabs[0]:
+    st.subheader("Qué se puede prever hoy")
+    hz = pd.DataFrame([{"Horizonte": f"+{h} trim.", "Trimestre": HZ[f"h{h}"]["trimestre"], "Estado": HZ[f"h{h}"]["estado"],
+                        "Días hasta el cierre": HZ[f"h{h}"]["dias_hasta_cierre"]} for h in range(1, 5)])
+    st.dataframe(hz, hide_index=True, width="stretch")
+    st.info(f"El último dato publicado es **{meta['ultimo_trimestre_publicado']}**. {HZ['h1']['trimestre']} ya terminó pero no se ha publicado "
+            f"(se estima: *nowcast*) y {HZ['h2']['trimestre']} está en curso. Los dos próximos trimestres completos, que son anticipación "
+            f"real, son **{HZ['h3']['trimestre']} y {HZ['h4']['trimestre']}**.", icon="🗓️")
+    huecos = serie.loc[~serie["publicado"] & (serie.q <= LAST), "periodo"].tolist()
+    c1, c2, c3 = st.columns(3)
+    c1.metric("Trimestres con dato", f"{int(serie['publicado'].sum())} de {int((serie.q <= LAST).sum())}")
+    c2.metric("Huecos", ", ".join(huecos) or "ninguno", help="Un hueco es un dato desconocido, nunca un cero.")
+    c3.metric("Fecha de publicación", "aproximada", help="Se usa la fecha del informe del CGPJ; la de la EPA, cierre + 30 días.")
+    hsel = st.radio("Horizonte de lectura", H_FUTUROS or [1, 2, 3, 4], format_func=hlabel, horizontal=True, key="hp")
+    aviso_fiabilidad(hsel)
     rows = []
     for p in D.PROVINCIAS:
-        s_ = panel[(panel["provincia"] == p) & (panel["area"] == area) & (panel["q"] == LAST)].iloc[0]
-        g = fc[(fc["provincia"] == p) & (fc["area"] == area)]
-        gi, gr = g[g["var"] == "ingresados"].set_index("h"), g[g["var"] == "resueltos"].set_index("h")
-        pth = R.balance_pendencia(s_["pend_fin"], gi.loc[[1, 2], "y_pred"], gr.loc[[1, 2], "y_pred"])
-        rows.append({
-            "Provincia": D.PROVINCIAS[p],
-            f"Pendientes {lab(LAST)}": s_["pend_fin"],
-            f"Entradas {lab(LAST+h-4)} → prev. {lab(LAST+h)}": f"{fmt(gi.loc[h,'sn'])} → {fmt(gi.loc[h,'y_pred'])}",
-            f"Resoluciones prev. {lab(LAST+h)}": round(gr.loc[h, "y_pred"]),
-            f"Pendientes prev. {lab(LAST+h)}": round(pth[h - 1]),
-            "Demanda": R.senal_demanda([gi.loc[h, "y_pred"]], [gi.loc[h, "sn"]])[0],
-            "Pendencia": R.senal_pendencia([s_["pend_fin"]], [pth[h - 1]], [gi.loc[h, "y_pred"]], [gr.loc[h, "y_pred"]])[0],
-        })
+        s_ = panel[(panel.provincia == p) & (panel.area == area) & (panel.q == LAST)].iloc[0]
+        sg = senales(hsel, p, area)
+        pp = pend[(pend.provincia == p) & (pend.area == area) & (pend.h == hsel)].iloc[0]
+        rows.append({"Provincia": D.PROVINCIAS[p], "Pendientes por órgano": round(s_["pendientes_por_organo"]),
+                     "ETA actual (meses)": round(s_["eta_meses_ma4"], 1), "Tasa de resolución": round(s_["tasa_resolucion"], 2),
+                     f"Pendientes previstos {hlabel(hsel)}": round(pp["P_pred"]),
+                     "Demanda": sg["dem"] + (" (incierta)" if sg["dem_incierta"] else ""),
+                     "Pendencia": sg["pres"] + (" (incierta)" if sg["pres_incierta"] else ""),
+                     "Lectura": R.lectura_conjunta(sg["dem"], sg["pres"])})
+    st.subheader(f"Comparativa provincial · {D.AREAS[area]}")
     st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch")
+    st.caption("Se comparan indicadores de escala (por órgano, meses equivalentes, tasas), no volúmenes absolutos. "
+               "Los órganos de Civil corresponden a toda la jurisdicción civil (no son aditivos). No se suman áreas.")
+
+# ── RADAR ─────────────────────────────────────────────────────────────────────
+with tabs[1]:
+    h = st.radio("Horizonte", [1, 2, 3, 4], index=(H_FUTUROS[0] - 1) if H_FUTUROS else 1, format_func=hlabel, horizontal=True, key="hr")
+    sg = senales(h)
+    aviso_fiabilidad(h)
+    c1, c2, c3, c4 = st.columns(4)
+    c1.metric(f"Pendientes al cierre de {lab(LAST)}", fmt(P0))
+    c2.metric(f"Ingresos acumulados hasta {lab(LAST + h)}", fmt(fi.loc[1:h, "y_pred"].sum()), f"{100 * sg['r_dem']:+.1f} % vs año anterior")
+    c3.metric(f"Resoluciones previstas {lab(LAST + h)}", fmt(fr.at[h, "y_pred"]))
+    c4.metric(f"Pendientes previstos {lab(LAST + h)}", fmt(pe.at[h, "P_pred"]), f"{pe.at[h, 'P_pred'] - P0:+,.0f}".replace(",", "."), delta_color="inverse")
+    s1, s2 = st.columns(2)
+    ic_d = {"Aumento": "🔺", "Descenso": "🔻", "Estable": "▪️", "Sin datos": "❔"}.get(sg["dem"], "▪️")
+    ic_p = {"Aumento de presión": "🔴", "Margen para recuperación": "🟢", "Estabilidad": "🟡"}.get(sg["pres"], "❔")
+    s1.markdown(f"#### {ic_d} Demanda: **{sg['dem']}**")
+    s1.caption(f"Confianza: {'baja: el rango de previsión admite tanto subida como bajada' if sg['dem_incierta'] else 'la dirección se mantiene en todo el rango del 80 %'}. "
+               f"Umbral de decisión {100 * meta['radar']['umbral_por_h'][str(h)]:.0f} % (ajustado en validación).")
+    s2.markdown(f"#### {ic_p} Pendencia: **{sg['pres']}**")
+    s2.caption(f"Confianza: {'baja: el rango del stock admite subida y bajada' if sg['pres_incierta'] else 'la dirección se mantiene en todo el rango del 80 %'}. "
+               f"Método: {pe.at[h, 'metodo']} (umbral ±2 %).")
+    st.markdown(f"**Lectura conjunta:** {R.lectura_conjunta(sg['dem'], sg['pres'])}")
+    for var, title, frame in [("ingresados", "Asuntos ingresados", fi), ("resueltos", "Asuntos resueltos", fr)]:
+        fig = go.Figure()
+        add_line(fig, hist["q"], hist[var], "Histórico (CGPJ)", C_HIST)
+        add_band(fig, [LAST] + fut_q, [hist[var].iloc[-1]] + list(frame["y_lo"]), [hist[var].iloc[-1]] + list(frame["y_hi"]))
+        add_line(fig, [LAST] + fut_q, [hist[var].iloc[-1]] + list(frame["y_pred"]), "Previsión (modelo elegido por horizonte)", C_PRED, "dash")
+        add_line(fig, fut_q, frame["sn"], "Mismo trimestre del año anterior", C_SN, "dot", "markers")
+        st.plotly_chart(layout(fig, title), width="stretch")
+    fig = go.Figure()
+    add_line(fig, hist["q"], hist["pend_fin"], "Pendientes al cierre (CGPJ)", C_HIST)
+    add_band(fig, [LAST] + fut_q, [P0] + list(pe["P_lo"]), [P0] + list(pe["P_hi"]))
+    add_line(fig, [LAST] + fut_q, [P0] + list(pe["P_pred"]), "Previsión (método elegido por horizonte)", C_PRED, "dash")
+    add_line(fig, [LAST] + fut_q, [P0] + list(pe["P_balance"]), "Balance de flujos (base del simulador)", C_ALT, "dot")
+    st.plotly_chart(layout(fig, "Asuntos pendientes (stock)"), width="stretch")
+    dif = (pe["P_pred"] - pe["P_balance"]).abs().max()
+    if dif > 0.01 * P0:
+        st.info(f"Hay dos estimaciones del stock: la del método elegido en validación para cada horizonte y la del balance de flujos, "
+                f"que usa el simulador. Difieren hasta {fmt(dif)} asuntos; se muestran ambas en lugar de mezclarlas.")
+    st.caption("Balance: pendientes anteriores + ingresos − resoluciones + ajustes (el ajuste elegido en validación es "
+               f"«{meta['ajuste_pendencia'].get('ajuste_elegido')}»). Las salidas se limitan al stock disponible.")
 
 # ── ETA ───────────────────────────────────────────────────────────────────────
-with tab_eta:
-    st.markdown("**Meses equivalentes de pendencia = 3 × pendientes al cierre / resueltos del trimestre.** "
-                "Es el tiempo que llevaría liquidar la bolsa al ritmo observado si no entraran asuntos nuevos: "
-                "una equivalencia de carga, **no** el plazo de un expediente concreto.")
-    eta_now = float(last_row["eta_meses"])
-    eta_ma = float(last_row["eta_meses_ma4"])
-    eta_f = [meses_equivalentes(path[i], fr.loc[i + 1, "y_pred"]) for i in range(2)]
+with tabs[2]:
+    st.markdown("**Meses equivalentes de pendencia** = 3 × pendientes al cierre / resueltos del trimestre: el tiempo que llevaría "
+                "liquidar la bolsa al ritmo observado si no entraran asuntos nuevos. Es una equivalencia de carga, **no** la espera de un expediente.")
+    eta_now, eta_ma = float(last_row["eta_meses"]), float(last_row["eta_meses_ma4"])
+    obs_res = serie.loc[serie.q <= LAST, "resueltos"].tolist()
+    eta_suav = eta_suavizado_futuro(obs_res, list(fr["y_pred"]), list(pe["P_pred"]))
+    h = st.radio("Horizonte", [1, 2, 3, 4], index=(H_FUTUROS[0] - 1) if H_FUTUROS else 1, format_func=hlabel, horizontal=True, key="he")
     c1, c2, c3 = st.columns(3)
-    c1.metric(f"ETA {lab(LAST)}", f"{eta_now:.1f} meses" if np.isfinite(eta_now) else "no disponible")
-    c2.metric("ETA con resueltos medios 4 trim.", f"{eta_ma:.1f} meses", help="Suaviza la estacionalidad (agosto inhábil en el 3T).")
-    c3.metric(f"ETA previsto {lab(LAST+horiz)}", f"{eta_f[horiz-1]:.1f} meses", f"{eta_f[horiz-1]-eta_now:+.1f}", delta_color="inverse")
-
+    c1.metric(f"ETA {lab(LAST)}", f"{fmt(eta_now, 1)} meses")
+    c2.metric("ETA suavizado (resueltos media 4 trim.)", f"{fmt(eta_ma, 1)} meses")
+    c3.metric(f"ETA suavizado previsto {lab(LAST + h)}", f"{fmt(eta_suav[h - 1], 1)} meses", f"{eta_suav[h - 1] - eta_ma:+.1f}", delta_color="inverse")
+    eb = T.bands(traj["eta"])
     fig = go.Figure()
-    add_series(fig, hist["q"], hist["eta_meses"], "ETA trimestral", "#9db4cc")
-    add_series(fig, hist["q"], hist["eta_meses_ma4"], "ETA (resueltos media 4 trim.)", C_HIST)
-    add_series(fig, [LAST] + fut_q, [eta_now] + eta_f, "Previsión", C_PRED, "dash")
-    fig.update_layout(height=380, yaxis_title="meses", margin=dict(l=10, r=10, t=20, b=10), legend=dict(orientation="h", y=-0.2))
-    st.plotly_chart(fig, width="stretch")
-    st.caption("El tercer trimestre incluye agosto (inhábil salvo urgencias): las resoluciones caen y el ETA trimestral se dispara. "
-               "La versión con media de 4 trimestres es más estable para comparar.")
-
-    st.subheader("Indicadores complementarios")
-    t = hist[["periodo", "ingresados", "resueltos", "pend_fin", "tasa_resolucion", "tasa_congestion", "eta_meses"]].tail(8)
-    st.dataframe(t.rename(columns={"periodo": "Trimestre", "pend_fin": "Pendientes cierre", "tasa_resolucion": "Tasa resolución",
-                                   "tasa_congestion": "Tasa congestión", "eta_meses": "ETA (meses)"}).round(2),
+    add_line(fig, hist["q"], hist["eta_meses"], "ETA trimestral", "#9db4cc")
+    add_line(fig, hist["q"], hist["eta_meses_ma4"], "ETA suavizado", C_HIST)
+    add_band(fig, [LAST] + fut_q, [eta_now] + list(eb[0]), [eta_now] + list(eb[2]), "Rango 80 % (ETA trimestral)")
+    add_line(fig, [LAST] + fut_q, [eta_now] + list(pe["eta_pred"]), "ETA trimestral previsto", C_PRED, "dash")
+    add_line(fig, [LAST] + fut_q, [eta_ma] + eta_suav, "ETA suavizado previsto", C_ALT, "dot")
+    st.plotly_chart(layout(fig, ytitle="meses", h=380), width="stretch")
+    st.caption("El tercer trimestre incluye agosto: caen las resoluciones y el ETA trimestral se dispara. El suavizado combina "
+               "resoluciones conocidas y previstas en orden temporal. Sin resoluciones el valor es «no disponible».")
+    t = hist[["periodo", "ingresados", "resueltos", "pend_fin", "tasa_resolucion", "tasa_congestion", "eta_meses", "eta_meses_ma4"]].tail(8)
+    st.dataframe(t.rename(columns={"periodo": "Trimestre", "pend_fin": "Pendientes", "tasa_resolucion": "Tasa resolución",
+                                   "tasa_congestion": "Tasa congestión", "eta_meses": "ETA", "eta_meses_ma4": "ETA suavizado"}).round(2),
                  hide_index=True, width="stretch")
-    st.caption("Tasa de resolución = resueltos / ingresados (>1: se resuelve más de lo que entra). "
-               "Tasa de congestión = (pendientes al inicio + ingresados) / resueltos (definición CGPJ).")
 
 # ── SIMULATOR ─────────────────────────────────────────────────────────────────
-with tab_sim:
-    st.markdown(f"Parte del stock real de **{lab(LAST)}** ({fmt(pend_t)} asuntos) y de las previsiones para "
-                f"{lab(LAST+1)} y {lab(LAST+2)}. Compara el efecto **matemático** de supuestos de cambio; no impone decisiones.")
+with tabs[3]:
+    st.markdown(f"Parte del stock real de **{lab(LAST)}** ({fmt(P0)} asuntos) y de las previsiones de flujos para "
+                f"{', '.join(lab(q) for q in fut_q)}. Compara el efecto **matemático** de supuestos; no impone decisiones.")
+    opciones = list(range(4))
+    def_ini = (H_FUTUROS[0] - 1) if H_FUTUROS else 0
+    ini = st.selectbox("La medida empieza a actuar en", opciones, index=def_ini,
+                       format_func=lambda i: f"{lab(fut_q[i])} ({ESTADO_CORTO[HZ[f'h{i + 1}']['estado']]})")
+    if HZ[f"h{ini + 1}"]["estado"] != "futuro":
+        st.warning("Ese trimestre ya terminó o está en curso: una medida no puede cambiarlo por completo. Lo prudente es empezar en el primer trimestre futuro completo.")
     c1, c2 = st.columns(2)
     d_in = c1.slider("Cambio en entradas (%)", -40, 40, -10, 5)
     d_cap = c2.slider("Cambio en capacidad de resolución (%)", -30, 50, 15, 5)
-    base_in = list(fi.loc[[1, 2], "y_pred"])
-    base_out = list(fr.loc[[1, 2], "y_pred"])
-    escs = [
-        Escenario("Sin cambios"),
-        Escenario(f"Capacidad {d_cap:+d} %", cambio_capacidad_pct=d_cap),
-        Escenario(f"Entradas {d_in:+d} %", cambio_entradas_pct=d_in),
-        Escenario("Ambas medidas", cambio_entradas_pct=d_in, cambio_capacidad_pct=d_cap),
-    ]
-    res = [aplicar_escenario(pend_t, base_in, base_out, e) for e in escs]
+    base_in, base_out = fi["y_pred"].to_numpy(), fr["y_pred"].to_numpy()
+    escs = [Escenario("Sin cambios"), Escenario(f"Capacidad {d_cap:+d} %", 0, d_cap, ini),
+            Escenario(f"Entradas {d_in:+d} %", d_in, 0, ini), Escenario("Ambas medidas", d_in, d_cap, ini)]
+    res = [aplicar_escenario(P0, base_in, base_out, e) for e in escs]
+    tr_alt = T.simulate(P0, base_in, base_out, vecs, area, d_in, d_cap, ini)
     fig = go.Figure()
-    for r, col in zip(res, [C_SN, C_HIST, "#5b8c5a", C_PRED]):
-        add_series(fig, [LAST] + fut_q, [pend_t] + list(r.tabla["pend_fin"]), r.nombre, col)
-    fig.update_layout(height=380, yaxis_title="asuntos pendientes", margin=dict(l=10, r=10, t=20, b=10), legend=dict(orientation="h", y=-0.2))
-    st.plotly_chart(fig, width="stretch")
-    tabla = pd.DataFrame([{
-        "Escenario": r.nombre,
-        "Entradas / trim. (media)": round(r.tabla["entradas"].mean()),
-        "Salidas / trim. (media)": round(r.tabla["salidas"].mean()),
-        f"Pendientes {lab(LAST+2)}": round(r.pendientes_final),
-        "Diferencia vs sin cambios": round(r.pendientes_final - res[0].pendientes_final),
-    } for r in res])
-    st.dataframe(tabla, hide_index=True, width="stretch")
-    need = capacidad_para_estabilizar(base_in, base_out)
-    st.markdown(f"Para **estabilizar** el stock con las entradas previstas haría falta variar las resoluciones un **{need:+.1f} %**.")
+    b0, b1 = T.bands(traj["stock"]), T.bands(tr_alt["stock"])
+    add_band(fig, [LAST] + fut_q, [P0] + list(b0[0]), [P0] + list(b0[2]), "Rango 80 % sin cambios")
+    add_band(fig, [LAST] + fut_q, [P0] + list(b1[0]), [P0] + list(b1[2]), "Rango 80 % ambas medidas")
+    for r, col in zip(res, [C_SN, C_HIST, C_ALT, C_PRED]):
+        add_line(fig, [LAST] + fut_q, [P0] + list(r.tabla["pend_fin"]), r.nombre, col)
+    st.plotly_chart(layout(fig, ytitle="asuntos pendientes", h=400), width="stretch")
+    st.dataframe(pd.DataFrame([{"Escenario": r.nombre, "Entradas (total)": round(r.tabla["entradas"].sum()),
+                                "Salidas (total)": round(r.tabla["salidas"].sum()), f"Pendientes {lab(fut_q[-1])}": round(r.pendientes_final),
+                                "Diferencia vs sin cambios": round(r.pendientes_final - res[0].pendientes_final)} for r in res]),
+                 hide_index=True, width="stretch")
+    dif = tr_alt["stock"][:, -1] - traj["stock"][:, -1]
+    q10, q50, q90 = np.nanquantile(dif, [0.1, 0.5, 0.9])
+    st.markdown(f"Aplicando los errores históricos a ambos escenarios, la diferencia de pendientes en {lab(fut_q[-1])} de «Ambas medidas» "
+                f"frente a «Sin cambios» tiene una mediana de **{fmt(q50)}** asuntos (rango del 80 %: {fmt(q10)} a {fmt(q90)}). "
+                "Es el efecto mecánico del supuesto, no una predicción de su eficacia real.")
+    st.subheader("Objetivos")
+    c1, c2 = st.columns(2)
+    est = capacidad_para_objetivo(P0, base_in, base_out, P0, ini)
+    c1.metric(f"Capacidad para terminar {lab(fut_q[-1])} con el stock actual", f"{est:+.1f} %" if np.isfinite(est) else "no disponible")
+    red = c2.slider("Reducir atrasos un (%)", 5, 50, 10, 5)
+    obj = capacidad_para_objetivo(P0, base_in, base_out, P0 * (1 - red / 100), ini)
+    c2.metric(f"Capacidad para reducir el stock un {red} %", f"{obj:+.1f} %" if np.isfinite(obj) else "no disponible")
     if any(r.tabla["salidas_limitadas"].any() for r in res):
-        st.info("En algún escenario las salidas se han limitado a los asuntos disponibles: el stock no puede ser negativo.")
-    st.caption("Los porcentajes son supuestos, no un número de jueces ni una productividad causal estimada. La capacidad no es "
-               "intercambiable sin más entre provincias, áreas y equipos: cualquier redistribución debe valorar competencias, "
-               "especialización, urgencias, calidad del servicio y restricciones legales.")
+        st.info("En algún escenario las salidas se han limitado a los asuntos disponibles (el stock no puede ser negativo).")
+    st.caption("Los porcentajes son supuestos, no un número de jueces ni una productividad causal. La capacidad no es intercambiable "
+               "sin más entre provincias, áreas y equipos. Una bajada de demanda puede permitir recuperar atrasos; no implica liberar personal.")
+
+# ── EXPLICACIÓN ───────────────────────────────────────────────────────────────
+with tabs[4]:
+    c1, c2 = st.columns(2)
+    var = c1.radio("Variable", ["ingresados", "resueltos"], horizontal=True)
+    h = c2.radio("Horizonte", [1, 2, 3, 4], format_func=hlabel, horizontal=True, key="hx")
+    ex = X["explicacion_prevision"]
+    e = ex[(ex.provincia == prov) & (ex.area == area) & (ex["var"] == var) & (ex.h == h)].iloc[0]
+    st.markdown(f"**Modelo usado para esta cifra:** {e['modelo']} (elegido en validación para {var} a +{h} trimestres).")
+    comp = pd.DataFrame([
+        {"Componente": "Mismo trimestre del año anterior (referencia)", "Valor": e["sn"]},
+        {"Componente": "Ridge: referencia corregida", "Valor": e["ridge_pred"]},
+        {"Componente": f"SARIMA {e['sarima_order']}×{e['sarima_seasonal']} (AIC {fmt(e['sarima_aic'], 1)})", "Valor": e["sarima_pred"]},
+        {"Componente": "Media Ridge + SARIMA", "Valor": e["media_pred"]},
+        {"Componente": f"Previsión final ({e['modelo']})", "Valor": e["final"]},
+    ])
+    st.dataframe(comp.assign(Valor=comp["Valor"].round(0)), hide_index=True, width="stretch")
+    recon = (e["sn"] + 1) * np.exp(e["ridge_correccion"]) - 1
+    st.markdown(f"**Cómo se reconstruye Ridge:** ({fmt(e['sn'])} + 1) × exp({e['ridge_correccion']:+.3f}) − 1 = **{fmt(recon)}** "
+                f"(valor guardado: {fmt(e['ridge_pred'])}). La corrección es la suma del intercepto ({e['ridge_intercepto']:+.3f}) "
+                "y de las contribuciones de cada variable, en escala logarítmica (no en asuntos).")
+    cc = {k[2:]: e[k] for k in ex.columns if k.startswith("c_") and np.isfinite(e[k])}
+    top = sorted(cc.items(), key=lambda kv: abs(kv[1]), reverse=True)[:8]
+    fig = go.Figure(go.Bar(x=[v for _, v in top][::-1], y=[k for k, _ in top][::-1], orientation="h",
+                           marker_color=[C_ALT if v > 0 else C_PRED for _, v in top][::-1]))
+    st.plotly_chart(layout(fig, "Contribuciones Ridge a la corrección (log)", h=320), width="stretch")
+    st.caption("Las contribuciones describen asociaciones que usa el modelo, no causas. yoy = variación interanual; "
+               "backlog_ratio = pendientes frente a resoluciones medias; q1…q4 = trimestre objetivo.")
 
 # ── MODELO Y DATOS ────────────────────────────────────────────────────────────
-with tab_modelo:
-    st.subheader("¿Funciona? Evaluación con datos que el modelo no vio")
-    st.markdown(f"Entrenamiento {meta['train']} · validación {meta['validacion']} · test {meta['test']}. "
-                "Origen expansivo: en cada trimestre el modelo se reentrena solo con lo ya observado. "
-                "El modelo se eligió **solo con validación**.")
-    m = met[met["modelo"].isin(["Seasonal Naive", "Persistencia", "Ridge (judicial)", "Ridge (judicial + EPA)", "HGB (judicial + EPA)", "SARIMA", "Media Ridge + SARIMA"])]
-    pv = m.pivot_table(index="modelo", columns=["split", "var", "h"], values="WAPE_%").round(1)
-    st.markdown("**WAPE % (error absoluto total / volumen real). Menor es mejor.**")
-    st.dataframe(pv, width="stretch")
-    a = met_area[(met_area["split"] == "test") & (met_area["area"] == area) & met_area["modelo"].isin(["Seasonal Naive", meta["modelo_elegido"]])]
-    a = a.pivot_table(index=["var", "h"], columns="modelo", values="WAPE_%").round(1)
-    st.markdown(f"**Test en el área seleccionada ({D.AREAS[area]})**")
-    st.dataframe(a, width="stretch")
-    st.markdown("**Pendencia (balance encadenado) · WAPE %**")
-    st.dataframe(pend_met.pivot_table(index="modelo", columns=["split", "h"], values="WAPE_%").round(2), width="stretch")
-    st.markdown("**Señales de demanda (dirección vs. mismo trimestre del año anterior)**")
-    st.dataframe(sig.round(2), hide_index=True, width="stretch")
-    st.markdown(f"Cobertura empírica del rango del 80 % en test: **{meta['cobertura_intervalo_80_test']:.0%}**.")
-    st.markdown(
-        "- **Los datos de la EPA no mejoran** al modelo basado solo en historial judicial; se documenta y se conserva el más sencillo.\n"
-        "- **2025 rompe la serie** (LO 1/2025: requisito de MASC previo y tribunales de instancia). En civil se ve un pico de entradas "
-        "en 2025T1 y una caída en 2025T3; por eso el test es más duro que la validación.\n"
-        "- SARIMA (series temporales clásicas, un modelo por serie) supera a Ridge en validación; la media de ambos es la mejor y es el modelo usado.\n"
-        "- En pendencia a corto plazo, mantener el stock (persistencia) es una referencia difícil de batir en el test."
-    )
-    st.subheader("Datos de la serie seleccionada")
-    cols = ["periodo", "organos", "pend_ini", "ingresados", "resueltos", "pend_fin", "ajustes", "tasa_paro", "fecha_informe"]
-    st.dataframe(serie[cols].iloc[::-1], hide_index=True, width="stretch")
-    st.caption("Huecos: el CGPJ no publicó la ficha provincial de 2019T2; se muestra vacío, nunca como cero. "
-               "`ajustes` = pend_fin − (pend_ini + ingresados − resueltos): reinicios, acumulaciones y correcciones de inventario.")
+with tabs[5]:
+    st.markdown(f"Validación {meta['validacion']} (para elegir) · diagnóstico {meta['diagnostico']}. El diagnóstico ya se inspeccionó: "
+                "no es una prueba ciega. La primera evaluación ciega será el próximo trimestre publicado.")
+    m = X["metricas_global"]
+    st.markdown("**WAPE % de flujos por modelo** (menor es mejor)")
+    st.dataframe(m.pivot_table(index="modelo", columns=["split", "var", "h"], values="WAPE_%").round(1), width="stretch")
+    st.markdown("**Modelo elegido por objetivo**")
+    st.dataframe(X["seleccion_modelos"].round(2), hide_index=True, width="stretch")
+    st.markdown(f"**Diagnóstico en {D.AREAS[area]}: modelo elegido frente a la referencia**")
+    ma = X["metricas_por_area"]
+    sel = X["seleccion_modelos"]
+    ma = ma[(ma.split == "diagnostico") & (ma.area == area)].merge(sel[["var", "h", "modelo"]].rename(columns={"modelo": "elegido"}), on=["var", "h"])
+    st.dataframe(ma[ma.modelo.isin(["Seasonal Naive"]) | (ma.modelo == ma.elegido)].pivot_table(index=["var", "h"], columns="modelo", values="WAPE_%").round(1), width="stretch")
+    st.markdown("**Pendencia · WAPE %**")
+    st.dataframe(X["metricas_pendencia"].pivot_table(index="metodo", columns=["split", "h"], values="WAPE_%").round(2), width="stretch")
+    st.markdown("**Ablación: ¿aporta la EPA? (mejora media en puntos de WAPE; positivo = ayuda)**")
+    ab = X["ablacion_epa_reforma"]
+    st.dataframe(ab.groupby(["split", "alternativa", "area"])["mejora_pp"].mean().unstack().round(2), width="stretch")
+    st.markdown("**Radar · macro-F1 por enfoque**")
+    st.dataframe(X["senales_demanda"].groupby(["split", "enfoque"])["macro_F1"].mean().unstack().round(3), width="stretch")
+    st.markdown("**Cobertura del rango del 80 % en el diagnóstico**")
+    cv = X["cobertura_intervalos"]
+    st.dataframe(cv[cv.area == area].round(2), hide_index=True, width="stretch")
+    st.markdown("**ETA · MAE en meses**")
+    st.dataframe(X["metricas_eta"].pivot_table(index="metodo", columns=["split", "h"], values="MAE_meses").round(2), width="stretch")
+    st.subheader("Datos de la serie")
+    cols = ["periodo", "organos", "pend_ini", "ingresados", "resueltos", "pend_fin", "ajustes", "salto_stock", "tasa_paro", "fecha_informe"]
+    st.dataframe(serie[serie.q <= LAST][cols].iloc[::-1], hide_index=True, width="stretch")
+    st.caption("Huecos en blanco (nunca cero). ajustes = pend_fin − (pend_ini + ingresados − resueltos); salto_stock = pend_ini − pend_fin anterior. "
+               "Civil = TOTAL civil − Mercantil (verificado); sus órganos son los de toda la jurisdicción civil.")

@@ -1,6 +1,6 @@
 {
-  "run_id": "20261207-173425-e8395340",
-  "generado": "2026-12-07T17:36:17",
+  "run_id": "20261207-174756-e8395340",
+  "generado": "2026-12-07T17:49:51",
   "fecha_emision": "2026-12-07",
   "ultimo_trimestre_publicado": "2026T2",
   "fecha_publicacion_ultimo": "2026-10-06",
@@ -94,6 +94,72 @@
     "peso_balance_h3": 1.0,
     "peso_balance_h4": 1.0
   },
+  "fiabilidad_flujos": [
+    {
+      "var": "ingresados",
+      "h": 1,
+      "modelo": "Media Ridge + SARIMA",
+      "WAPE_diag": 18.3,
+      "WAPE_diag_referencia": 23.3,
+      "supera_referencia": true
+    },
+    {
+      "var": "ingresados",
+      "h": 2,
+      "modelo": "Media Ridge + SARIMA",
+      "WAPE_diag": 20.0,
+      "WAPE_diag_referencia": 23.3,
+      "supera_referencia": true
+    },
+    {
+      "var": "ingresados",
+      "h": 3,
+      "modelo": "HGB (judicial + EPA)",
+      "WAPE_diag": 31.6,
+      "WAPE_diag_referencia": 23.3,
+      "supera_referencia": false
+    },
+    {
+      "var": "ingresados",
+      "h": 4,
+      "modelo": "Ridge (judicial + EPA)",
+      "WAPE_diag": 35.3,
+      "WAPE_diag_referencia": 23.3,
+      "supera_referencia": false
+    },
+    {
+      "var": "resueltos",
+      "h": 1,
+      "modelo": "Media Ridge + SARIMA",
+      "WAPE_diag": 7.2,
+      "WAPE_diag_referencia": 10.9,
+      "supera_referencia": true
+    },
+    {
+      "var": "resueltos",
+      "h": 2,
+      "modelo": "Media Ridge + SARIMA",
+      "WAPE_diag": 9.0,
+      "WAPE_diag_referencia": 10.9,
+      "supera_referencia": true
+    },
+    {
+      "var": "resueltos",
+      "h": 3,
+      "modelo": "Media Ridge + SARIMA",
+      "WAPE_diag": 10.0,
+      "WAPE_diag_referencia": 10.9,
+      "supera_referencia": true
+    },
+    {
+      "var": "resueltos",
+      "h": 4,
+      "modelo": "HGB (judicial + EPA)",
+      "WAPE_diag": 14.7,
+      "WAPE_diag_referencia": 10.9,
+      "supera_referencia": false
+    }
+  ],
   "radar": {
     "enfoque": "Continua (umbral ajustado)",
     "umbral_por_h": {
@@ -147,5 +213,5 @@
     "streamlit": "1.68.0"
   },
   "hash_entradas": "e8395340dc956800d4bad43a7ccd24db1c5a357cb015da12b01f958fd7866a89",
-  "segundos": 112.5
+  "segundos": 115.8
 }

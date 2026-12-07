@@ -3,80 +3,91 @@
 Inteligencia predictiva para la planificación de la Justicia en la Comunidad Valenciana
 (Samsung Innovation Campus · Technology for Good).
 
-Anticipa ingresos, resoluciones y pendencia judicial a **+3 y +6 meses** por provincia
-(Alicante, Castellón, Valencia) y área (social, mercantil, contencioso, civil), traduce la carga
-a **meses equivalentes (ETA)** y permite **simular escenarios** de capacidad y demanda.
+JurisFlow anticipa los ingresos, las resoluciones y la pendencia judicial de **+1 a +4 trimestres** desde el último dato
+publicado. Trabaja por provincia (Alicante, Castellón, Valencia) y por área (Social, Mercantil, Contencioso y Civil sin
+Mercantil). Además, traduce la carga a **meses equivalentes de pendencia** y permite **simular escenarios** que no son
+retroactivos.
+
+> **Versión 2.** Incorpora los 19 puntos de la guía de corrección. Estado y evidencias: `docs/checklist_19_puntos.md`.
+> La versión original está en la etiqueta git `v1-original` y en `baseline/v1_original/`.
 
 ## Puesta en marcha (Windows)
 
-Requisito: Python 3.10 o superior (https://www.python.org, marcando "Add Python to PATH").
+Requisito: Python 3.10 o superior; se recomienda 3.12 (https://www.python.org, marcando «Add Python to PATH»).
 
 ```bat
 cd jurisflow
-py -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
-streamlit run app\streamlit_app.py
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pytest -q
+.\.venv\Scripts\python.exe -m streamlit run app\streamlit_app.py
 ```
 
-Se abrirá en el navegador (http://localhost:8501). En macOS/Linux: `python3 -m venv .venv`,
-`source .venv/bin/activate` y las mismas órdenes. También puedes hacer doble clic en `ejecutar_app.bat`.
+También puedes hacer doble clic en `ejecutar_app.bat`. `requirements-lock.txt` contiene las versiones exactas con las que
+se generaron los resultados.
 
-Los resultados del modelo ya vienen calculados en `models/`. Para recalcularlo todo:
+Para recalcular todo (unos 2 minutos):
 
 ```bat
 set PYTHONPATH=src
-python -m jurisflow.pipeline
-python -m pytest
+python -m jurisflow.pipeline --fecha-emision 2026-12-07
 ```
+
+Cada ejecución se guarda en `models/runs/<run_id>/`. Al terminar se publica en `models/` junto con `run_manifest.json`,
+que contiene los hashes. Si los ficheros no pertenecen a la misma ejecución, la app se niega a arrancar.
 
 ## Estructura
 
 ```
-data/raw/cgpj/      Fichas provinciales trimestrales del CGPJ (2013T1–2026T2), una por área
-data/raw/ine/       EPA: tasas de paro, empleo y actividad por provincia (INE, tabla 65349)
-data/processed/     Panel trimestral limpio (lo genera el pipeline)
+data/raw/cgpj/         Fichas provinciales trimestrales del CGPJ (2013T1–2026T2)
+data/raw/ine/          EPA: tasas de paro, empleo y actividad (INE, tabla 65349)
+data/raw/manifest.csv  Procedencia de cada registro (URL, página, fila, fechas y verificación)
+data/processed/        Panel validado, calidad por serie y filas rechazadas
 src/jurisflow/
-  data.py           ETL: carga, rejilla regular, balance y control de calidad
-  indicators.py     ETA (meses equivalentes) y tasas CGPJ
-  simulator.py      Simulador de escenarios con las reglas de la guía
-  models.py         Seasonal Naive, persistencia, Ridge, HGB, SARIMA y su media, con validación temporal
-  radar.py          Señales de demanda y de pendencia
-  pipeline.py       Orquesta todo y escribe models/ y docs/resultados.md
-app/streamlit_app.py  Demo interactiva (Radar · ETA · Simulator · Modelo y datos)
-models/             Métricas, previsiones e intervalos (salida del pipeline)
-docs/resultados.md  Informe de resultados
-scripts/            Extractor del CGPJ (navegador) y actualizador de la EPA
-tests/              Tests: reproducen los ejemplos numéricos de la guía
+  data.py              ETL con validaciones, Civil sin Mercantil y disponibilidad por fecha
+  recuperar.py         Derivación de 2019T2 a partir de la ficha anual
+  models.py            Candidatos, SARIMA con control de convergencia, backtest y explicación
+  stock.py             Pendencia: balance con ajustes, modelo directo, persistencia y combinación
+  radar.py             Señales de demanda y de pendencia, lectura conjunta y métricas
+  trayectorias.py      Incertidumbre conjunta (stock, ETA y escenarios)
+  simulator.py         Simulador validado, no retroactivo, con objetivos
+  indicators.py        Meses equivalentes de pendencia (ETA) y tasas
+  pipeline.py / report.py  Orquestación, run_id, manifiesto e informe
+app/streamlit_app.py   Portada · Radar · ETA · Simulator · Explicación · Modelo y datos
+models/                Resultados de la última ejecución publicada
+docs/                  resultados.md, checklist, verificación, protocolo de usuarios y capturas
+scripts/               Extractor del CGPJ (v2), EPA, manifiesto, verificación y evaluación ciega
+tests/                 56 tests
+baseline/v1_original/  Resultados congelados de la versión 1
 ```
 
 ## Datos
 
-| Fuente | Contenido | Cobertura |
-|---|---|---|
-| CGPJ · Informes por territorios, Ficha Provincial | órganos, pendientes al inicio, ingresados, resueltos, pendientes al final | 2013T1–2026T2, 3 provincias × 4 áreas |
-| INE · EPA, tabla 65349 | tasas de actividad, paro y empleo | 2012T1–2026T3 |
+- **CGPJ.** Se usa la fila TOTAL de cada jurisdicción y la fila de Mercantil de la página «Nº de Asuntos».
+  - El TOTAL civil **incluye Mercantil** (verificado en `docs/verificacion/`), así que el área Civil se calcula como TOTAL − Mercantil.
+  - Los órganos no son aditivos y no se restan.
+- **2019T2.** No hay ficha trimestral (404), pero sí anual. Hasta ejecutar el extractor v2 queda como dato desconocido, nunca como cero.
+- **Fechas de publicación.** Se aproximan: la del CGPJ con la fecha del informe y la de la EPA con el cierre del trimestre más 30 días.
+- **Actualizar la EPA:** `python scripts/actualizar_epa.py`. Guarda la respuesta original y su SHA256.
+- **Actualizar el CGPJ:** abre la página de informes por territorios, pega `scripts/extraer_cgpj_navegador.js` en la consola y
+  ejecuta `await jurisflowExtraer(2013, 2026)`. Luego ejecuta `python scripts/verificar_extraccion.py`.
 
-Huecos conocidos: el CGPJ **no publicó 2019T2** para ninguna provincia (se deja vacío, nunca como cero);
-2026T3 aún no está publicado (a 7-dic-2026).
+## Resultados (resumen honesto)
 
-Para actualizar: `python scripts/actualizar_epa.py` (EPA) y, para el CGPJ, abrir la página de informes
-por territorios, pegar `scripts/extraer_cgpj_navegador.js` en la consola y ejecutar
-`await jurisflowExtraer(2013, 2026)` (instrucciones en el propio archivo).
+El detalle está en `docs/resultados.md`. La validación (2023–2024) sirve para elegir; el diagnóstico (2025–2026) ya se
+había inspeccionado, así que no es una prueba ciega.
 
-## Resultados (resumen)
-
-Ver `docs/resultados.md`. Con el test 2025T1–2026T2, que el modelo no vio:
-
-- El modelo elegido en validación es la **media de Ridge (historial judicial) y SARIMA**. En el test mejora a la
-  Seasonal Naive en ingresos (WAPE 16,7 % frente a 22,9 % a +3 meses) y en resoluciones (7,4 % frente a 11,2 %).
-- **SARIMA** (series temporales clásicas, un modelo por serie, órdenes por AIC) supera por sí solo a Ridge en validación.
-- **Añadir el paro de la EPA no mejora**: se documenta y se conserva el modelo más sencillo.
-- 2025 incluye la ruptura de la **LO 1/2025** (civil: pico en 2025T1 y caída en 2025T3), que ningún modelo puede anticipar.
-- En pendencia a corto plazo, mantener el stock (persistencia) sigue siendo difícil de batir.
+- **A +1/+2 trimestres**, la media de Ridge y SARIMA mejora a «repetir el año anterior». Ingresos: 18,3 % frente a 23,3 %.
+  Resueltos: 7,2 % frente a 10,9 % (WAPE a +1T).
+- **A +3/+4 trimestres**, los modelos elegidos en validación (con EPA) empeoran tras la reforma de 2025. La app lo avisa y
+  muestra la referencia.
+- **La EPA** ayuda algo en Social-ingresos en validación, pero empeora después de la reforma. No se afirma causalidad.
+- **Stock a corto plazo:** mantener el stock actual sigue siendo difícil de batir.
+- **Radar:** en muchos casos la dirección de la demanda es incierta, y la app lo indica.
+- **Evaluación ciega:** cuando se publique 2026T3, ejecuta `python scripts/evaluar_ciego.py models/runs/<run_id>`.
 
 ## Límites de uso
 
-Planificación agregada. No predice expedientes, sentencias ni plazos individuales; no evalúa a jueces
-ni al personal. Las señales del Radar usan umbrales del prototipo (±5 % demanda, ±2 % pendencia), no
-categorías oficiales. Una señal de mejora no es una recomendación de retirar recursos.
+Sirve para planificación agregada. No predice expedientes, sentencias ni plazos individuales, y no evalúa a jueces ni al
+personal. Los umbrales del Radar son supuestos del prototipo. Una señal de menor demanda no implica que sobre personal.
+La utilidad práctica no está validada con usuarios profesionales (ver `docs/protocolo_pruebas_usuarios.md`).

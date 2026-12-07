@@ -67,6 +67,9 @@ def write_report(run_dir: Path, meta: dict) -> None:
         "### Validación 2023–2024", "", piv("validacion").to_markdown(), "",
         "### Diagnóstico 2025–2026", "", piv("diagnostico").to_markdown(), "",
         "### Modelo elegido por objetivo (solo validación)", "", _md(sel, ".2f"), "",
+        "### Fiabilidad en el diagnóstico (informativa, no se usa para elegir)", "", _md(pd.DataFrame(meta["fiabilidad_flujos"]), ".1f"), "",
+        "Donde el modelo elegido no supera a la referencia en el diagnóstico, la app lo marca como de baja fiabilidad y muestra la referencia. "
+        "A +3 y +4 trimestres, los modelos con EPA elegidos en validación empeoran tras la reforma de 2025.", "",
         "## Ablación: ¿aportan la economía (EPA) y la reforma?", "",
         "Cada fila cambia un solo bloque de información, con los mismos periodos, parámetros y claves. «mejora_en» = celdas (área × variable × horizonte) en las que la alternativa reduce el WAPE.", "",
         "### Validación", "", _md(ablacion_resumen("validacion"), ".2f"), "",

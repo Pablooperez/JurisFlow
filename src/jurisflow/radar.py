@@ -22,7 +22,8 @@ CLASES = ["Aumento", "Estable", "Descenso"]
 def _ratio(a, b) -> np.ndarray:
     a, b = np.asarray(a, float), np.asarray(b, float)
     with np.errstate(divide="ignore", invalid="ignore"):
-        return np.where(np.isfinite(a) & np.isfinite(b) & (b > 0), a / b - 1, np.nan)
+        # Redondeo para que un cambio de exactamente ±5 % no se clasifique por error de coma flotante
+        return np.round(np.where(np.isfinite(a) & np.isfinite(b) & (b > 0), a / b - 1, np.nan), 9)
 
 
 def clasificar(r, umbral: float, lo=None, hi=None) -> np.ndarray:

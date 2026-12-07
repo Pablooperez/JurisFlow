@@ -1,6 +1,6 @@
 # JurisFlow · Resultados
 
-Ejecución `20261207-173425-e8395340` · fecha de emisión 2026-12-07 · último trimestre publicado 2026T2 (informe del 2026-10-06, fecha usada como aproximación de la publicación).
+Ejecución `20261207-174756-e8395340` · fecha de emisión 2026-12-07 · último trimestre publicado 2026T2 (informe del 2026-10-06, fecha usada como aproximación de la publicación).
 
 ## Qué se puede prever hoy
 
@@ -76,6 +76,21 @@ Entrenamiento hasta 2022T4; validación 2023T1–2024T4; diagnóstico 2025T1–2
 | resueltos  |   2 | Media Ridge + SARIMA   |         8.30 |      96 | Ridge (judicial)       |             8.95 |
 | resueltos  |   3 | Media Ridge + SARIMA   |         8.95 |      96 | Ridge (judicial)       |             9.60 |
 | resueltos  |   4 | HGB (judicial + EPA)   |         6.77 |      96 | HGB (judicial)         |             7.23 |
+
+### Fiabilidad en el diagnóstico (informativa, no se usa para elegir)
+
+| var        |   h | modelo                 |   WAPE_diag |   WAPE_diag_referencia | supera_referencia   |
+|:-----------|----:|:-----------------------|------------:|-----------------------:|:--------------------|
+| ingresados |   1 | Media Ridge + SARIMA   |        18.3 |                   23.3 | True                |
+| ingresados |   2 | Media Ridge + SARIMA   |        20.0 |                   23.3 | True                |
+| ingresados |   3 | HGB (judicial + EPA)   |        31.6 |                   23.3 | False               |
+| ingresados |   4 | Ridge (judicial + EPA) |        35.3 |                   23.3 | False               |
+| resueltos  |   1 | Media Ridge + SARIMA   |         7.2 |                   10.9 | True                |
+| resueltos  |   2 | Media Ridge + SARIMA   |         9.0 |                   10.9 | True                |
+| resueltos  |   3 | Media Ridge + SARIMA   |        10.0 |                   10.9 | True                |
+| resueltos  |   4 | HGB (judicial + EPA)   |        14.7 |                   10.9 | False               |
+
+Donde el modelo elegido no supera a la referencia en el diagnóstico, la app lo marca como de baja fiabilidad y muestra la referencia. A +3 y +4 trimestres, los modelos con EPA elegidos en validación empeoran tras la reforma de 2025.
 
 ## Ablación: ¿aportan la economía (EPA) y la reforma?
 
@@ -251,7 +266,7 @@ El 80 % es un objetivo nominal, no una garantía para cada caso.
 
 ## Reproducibilidad
 
-SARIMA: 408 ajustes (serie × origen); en 83 se descartó al menos un orden por no converger; recurso explícito a Seasonal Naive: 0. Entorno: {'python': '3.13.18', 'sistema': 'Linux-6.18.44-fc-v1300-x86_64-with-glibc2.39', 'pandas': '3.0.5', 'numpy': '2.5.3', 'scikit-learn': '1.9.1', 'statsmodels': '0.15.0', 'streamlit': '1.68.0'}. Hash de entradas: `e8395340dc956800…`. Duración: 112.5 s.
+SARIMA: 408 ajustes (serie × origen); en 83 se descartó al menos un orden por no converger; recurso explícito a Seasonal Naive: 0. Entorno: {'python': '3.13.18', 'sistema': 'Linux-6.18.44-fc-v1300-x86_64-with-glibc2.39', 'pandas': '3.0.5', 'numpy': '2.5.3', 'scikit-learn': '1.9.1', 'statsmodels': '0.15.0', 'streamlit': '1.68.0'}. Hash de entradas: `e8395340dc956800…`. Duración: 115.8 s.
 
 ## Límites
 

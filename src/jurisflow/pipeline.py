@@ -201,6 +201,15 @@ def main(fecha_emision: str | None = None) -> dict:
     sel = M.select_per_target(preds)
     sel.to_csv(run_dir / "seleccion_modelos.csv", index=False)
     flow_sel = preds.merge(sel[["var", "h", "modelo"]], on=["var", "h", "modelo"])
+    # Fiabilidad: ¿el modelo elegido en validación supera a la referencia en el diagnóstico?
+    # (Se informa; NO se usa para volver a elegir, porque el diagnóstico ya no es ciego.)
+    dg = met[met["split"] == "diagnostico"]
+    fiab = []
+    for _, r_ in sel.iterrows():
+        w_el = dg.loc[(dg["var"] == r_["var"]) & (dg["h"] == r_["h"]) & (dg["modelo"] == r_["modelo"]), "WAPE_%"].iloc[0]
+        w_sn = dg.loc[(dg["var"] == r_["var"]) & (dg["h"] == r_["h"]) & (dg["modelo"] == "Seasonal Naive"), "WAPE_%"].iloc[0]
+        fiab.append({"var": r_["var"], "h": int(r_["h"]), "modelo": r_["modelo"], "WAPE_diag": round(w_el, 1),
+                     "WAPE_diag_referencia": round(w_sn, 1), "supera_referencia": bool(w_el <= w_sn)})
 
     # Ablación EPA y reforma (mismas claves, mismos periodos)
     pares = [("Ridge (judicial)", "Ridge (judicial + EPA)"), ("Ridge (judicial)", "Ridge (judicial + EPA retardos 1,2,4)"),
@@ -312,6 +321,7 @@ def main(fecha_emision: str | None = None) -> dict:
         "seleccion_flujos": sel[["var", "h", "modelo"]].assign(h=sel["h"].astype(int)).to_dict("records"),
         "seleccion_pendencia": stock_sel_tab[["h", "metodo"]].assign(h=stock_sel_tab["h"].astype(int)).to_dict("records"),
         "ajuste_pendencia": stock_info.iloc[0].to_dict(),
+        "fiabilidad_flujos": fiab,
         "radar": {"enfoque": rinfo["enfoque_elegido"], "umbral_por_h": {int(k): v for k, v in rinfo["umbral_por_h"].items()},
                   "macroF1_validacion": rinfo["macroF1_validacion"], "cuantiles_error_acumulado": rinfo["cuantiles_error_acumulado"],
                   "umbral_episodio": R.UMBRAL_EPISODIO, "umbral_presion": R.UMBRAL_PRESION},
