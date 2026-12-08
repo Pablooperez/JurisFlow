@@ -44,8 +44,18 @@ def main() -> int:
     else:
         print("[1] cgpj_detalle_filas.csv no existe: ejecuta el extractor v2 (se usa la muestra manual de docs/verificacion)")
 
+    nuevo = ROOT / "data" / "raw" / "manifest_cgpj.csv"
+    if nuevo.exists():
+        man = pd.read_csv(nuevo, dtype=str)
+        sin_hash = man["sha256"].isna() | ~man["sha256"].fillna("").str.fullmatch(r"[0-9a-f]{64}")
+        dup = man.duplicated(["provincia", "periodo"]).sum()
+        print(f"[3] Manifiesto nacional: {len(man)} fichas · {man['provincia'].nunique()} provincias · sin SHA256: {int(sin_hash.sum())} · duplicadas: {dup}")
+        if sin_hash.any() or dup:
+            problemas.append("manifest_cgpj.csv: fichas sin SHA256 o duplicadas")
     man_path = ROOT / "data" / "raw" / "manifest.csv"
-    if man_path.exists():
+    if nuevo.exists():
+        pass
+    elif man_path.exists():
         man = pd.read_csv(man_path, dtype=str)
         cg = man[man.get("fuente", "CGPJ").fillna("CGPJ").str.startswith("CGPJ")] if "fuente" in man else man
         usados = cg[cg["http"] == "200"]

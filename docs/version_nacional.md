@@ -25,46 +25,67 @@ CatBoost, HGB, SARIMA y ETS. Los pesos actuales están en `models/pesos_ensambla
 - **Validación (2023–2024):** sirve para elegir.
 - **Diagnóstico (2025–2026T2):** ya se había visto, así que no es ciego.
 
-## Resultados honestos (datos reales de la Comunitat Valenciana)
+## Datos nacionales (extraídos el 8 de diciembre de 2026)
+
+- **CGPJ:** 3.442 fichas provinciales (trimestrales y anuales, 2013–2026T2) de las 52 provincias, cada una con su URL y su
+  SHA256 en `data/raw/manifest_cgpj.csv`. Hay 198 incidencias, todas explicadas: 156 son 2026T3, 2026T4 y el anual de
+  2026, que aún no se han publicado; 41 son 2019T2, que no existe como ficha trimestral; y 1 es Lleida 2019T3, que el
+  CGPJ no publica.
+- **2019T2:** se deriva de la ficha anual en 160 series, 44 tienen ficha propia y solo Lleida queda sin dato.
+- **Comprobación cruzada:** los 636 registros de la Comunitat Valenciana coinciden exactamente con la extracción anterior,
+  y el control Civil/Mercantil pasa en las 3.442 fichas (`scripts/verificar_extraccion.py`).
+- **EPA:** 52 provincias, 3.068 trimestres (tabla 65349 del INE). Coincide exactamente con la EPA valenciana anterior.
+- **Panel:** 208 series (52 provincias × 4 áreas), todas modelables.
+
+## Resultados con las 52 provincias (fecha de emisión 8/12/2026)
 
 ### WAPE medio de todos los horizontes y variables
 
-| Modelo | Validación | Diagnóstico |
+| Modelo | Validación 2023–2024 | Diagnóstico 2025–2026 |
 |---|---|---|
-| Ridge (judicial) | 9,25 % | 17,36 % |
-| CatBoost (judicial + nacional) | 9,29 % | 17,77 % |
-| Media Ridge + SARIMA (v2) | 9,29 % | **15,76 %** |
-| Ensamblado ponderado | 10,05 % | 17,06 % |
-| SARIMA | 10,77 % | 15,84 % |
-| ETS | 10,78 % | 17,55 % |
-| Seasonal Naive | 11,25 % | 17,13 % |
+| Media Ridge + SARIMA | **12,69 %** | 19,33 % |
+| Ensamblado ponderado | 13,01 % | 19,41 % |
+| Ridge (judicial) | 12,93 % | 21,13 % |
+| CatBoost (judicial + nacional) | 13,76 % | **18,19 %** |
+| SARIMA | 14,03 % | 19,35 % |
+| ETS | 13,86 % | 20,40 % |
+| Seasonal Naive (referencia) | 16,02 % | 20,91 % |
 
-### Modelo elegido frente a referencias (WAPE de diagnóstico)
+### Sistema elegido en validación frente a repetir el año anterior (WAPE de diagnóstico)
 
-| Objetivo | Elegido | WAPE elegido | SN | Media v2 |
+| Objetivo | Modelo elegido | Elegido | Repetir año anterior | Mejora |
 |---|---|---|---|---|
-| Ingresados +1T | Ensamblado | 19,1 % | 23,3 % | 18,3 % |
-| Ingresados +2T | Ensamblado | 22,4 % | 23,3 % | 20,0 % |
-| Resueltos +1T | Ensamblado | 7,2 % | 10,9 % | 7,2 % |
-| Resueltos +2T | Ensamblado | 9,3 % | 10,9 % | 9,0 % |
+| Ingresados +1T | Ensamblado ponderado | 19,4 % | 26,9 % | −28 % |
+| Ingresados +2T | Ensamblado ponderado | 23,7 % | 26,9 % | −12 % |
+| Resueltos +1T | Media Ridge + SARIMA | 9,6 % | 14,9 % | −36 % |
+| Resueltos +2T | Media Ridge + SARIMA | 13,1 % | 14,9 % | −12 % |
+| Ingresados +3/+4T | Ridge | 29,9 % / 33,6 % | 26,9 % | peor |
+| Resueltos +3/+4T | Ensamblado / Ridge | 15,8 % / 16,3 % | 14,9 % | peor |
 
-**Conclusión.** Con tres provincias (12 series), los algoritmos nuevos no reducen el error respecto a la v2. CatBoost
-empata con Ridge en validación, y ningún modelo nuevo mejora en el diagnóstico a la media Ridge + SARIMA. No se ha ajustado
-nada usando el diagnóstico para cambiar este resultado. La regla de selección, el ensamblado y los modelos nuevos se
-añadieron el 7 de diciembre de 2026, después de ver el diagnóstico de la v2, y así consta en el informe. Por eso la prueba
-ciega válida es 2026T3 (`scripts/evaluar_ciego.py`).
+### Lectura honesta
 
-Los modelos globales (CatBoost, Ridge, HGB) y la variable nacional deberían aprovechar 17 veces más series. Eso solo se
-podrá medir cuando se ejecute la extracción nacional.
+1. **Corto plazo:** a +1 y +2 trimestres el sistema baja claramente el error respecto a repetir el año anterior. Es la
+   reducción de error real que consigue la versión nacional.
+2. **CatBoost:** con 17 veces más series, CatBoost es el modelo más robusto tras la reforma de 2025. Tiene el mejor
+   diagnóstico medio (18,2 %) y gana en resueltos a +1, +2 y +3 trimestres. Pero en validación (2023–2024) quedó por
+   detrás de Ridge y de la media Ridge + SARIMA, así que la regla no lo elige. Cambiar la selección mirando el
+   diagnóstico sería hacer trampa. Lo dirá la prueba ciega de 2026T3.
+3. **+3/+4 trimestres:** siguen sin batir a la referencia después de la reforma. La app lo avisa.
+4. **No es comparable con la versión valenciana:** el WAPE de validación es más alto que con 3 provincias (12,7 % frente
+   a 9,3 %) porque las provincias pequeñas son más ruidosas, no porque el modelo empeore.
+5. **Ensamblado:** el peso se reparte sobre todo entre ETS y SARIMA en ingresos, y entre SARIMA y Ridge en resueltos.
+   CatBoost recibe poco peso (0–12 %).
 
-### Prueba de escala
-
-`scripts/generar_datos_sinteticos.py` crea 52 provincias **inventadas** a partir de las series valencianas, solo para
-comprobar que el pipeline funciona con unas 200 series y cuánto tarda. Sus métricas no significan nada.
+Las reglas de selección y los modelos se fijaron el 7 de diciembre, antes de extraer los datos nacionales. Con estos datos
+no se ha cambiado nada después de ver el diagnóstico.
 
 ## Cómo extraer las 52 provincias
 
-El servidor del CGPJ no es accesible desde el entorno donde se desarrolló el proyecto. Hay que ejecutarlo en tu ordenador.
+La forma más sencilla es `scripts/extraer_cgpj_compacto.js`. Se pega en la consola de Chrome (Ctrl+Shift+J) estando en
+la página del CGPJ. Tarda unos 30 minutos y descarga un único `jurisflow_cgpj_compacto.txt`. Después se ejecuta:
+`python scripts/importar_compacto.py jurisflow_cgpj_compacto.txt data/raw/ine/epa_65349_compacta_2026-12-08.txt`.
+
+El método por lotes (por comunidades) sigue disponible:
 
 1. **Abrir la página.** En Chrome, abre la página «Informes por territorios» del CGPJ (Estadística judicial → Datos
    por territorios).

@@ -4,8 +4,7 @@ Inteligencia predictiva para la planificación de la Justicia en España: 52 pro
 Comunitat Valenciana (Samsung Innovation Campus · Technology for Good).
 
 JurisFlow anticipa los ingresos, las resoluciones y la pendencia judicial de **+1 a +4 trimestres** desde el último dato
-publicado. Trabaja por provincia (las 52 que haya en `data/raw/cgpj/`; ahora mismo hay datos reales de Alicante,
-Castellón y Valencia) y por área (Social, Mercantil, Contencioso y Civil sin
+publicado. Trabaja por provincia (las **52 provincias**, con datos reales del CGPJ y del INE extraídos el 8/12/2026) y por área (Social, Mercantil, Contencioso y Civil sin
 Mercantil). Además, traduce la carga a **meses equivalentes de pendencia** y permite **simular escenarios** que no son
 retroactivos.
 
@@ -30,7 +29,7 @@ py -3.12 -m venv .venv
 También puedes hacer doble clic en `ejecutar_app.bat`. `requirements-lock.txt` contiene las versiones exactas con las que
 se generaron los resultados.
 
-Para recalcular todo (unos 2 minutos):
+Para recalcular todo (unos 25 minutos con 52 provincias y 2 núcleos; `set JURISFLOW_RAPIDO=1` para una prueba rápida):
 
 ```bat
 set PYTHONPATH=src
@@ -43,7 +42,7 @@ que contiene los hashes. Si los ficheros no pertenecen a la misma ejecución, la
 ## Estructura
 
 ```
-data/raw/cgpj/         Fichas provinciales trimestrales del CGPJ (2013T1–2026T2)
+data/raw/cgpj/         Fichas provinciales del CGPJ de las 52 provincias (2013T1–2026T2) y extracción compacta original
 data/raw/ine/          EPA: tasas de paro, empleo y actividad (INE, tabla 65349)
 data/raw/manifest.csv  Procedencia de cada registro (URL, página, fila, fechas y verificación)
 data/processed/        Panel validado, calidad por serie y filas rechazadas
@@ -84,12 +83,11 @@ baseline/v1_original/  Resultados congelados de la versión 1
 El detalle está en `docs/resultados.md`. La validación (2023–2024) sirve para elegir; el diagnóstico (2025–2026) ya se
 había inspeccionado, así que no es una prueba ciega.
 
-- **Algoritmos nuevos (v3), solo con datos de la Comunitat Valenciana:** en validación no hay un ganador claro (Ridge
-  9,25 %, CatBoost 9,29 %, media Ridge + SARIMA 9,29 %). En el diagnóstico tampoco bajan el error de la v2: el ensamblado
-  queda en 19,1 % frente a 18,3 % en ingresos a +1T. Con 12 series no hay datos suficientes para que CatBoost aporte; la
-  mejora se medirá cuando se extraigan las 52 provincias.
-- **A +1/+2 trimestres**, la media de Ridge y SARIMA mejora a «repetir el año anterior». Ingresos: 18,3 % frente a 23,3 %.
-  Resueltos: 7,2 % frente a 10,9 % (WAPE a +1T).
+- **52 provincias (v3):** a +1 trimestre el sistema elegido en validación se equivoca un 19,4 % en ingresos y un 9,6 % en
+  resueltos, frente al 26,9 % y el 14,9 % de repetir el año anterior. Es decir, un 28 % y un 36 % menos de error.
+- **CatBoost** es el modelo más robusto tras la reforma de 2025 (mejor diagnóstico medio, 18,2 %), pero en validación no
+  ganó y no se elige. Se decidirá con la prueba ciega de 2026T3. Detalle en `docs/version_nacional.md`.
+- **Solo Comunitat Valenciana (v2):** ingresos 18,3 % frente a 23,3 % y resueltos 7,2 % frente a 10,9 % (WAPE a +1T).
 - **A +3/+4 trimestres**, los modelos elegidos en validación (con EPA) empeoran tras la reforma de 2025. La app lo avisa y
   muestra la referencia.
 - **La EPA** ayuda algo en Social-ingresos en validación, pero empeora después de la reforma. No se afirma causalidad.

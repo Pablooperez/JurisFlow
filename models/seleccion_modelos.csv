@@ -1,9 +1,9 @@
 var,h,modelo,WAPE_val_%,n_val,WAPE_por_defecto_%,mejor_alternativa,WAPE_mejor_alternativa_%,motivo
-ingresados,1,Ensamblado ponderado,9.406738044502639,96,9.406738044502639,ETS (Holt-Winters amortiguado),9.383311089240525,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
-ingresados,2,Ensamblado ponderado,9.312390944710573,96,9.312390944710573,Media Ridge + SARIMA,9.171961600063595,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
-ingresados,3,Ensamblado ponderado,10.588275773509643,96,10.588275773509643,HGB (judicial + EPA),9.42025334316783,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
-ingresados,4,Ridge (judicial + EPA),7.748800879304196,96,11.984881746932988,Ridge (judicial + EPA),7.748800879304196,supera al ensamblado con prob. 1.00
-resueltos,1,Ensamblado ponderado,8.00672416239686,96,8.00672416239686,Media Ridge + SARIMA,7.755084673308205,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
-resueltos,2,Ensamblado ponderado,9.175837325479806,96,9.175837325479806,Media Ridge + SARIMA,8.304092150087122,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
-resueltos,3,Media Ridge + SARIMA,8.94681795559241,96,10.362367532391671,Media Ridge + SARIMA,8.94681795559241,supera al ensamblado con prob. 0.92
-resueltos,4,HGB (judicial + EPA),6.7686747135004195,96,11.548522842600203,HGB (judicial + EPA),6.7686747135004195,supera al ensamblado con prob. 1.00
+ingresados,1,Ensamblado ponderado,13.174379176561375,1664,13.174379176561375,ETS (Holt-Winters amortiguado),12.897056767001686,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
+ingresados,2,Ensamblado ponderado,13.684409299292007,1664,13.684409299292007,Media Ridge + SARIMA,13.869202576652276,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
+ingresados,3,Ridge (judicial + nacional),12.994540965037428,1664,15.173853180250363,Ridge (judicial + nacional),12.994540965037428,supera al ensamblado con prob. 0.97
+ingresados,4,Ridge (judicial + EPA),12.920743152940174,1664,14.798450317791778,Ridge (judicial + EPA),12.920743152940174,supera al ensamblado con prob. 1.00
+resueltos,1,Media Ridge + SARIMA,8.949666129270982,1664,9.74007557877227,Media Ridge + SARIMA,8.949666129270982,supera al ensamblado con prob. 0.90
+resueltos,2,Media Ridge + SARIMA,11.11857352615014,1664,12.161831248066804,Media Ridge + SARIMA,11.11857352615014,supera al ensamblado con prob. 0.94
+resueltos,3,Ensamblado ponderado,13.104724581337392,1664,13.104724581337392,Ridge (judicial + nacional),11.88107266410312,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
+resueltos,4,Ridge (judicial + nacional),10.907432591052302,1664,12.255087104671274,Ridge (judicial + nacional),10.907432591052302,supera al ensamblado con prob. 0.91

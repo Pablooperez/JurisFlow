@@ -1,13 +1,209 @@
 provincia,area,trimestres_rejilla,trimestres_con_dato,huecos,derivados_de_anual,primer,ultimo,ajuste_abs_medio_%,saltos_apertura,epa_cobertura_%
-Alicante,civil,54,53,2019T2,ninguno,2013T1,2026T2,0.54,9,100.0
-Alicante,contencioso,54,53,2019T2,ninguno,2013T1,2026T2,2.48,0,100.0
-Alicante,mercantil,54,53,2019T2,ninguno,2013T1,2026T2,0.95,13,100.0
-Alicante,social,54,53,2019T2,ninguno,2013T1,2026T2,0.95,0,100.0
-Castellón,civil,54,53,2019T2,ninguno,2013T1,2026T2,0.85,10,100.0
-Castellón,contencioso,54,53,2019T2,ninguno,2013T1,2026T2,1.26,1,100.0
-Castellón,mercantil,54,53,2019T2,ninguno,2013T1,2026T2,0.49,12,100.0
-Castellón,social,54,53,2019T2,ninguno,2013T1,2026T2,2.25,0,100.0
-Valencia,civil,54,53,2019T2,ninguno,2013T1,2026T2,0.49,11,100.0
-Valencia,contencioso,54,53,2019T2,ninguno,2013T1,2026T2,1.36,1,100.0
-Valencia,mercantil,54,53,2019T2,ninguno,2013T1,2026T2,1.42,13,100.0
-Valencia,social,54,53,2019T2,ninguno,2013T1,2026T2,1.91,0,100.0
+Araba/Álava,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.23,4,100.0
+Araba/Álava,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,1.01,0,100.0
+Araba/Álava,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,1.23,14,100.0
+Araba/Álava,social,54,54,ninguno,2019T2,2013T1,2026T2,0.59,1,100.0
+Albacete,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.67,5,100.0
+Albacete,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,0.61,0,100.0
+Albacete,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,3.12,13,100.0
+Albacete,social,54,54,ninguno,2019T2,2013T1,2026T2,1.92,1,100.0
+Alicante,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.54,9,100.0
+Alicante,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,2.52,0,100.0
+Alicante,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,0.93,13,100.0
+Alicante,social,54,54,ninguno,2019T2,2013T1,2026T2,0.95,0,100.0
+Almería,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.95,11,100.0
+Almería,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,0.66,0,100.0
+Almería,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,1.19,13,100.0
+Almería,social,54,54,ninguno,2019T2,2013T1,2026T2,0.77,2,100.0
+Ávila,civil,54,54,ninguno,ninguno,2013T1,2026T2,2.24,10,100.0
+Ávila,contencioso,54,54,ninguno,ninguno,2013T1,2026T2,0.14,0,100.0
+Ávila,mercantil,54,54,ninguno,ninguno,2013T1,2026T2,2.52,8,100.0
+Ávila,social,54,54,ninguno,ninguno,2013T1,2026T2,4.76,0,100.0
+Badajoz,civil,54,54,ninguno,ninguno,2013T1,2026T2,1.32,5,100.0
+Badajoz,contencioso,54,54,ninguno,ninguno,2013T1,2026T2,0.74,0,100.0
+Badajoz,mercantil,54,54,ninguno,ninguno,2013T1,2026T2,1.27,13,100.0
+Badajoz,social,54,54,ninguno,ninguno,2013T1,2026T2,1.31,1,100.0
+Illes Balears,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.7,8,100.0
+Illes Balears,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,0.35,0,100.0
+Illes Balears,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,2.08,13,100.0
+Illes Balears,social,54,54,ninguno,2019T2,2013T1,2026T2,1.77,2,100.0
+Barcelona,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.45,23,100.0
+Barcelona,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,1.58,0,100.0
+Barcelona,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,0.7,13,100.0
+Barcelona,social,54,54,ninguno,2019T2,2013T1,2026T2,0.44,6,100.0
+Burgos,civil,54,54,ninguno,2019T2,2013T1,2026T2,1.23,7,100.0
+Burgos,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,0.56,1,100.0
+Burgos,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,2.44,13,100.0
+Burgos,social,54,54,ninguno,2019T2,2013T1,2026T2,0.13,1,100.0
+Cáceres,civil,54,54,ninguno,2019T2,2013T1,2026T2,1.2,6,100.0
+Cáceres,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,1.74,1,100.0
+Cáceres,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,1.96,12,100.0
+Cáceres,social,54,54,ninguno,2019T2,2013T1,2026T2,2.5,0,100.0
+Cádiz,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.81,9,100.0
+Cádiz,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,0.65,0,100.0
+Cádiz,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,1.57,13,100.0
+Cádiz,social,54,54,ninguno,2019T2,2013T1,2026T2,1.28,2,100.0
+Castellón,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.84,10,100.0
+Castellón,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,1.35,1,100.0
+Castellón,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,0.48,12,100.0
+Castellón,social,54,54,ninguno,2019T2,2013T1,2026T2,2.22,0,100.0
+Ciudad Real,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.93,7,100.0
+Ciudad Real,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,0.47,0,100.0
+Ciudad Real,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,4.49,13,100.0
+Ciudad Real,social,54,54,ninguno,2019T2,2013T1,2026T2,5.21,0,100.0
+Córdoba,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.72,5,100.0
+Córdoba,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,0.66,0,100.0
+Córdoba,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,1.49,13,100.0
+Córdoba,social,54,54,ninguno,2019T2,2013T1,2026T2,4.57,0,100.0
+A Coruña,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.84,7,100.0
+A Coruña,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,1.29,0,100.0
+A Coruña,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,2.06,13,100.0
+A Coruña,social,54,54,ninguno,2019T2,2013T1,2026T2,0.85,0,100.0
+Cuenca,civil,54,54,ninguno,2019T2,2013T1,2026T2,1.22,5,100.0
+Cuenca,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,0.02,1,100.0
+Cuenca,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,2.95,13,100.0
+Cuenca,social,54,54,ninguno,2019T2,2013T1,2026T2,3.67,0,100.0
+Girona,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.69,11,100.0
+Girona,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,1.5,0,100.0
+Girona,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,1.46,11,100.0
+Girona,social,54,54,ninguno,2019T2,2013T1,2026T2,0.87,1,100.0
+Granada,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.66,9,100.0
+Granada,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,5.19,1,100.0
+Granada,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,0.86,14,100.0
+Granada,social,54,54,ninguno,2019T2,2013T1,2026T2,2.69,2,100.0
+Guadalajara,civil,54,54,ninguno,2019T2,2013T1,2026T2,1.19,2,100.0
+Guadalajara,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,0.42,2,100.0
+Guadalajara,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,5.52,14,100.0
+Guadalajara,social,54,54,ninguno,2019T2,2013T1,2026T2,0.99,0,100.0
+Gipuzkoa,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.74,12,100.0
+Gipuzkoa,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,1.87,0,100.0
+Gipuzkoa,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,1.3,12,100.0
+Gipuzkoa,social,54,54,ninguno,2019T2,2013T1,2026T2,1.08,0,100.0
+Huelva,civil,54,54,ninguno,ninguno,2013T1,2026T2,1.12,9,100.0
+Huelva,contencioso,54,54,ninguno,ninguno,2013T1,2026T2,0.63,0,100.0
+Huelva,mercantil,54,54,ninguno,ninguno,2013T1,2026T2,1.43,13,100.0
+Huelva,social,54,54,ninguno,ninguno,2013T1,2026T2,0.55,0,100.0
+Huesca,civil,54,54,ninguno,2019T2,2013T1,2026T2,1.14,6,100.0
+Huesca,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,0.76,0,100.0
+Huesca,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,1.31,9,100.0
+Huesca,social,54,54,ninguno,2019T2,2013T1,2026T2,1.79,0,100.0
+Jaén,civil,54,54,ninguno,2019T2,2013T1,2026T2,1.21,9,100.0
+Jaén,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,0.73,0,100.0
+Jaén,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,2.56,13,100.0
+Jaén,social,54,54,ninguno,2019T2,2013T1,2026T2,0.64,0,100.0
+León,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.77,8,100.0
+León,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,1.01,0,100.0
+León,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,1.17,14,100.0
+León,social,54,54,ninguno,2019T2,2013T1,2026T2,1.09,0,100.0
+Lleida,civil,54,52,"2019T2, 2019T3",ninguno,2013T1,2026T2,1.15,6,100.0
+Lleida,contencioso,54,52,"2019T2, 2019T3",ninguno,2013T1,2026T2,0.91,0,100.0
+Lleida,mercantil,54,52,"2019T2, 2019T3",ninguno,2013T1,2026T2,1.63,10,100.0
+Lleida,social,54,52,"2019T2, 2019T3",ninguno,2013T1,2026T2,0.62,0,100.0
+La Rioja,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.87,2,100.0
+La Rioja,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,1.7,0,100.0
+La Rioja,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,1.27,14,100.0
+La Rioja,social,54,54,ninguno,2019T2,2013T1,2026T2,1.48,0,100.0
+Lugo,civil,54,54,ninguno,ninguno,2013T1,2026T2,0.75,7,100.0
+Lugo,contencioso,54,54,ninguno,ninguno,2013T1,2026T2,0.6,0,100.0
+Lugo,mercantil,54,54,ninguno,ninguno,2013T1,2026T2,1.21,14,100.0
+Lugo,social,54,54,ninguno,ninguno,2013T1,2026T2,0.39,0,100.0
+Madrid,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.4,18,100.0
+Madrid,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,0.86,2,100.0
+Madrid,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,0.8,13,100.0
+Madrid,social,54,54,ninguno,2019T2,2013T1,2026T2,1.36,5,100.0
+Málaga,civil,54,54,ninguno,ninguno,2013T1,2026T2,0.82,9,100.0
+Málaga,contencioso,54,54,ninguno,ninguno,2013T1,2026T2,0.9,0,100.0
+Málaga,mercantil,54,54,ninguno,ninguno,2013T1,2026T2,0.66,13,100.0
+Málaga,social,54,54,ninguno,ninguno,2013T1,2026T2,1.88,1,100.0
+Murcia,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.46,10,100.0
+Murcia,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,0.42,2,100.0
+Murcia,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,1.81,13,100.0
+Murcia,social,54,54,ninguno,2019T2,2013T1,2026T2,0.51,1,100.0
+Navarra,civil,54,54,ninguno,2019T2,2013T1,2026T2,1.12,4,100.0
+Navarra,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,1.13,0,100.0
+Navarra,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,0.75,13,100.0
+Navarra,social,54,54,ninguno,2019T2,2013T1,2026T2,0.4,0,100.0
+Ourense,civil,54,54,ninguno,2019T2,2013T1,2026T2,1.05,4,100.0
+Ourense,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,0.46,0,100.0
+Ourense,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,2.42,12,100.0
+Ourense,social,54,54,ninguno,2019T2,2013T1,2026T2,1.32,0,100.0
+Asturias,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.79,6,100.0
+Asturias,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,0.44,1,100.0
+Asturias,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,1.53,13,100.0
+Asturias,social,54,54,ninguno,2019T2,2013T1,2026T2,2.13,1,100.0
+Palencia,civil,54,54,ninguno,2019T2,2013T1,2026T2,1.54,4,100.0
+Palencia,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,15.36,0,100.0
+Palencia,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,2.82,10,100.0
+Palencia,social,54,54,ninguno,2019T2,2013T1,2026T2,1.43,0,100.0
+Las Palmas,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.55,9,100.0
+Las Palmas,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,2.13,0,100.0
+Las Palmas,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,0.8,13,100.0
+Las Palmas,social,54,54,ninguno,2019T2,2013T1,2026T2,0.79,2,100.0
+Pontevedra,civil,54,54,ninguno,ninguno,2013T1,2026T2,0.84,9,100.0
+Pontevedra,contencioso,54,54,ninguno,ninguno,2013T1,2026T2,1.88,2,100.0
+Pontevedra,mercantil,54,54,ninguno,ninguno,2013T1,2026T2,0.77,12,100.0
+Pontevedra,social,54,54,ninguno,ninguno,2013T1,2026T2,0.58,2,100.0
+Salamanca,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.95,4,100.0
+Salamanca,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,0.94,0,100.0
+Salamanca,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,1.99,16,100.0
+Salamanca,social,54,54,ninguno,2019T2,2013T1,2026T2,11.65,0,100.0
+Santa Cruz de Tenerife,civil,54,54,ninguno,ninguno,2013T1,2026T2,0.45,11,100.0
+Santa Cruz de Tenerife,contencioso,54,54,ninguno,ninguno,2013T1,2026T2,0.77,0,100.0
+Santa Cruz de Tenerife,mercantil,54,54,ninguno,ninguno,2013T1,2026T2,1.31,13,100.0
+Santa Cruz de Tenerife,social,54,54,ninguno,ninguno,2013T1,2026T2,1.6,0,100.0
+Cantabria,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.97,7,100.0
+Cantabria,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,0.8,0,100.0
+Cantabria,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,1.47,13,100.0
+Cantabria,social,54,54,ninguno,2019T2,2013T1,2026T2,1.27,0,100.0
+Segovia,civil,54,54,ninguno,2019T2,2013T1,2026T2,1.45,3,100.0
+Segovia,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,1.33,0,100.0
+Segovia,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,0.98,12,100.0
+Segovia,social,54,54,ninguno,2019T2,2013T1,2026T2,0.85,0,100.0
+Sevilla,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.43,16,100.0
+Sevilla,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,0.76,2,100.0
+Sevilla,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,1.38,13,100.0
+Sevilla,social,54,54,ninguno,2019T2,2013T1,2026T2,0.38,5,100.0
+Soria,civil,54,54,ninguno,2019T2,2013T1,2026T2,1.75,2,100.0
+Soria,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,1.23,0,100.0
+Soria,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,1.22,4,100.0
+Soria,social,54,54,ninguno,2019T2,2013T1,2026T2,5.54,0,100.0
+Tarragona,civil,54,54,ninguno,ninguno,2013T1,2026T2,0.57,8,100.0
+Tarragona,contencioso,54,54,ninguno,ninguno,2013T1,2026T2,0.85,0,100.0
+Tarragona,mercantil,54,54,ninguno,ninguno,2013T1,2026T2,0.86,13,100.0
+Tarragona,social,54,54,ninguno,ninguno,2013T1,2026T2,0.43,0,100.0
+Teruel,civil,54,54,ninguno,2019T2,2013T1,2026T2,1.14,2,100.0
+Teruel,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,2.21,0,100.0
+Teruel,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,1.84,1,100.0
+Teruel,social,54,54,ninguno,2019T2,2013T1,2026T2,12.12,0,100.0
+Toledo,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.87,7,100.0
+Toledo,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,0.29,1,100.0
+Toledo,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,0.7,13,100.0
+Toledo,social,54,54,ninguno,2019T2,2013T1,2026T2,2.57,0,100.0
+Valencia,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.48,11,100.0
+Valencia,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,1.38,1,100.0
+Valencia,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,1.41,13,100.0
+Valencia,social,54,54,ninguno,2019T2,2013T1,2026T2,1.91,0,100.0
+Valladolid,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.74,7,100.0
+Valladolid,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,0.26,0,100.0
+Valladolid,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,1.22,13,100.0
+Valladolid,social,54,54,ninguno,2019T2,2013T1,2026T2,0.09,0,100.0
+Bizkaia,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.45,7,100.0
+Bizkaia,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,0.58,2,100.0
+Bizkaia,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,1.71,13,100.0
+Bizkaia,social,54,54,ninguno,2019T2,2013T1,2026T2,0.24,0,100.0
+Zamora,civil,54,54,ninguno,ninguno,2013T1,2026T2,1.58,1,100.0
+Zamora,contencioso,54,54,ninguno,ninguno,2013T1,2026T2,0.99,0,100.0
+Zamora,mercantil,54,54,ninguno,ninguno,2013T1,2026T2,3.64,13,100.0
+Zamora,social,54,54,ninguno,ninguno,2013T1,2026T2,4.46,0,100.0
+Zaragoza,civil,54,54,ninguno,2019T2,2013T1,2026T2,0.87,4,100.0
+Zaragoza,contencioso,54,54,ninguno,2019T2,2013T1,2026T2,0.16,1,100.0
+Zaragoza,mercantil,54,54,ninguno,2019T2,2013T1,2026T2,1.69,14,100.0
+Zaragoza,social,54,54,ninguno,2019T2,2013T1,2026T2,0.25,0,100.0
+Ceuta,civil,54,54,ninguno,ninguno,2013T1,2026T2,2.25,2,100.0
+Ceuta,contencioso,54,54,ninguno,ninguno,2013T1,2026T2,1.02,0,100.0
+Ceuta,mercantil,54,54,ninguno,ninguno,2013T1,2026T2,3.77,0,100.0
+Ceuta,social,54,54,ninguno,ninguno,2013T1,2026T2,8.19,0,100.0
+Melilla,civil,54,54,ninguno,ninguno,2013T1,2026T2,1.35,4,100.0
+Melilla,contencioso,54,54,ninguno,ninguno,2013T1,2026T2,2.91,0,100.0
+Melilla,mercantil,54,54,ninguno,ninguno,2013T1,2026T2,0.27,0,100.0
+Melilla,social,54,54,ninguno,ninguno,2013T1,2026T2,5.31,1,100.0

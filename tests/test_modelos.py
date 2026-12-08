@@ -162,7 +162,7 @@ def test_resultados_publicados_coherentes():
     meta = json.loads((ROOT / "models" / "meta.json").read_text(encoding="utf-8"))
     assert meta["run_id"] == man["run_id"]
     fc = pd.read_csv(ROOT / "models" / "prevision_flujos.csv")
-    assert len(fc) == 3 * 4 * 2 * 4 and (fc["y_lo"] <= fc["y_pred"] + 1e-9).all() and (fc["y_pred"] <= fc["y_hi"] + 1e-9).all()
+    assert len(fc) == json.loads((ROOT / "models" / "meta.json").read_text(encoding="utf-8"))["n_series"] * 2 * 4 and (fc["y_lo"] <= fc["y_pred"] + 1e-9).all() and (fc["y_pred"] <= fc["y_hi"] + 1e-9).all()
     pe = pd.read_csv(ROOT / "models" / "prevision_pendencia.csv")
     assert (pe[["P_pred", "P_lo", "P_hi"]] >= 0).all().all()
     ex = pd.read_csv(ROOT / "models" / "explicacion_prevision.csv")

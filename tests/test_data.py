@@ -19,19 +19,24 @@ def test_rejilla_completa_sin_expansion(panel):
 
 
 def test_hueco_2019t2_es_nan_no_cero(panel):
+    """2019T2 sin ficha trimestral: se deriva de la anual o queda NaN, nunca 0."""
     h = panel[panel["periodo"] == "2019T2"]
-    assert len(h) == 12
-    assert h[["ingresados", "resueltos", "pend_ini", "pend_fin"]].isna().all().all()
-    assert not h["publicado"].any()
+    assert len(h) == len(D.PROVINCIAS) * 4
+    sin_dato = h[h["ingresados"].isna()]
+    assert sin_dato[["resueltos", "pend_ini", "pend_fin"]].isna().all().all()
+    assert not sin_dato["publicado"].any()
+    con_dato = h[h["ingresados"].notna()]
+    assert set(con_dato["origen_dato"]) <= {"derivado_anual", "ficha_trimestral"}
+    assert (con_dato[["ingresados", "resueltos"]] >= 0).all().all()
 
 
 def test_lag4_apunta_al_mismo_trimestre_del_anio_anterior(panel):
     s = panel[(panel.provincia == "46") & (panel.area == "social")].sort_values("q").reset_index(drop=True)
     lag4 = s["q"].shift(4)
     assert all((s["q"][4:] - 4) == lag4[4:])
-    # El hueco no desplaza el calendario: 2020T2 apunta a 2019T2 (NaN), no a 2019T1.
+    # El hueco no desplaza el calendario: 2020T2 apunta a 2019T2 (derivado de la anual), no a 2019T1.
     i = s.index[s["periodo"] == "2020T2"][0]
-    assert s.loc[i - 4, "periodo"] == "2019T2" and np.isnan(s.loc[i - 4, "ingresados"])
+    assert s.loc[i - 4, "periodo"] == "2019T2" and s.loc[i - 4, "origen_dato"] == "derivado_anual"
 
 
 def test_civil_es_civil_sin_mercantil(panel):

@@ -1,9 +1,9 @@
 var,h,modelo,WAPE_%
-ingresados,1,ETS (Holt-Winters amortiguado),9.383311089240525
-ingresados,2,Media Ridge + SARIMA,9.171961600063595
-ingresados,3,HGB (judicial + EPA),9.42025334316783
-ingresados,4,Ridge (judicial + EPA),7.748800879304196
-resueltos,1,Media Ridge + SARIMA,7.755084673308205
-resueltos,2,Media Ridge + SARIMA,8.304092150087122
-resueltos,3,Media Ridge + SARIMA,8.94681795559241
-resueltos,4,HGB (judicial + EPA),6.7686747135004195
+ingresados,1,ETS (Holt-Winters amortiguado),12.897056767001686
+ingresados,2,Ensamblado ponderado,13.684409299292007
+ingresados,3,Ridge (judicial + nacional),12.994540965037428
+ingresados,4,Ridge (judicial + EPA),12.920743152940174
+resueltos,1,Media Ridge + SARIMA,8.949666129270982
+resueltos,2,Media Ridge + SARIMA,11.11857352615014
+resueltos,3,Ridge (judicial + nacional),11.88107266410312
+resueltos,4,Ridge (judicial + nacional),10.907432591052302
