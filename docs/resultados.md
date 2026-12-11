@@ -1,15 +1,15 @@
 # JurisFlow · Resultados
 
-Ejecución `20261209-165153-7701e3c5` · fecha de emisión 2026-12-08 · último trimestre publicado 2026T2 (informe del 2026-10-06, fecha usada como aproximación de la publicación).
+Ejecución `20261211-205855-12b7497e` · fecha de emisión 2026-12-11 · último trimestre publicado 2026T2 (informe del 2026-10-06, fecha usada como aproximación de la publicación).
 
 ## Qué se puede prever hoy
 
 | h   | trimestre   | estado                           |   dias_hasta_cierre |
 |:----|:------------|:---------------------------------|--------------------:|
-| h1  | 2026T3      | terminado sin publicar (nowcast) |                 -69 |
-| h2  | 2026T4      | en curso                         |                  23 |
-| h3  | 2027T1      | futuro                           |                 113 |
-| h4  | 2027T2      | futuro                           |                 204 |
+| h1  | 2026T3      | terminado sin publicar (nowcast) |                 -72 |
+| h2  | 2026T4      | en curso                         |                  20 |
+| h3  | 2027T1      | futuro                           |                 110 |
+| h4  | 2027T2      | futuro                           |                 201 |
 
 Un trimestre ya terminado pero no publicado se estima (nowcast); solo los trimestres futuros son anticipación real.
 
@@ -95,10 +95,10 @@ Fichas provinciales trimestrales del CGPJ (2013T1–2026T2) y EPA del INE (tabla
 | Guadalajara            | contencioso |                   54 |                    54 | ninguno        | 2019T2               | 2013T1   | 2026T2   |                 0.42 |                 2 |            100.00 |
 | Guadalajara            | mercantil   |                   54 |                    54 | ninguno        | 2019T2               | 2013T1   | 2026T2   |                 5.52 |                14 |            100.00 |
 | Guadalajara            | social      |                   54 |                    54 | ninguno        | 2019T2               | 2013T1   | 2026T2   |                 0.99 |                 0 |            100.00 |
-| Gipuzkoa               | civil       |                   54 |                    54 | ninguno        | 2019T2               | 2013T1   | 2026T2   |                 0.74 |                12 |            100.00 |
-| Gipuzkoa               | contencioso |                   54 |                    54 | ninguno        | 2019T2               | 2013T1   | 2026T2   |                 1.87 |                 0 |            100.00 |
-| Gipuzkoa               | mercantil   |                   54 |                    54 | ninguno        | 2019T2               | 2013T1   | 2026T2   |                 1.30 |                12 |            100.00 |
-| Gipuzkoa               | social      |                   54 |                    54 | ninguno        | 2019T2               | 2013T1   | 2026T2   |                 1.08 |                 0 |            100.00 |
+| Gipuzkoa               | civil       |                   54 |                    54 | ninguno        | 2019T2, 2025T1       | 2013T1   | 2026T2   |                 0.74 |                11 |            100.00 |
+| Gipuzkoa               | contencioso |                   54 |                    54 | ninguno        | 2019T2, 2025T1       | 2013T1   | 2026T2   |                 1.87 |                 0 |            100.00 |
+| Gipuzkoa               | mercantil   |                   54 |                    54 | ninguno        | 2019T2, 2025T1       | 2013T1   | 2026T2   |                 1.30 |                12 |            100.00 |
+| Gipuzkoa               | social      |                   54 |                    54 | ninguno        | 2019T2, 2025T1       | 2013T1   | 2026T2   |                 1.08 |                 0 |            100.00 |
 | Huelva                 | civil       |                   54 |                    54 | ninguno        | ninguno              | 2013T1   | 2026T2   |                 1.12 |                 9 |            100.00 |
 | Huelva                 | contencioso |                   54 |                    54 | ninguno        | ninguno              | 2013T1   | 2026T2   |                 0.63 |                 0 |            100.00 |
 | Huelva                 | mercantil   |                   54 |                    54 | ninguno        | ninguno              | 2013T1   | 2026T2   |                 1.43 |                13 |            100.00 |
@@ -238,36 +238,36 @@ Entrenamiento hasta 2022T4; validación 2023T1–2024T4; diagnóstico 2025T1–2
 
 | modelo                               |   ('ingresados', 1) |   ('ingresados', 2) |   ('ingresados', 3) |   ('ingresados', 4) |   ('resueltos', 1) |   ('resueltos', 2) |   ('resueltos', 3) |   ('resueltos', 4) |
 |:-------------------------------------|--------------------:|--------------------:|--------------------:|--------------------:|-------------------:|-------------------:|-------------------:|-------------------:|
-| CatBoost (judicial + nacional + EPA) |                12.8 |                13.4 |                13.2 |                13   |                9.8 |               12   |               13.2 |               13   |
-| CatBoost (judicial + nacional)       |                12.8 |                13.1 |                13.2 |                13   |                9.6 |               11.7 |               13.5 |               13   |
+| CatBoost (judicial + nacional + EPA) |                13.4 |                13.5 |                13.2 |                12.7 |               10.1 |               11.4 |               13.3 |               12.8 |
+| CatBoost (judicial + nacional)       |                13   |                13.3 |                13.3 |                12.6 |                9.8 |               11.3 |               13.3 |               12.6 |
 | ETS (Holt-Winters amortiguado)       |                12.9 |                13.9 |                15.1 |                16   |               11.4 |               12.8 |               13.9 |               14.7 |
-| Ensamblado ponderado                 |                12.8 |                13.3 |                15   |                15.5 |                9.2 |               11.5 |               13.4 |               14.3 |
+| Ensamblado ponderado                 |                12.7 |                13.2 |                14.3 |                14.8 |                9.2 |               11.2 |               13.1 |               13.7 |
 | HGB (judicial + EPA)                 |                12.9 |                13.3 |                13.7 |                13.5 |                9.8 |               11.7 |               13.3 |               13.3 |
-| HGB (judicial)                       |                12.8 |                13.2 |                13.7 |                13.6 |                9.7 |               11.6 |               13.3 |               13.4 |
-| Media Ridge + SARIMA                 |                12.9 |                13.8 |                15.1 |                16.4 |                8.6 |               11.2 |               12.8 |               13.7 |
+| HGB (judicial)                       |                12.8 |                13.2 |                13.7 |                13.7 |                9.7 |               11.6 |               13.3 |               13.4 |
+| Media Ridge + SARIMA                 |                12.7 |                13.6 |                14.6 |                15.6 |                8.7 |               11   |               12.7 |               13.4 |
 | Persistencia                         |                18.4 |                16.2 |                18.6 |                16.7 |               19.5 |               18.4 |               22.2 |               15.3 |
 | Ridge (judicial + EPA)               |                13.1 |                13.5 |                14.1 |                14.7 |               10.6 |               11.2 |               12.6 |               12.6 |
 | Ridge (judicial + nacional)          |                13.8 |                14.1 |                14.4 |                14.9 |               11.4 |               11.4 |               12.5 |               12.4 |
 | Ridge (judicial)                     |                13.2 |                13.7 |                14.6 |                15.1 |               10.2 |               10.8 |               12.2 |               12.5 |
-| SARIMA                               |                14   |                15.1 |                16.4 |                18.1 |                9.7 |               13.7 |               14.5 |               15.4 |
+| SARIMA                               |                13   |                14.4 |                15.4 |                16.4 |                9.7 |               13.2 |               14.2 |               14.8 |
 | Seasonal Naive                       |                16.7 |                16.7 |                16.7 |                16.7 |               15.3 |               15.3 |               15.3 |               15.3 |
 
 ### Diagnóstico 2025–2026
 
 | modelo                               |   ('ingresados', 1) |   ('ingresados', 2) |   ('ingresados', 3) |   ('ingresados', 4) |   ('resueltos', 1) |   ('resueltos', 2) |   ('resueltos', 3) |   ('resueltos', 4) |
 |:-------------------------------------|--------------------:|--------------------:|--------------------:|--------------------:|-------------------:|-------------------:|-------------------:|-------------------:|
-| CatBoost (judicial + nacional + EPA) |                19.3 |                24.5 |                28.6 |                31.6 |                9.7 |               14.5 |               15.7 |               16.6 |
-| CatBoost (judicial + nacional)       |                20.1 |                24.4 |                29   |                31.5 |               10.5 |               13.2 |               14.8 |               16.4 |
+| CatBoost (judicial + nacional + EPA) |                20.1 |                24.9 |                29   |                31.4 |               10.1 |               14.1 |               15.8 |               16.8 |
+| CatBoost (judicial + nacional)       |                18.6 |                24.5 |                27.4 |                29.6 |               10.7 |               13.6 |               15   |               16.3 |
 | ETS (Holt-Winters amortiguado)       |                21   |                24.3 |                27.3 |                28.7 |               12.8 |               15.5 |               16.7 |               17   |
-| Ensamblado ponderado                 |                19.9 |                25   |                28   |                28.5 |               10   |               14.9 |               16.3 |               16.1 |
-| HGB (judicial + EPA)                 |                20.8 |                25.5 |                29.5 |                31   |               10.4 |               14.9 |               16.8 |               17.3 |
-| HGB (judicial)                       |                20.7 |                25.2 |                28.8 |                29.9 |               10.2 |               14.5 |               15.9 |               16.4 |
-| Media Ridge + SARIMA                 |                19.9 |                24   |                27.3 |                26.8 |                9.3 |               13.2 |               15.3 |               15.3 |
+| Ensamblado ponderado                 |                19.6 |                25   |                28.1 |                28.8 |               10.1 |               15   |               16.1 |               16.1 |
+| HGB (judicial + EPA)                 |                20.7 |                25.8 |                29.5 |                30.9 |               10.4 |               15   |               16.7 |               17.3 |
+| HGB (judicial)                       |                20.7 |                25.5 |                28.8 |                29.9 |               10.3 |               14.5 |               15.9 |               16.5 |
+| Media Ridge + SARIMA                 |                19.7 |                24   |                27.5 |                27.5 |                9.6 |               13.2 |               15.1 |               15.4 |
 | Persistencia                         |                24.1 |                33.3 |                32.5 |                26.9 |               15.5 |               22.3 |               23.8 |               14.9 |
 | Ridge (judicial + EPA)               |                20.9 |                25.1 |                29.6 |                29.7 |               11.7 |               15.6 |               17.1 |               16.6 |
 | Ridge (judicial + nacional)          |                20.3 |                25.7 |                28.2 |                27.8 |               14   |               16.8 |               16.6 |               15.9 |
 | Ridge (judicial)                     |                20.3 |                24.3 |                28.3 |                28.2 |               12   |               15.5 |               16.6 |               16.1 |
-| SARIMA                               |                20.7 |                24.8 |                27.3 |                26.1 |                8.6 |               12.7 |               15.4 |               15.8 |
+| SARIMA                               |                20.5 |                24.4 |                27.6 |                27.3 |                9.2 |               12.7 |               15.1 |               16   |
 | Seasonal Naive                       |                26.9 |                26.9 |                26.9 |                26.9 |               14.9 |               14.9 |               14.9 |               14.9 |
 
 ### Regla de selección
@@ -276,26 +276,26 @@ Por defecto se usa el **ensamblado ponderado con pesos móviles**: en cada orige
 
 ### Modelo elegido por objetivo
 
-| var        |   h | modelo                         |   WAPE_val_% |   n_val |   WAPE_por_defecto_% | mejor_alternativa              |   WAPE_mejor_alternativa_% | motivo                                                    |
-|:-----------|----:|:-------------------------------|-------------:|--------:|---------------------:|:-------------------------------|---------------------------:|:----------------------------------------------------------|
-| ingresados |   1 | Ensamblado ponderado           |        12.76 |    1664 |                12.76 | HGB (judicial)                 |                      12.77 | por defecto (ninguna alternativa mejora con prob. ≥ 0,90) |
-| ingresados |   2 | Ensamblado ponderado           |        13.33 |    1664 |                13.33 | CatBoost (judicial + nacional) |                      13.07 | por defecto (ninguna alternativa mejora con prob. ≥ 0,90) |
-| ingresados |   3 | CatBoost (judicial + nacional) |        13.25 |    1664 |                14.95 | CatBoost (judicial + nacional) |                      13.25 | supera al ensamblado con prob. 0.91                       |
-| ingresados |   4 | CatBoost (judicial + nacional) |        12.96 |    1664 |                15.49 | CatBoost (judicial + nacional) |                      12.96 | supera al ensamblado con prob. 1.00                       |
-| resueltos  |   1 | Media Ridge + SARIMA           |         8.57 |    1664 |                 9.17 | Media Ridge + SARIMA           |                       8.57 | supera al ensamblado con prob. 1.00                       |
-| resueltos  |   2 | Ensamblado ponderado           |        11.49 |    1664 |                11.49 | Ridge (judicial)               |                      10.82 | por defecto (ninguna alternativa mejora con prob. ≥ 0,90) |
-| resueltos  |   3 | Ensamblado ponderado           |        13.45 |    1664 |                13.45 | Ridge (judicial)               |                      12.20 | por defecto (ninguna alternativa mejora con prob. ≥ 0,90) |
-| resueltos  |   4 | Ridge (judicial + nacional)    |        12.37 |    1664 |                14.33 | Ridge (judicial + nacional)    |                      12.37 | supera al ensamblado con prob. 0.98                       |
+| var        |   h | modelo                      |   WAPE_val_% |   n_val |   WAPE_por_defecto_% | mejor_alternativa           |   WAPE_mejor_alternativa_% | motivo                                                    |
+|:-----------|----:|:----------------------------|-------------:|--------:|---------------------:|:----------------------------|---------------------------:|:----------------------------------------------------------|
+| ingresados |   1 | Ensamblado ponderado        |        12.65 |    1664 |                12.65 | Media Ridge + SARIMA        |                      12.66 | por defecto (ninguna alternativa mejora con prob. ≥ 0,90) |
+| ingresados |   2 | Ensamblado ponderado        |        13.19 |    1664 |                13.19 | HGB (judicial)              |                      13.24 | por defecto (ninguna alternativa mejora con prob. ≥ 0,90) |
+| ingresados |   3 | Ensamblado ponderado        |        14.32 |    1664 |                14.32 | Jerarquico Top-Down         |                      13.34 | por defecto (ninguna alternativa mejora con prob. ≥ 0,90) |
+| ingresados |   4 | Jerarquico Top-Down         |        14.04 |    1664 |                14.85 | Jerarquico Top-Down         |                      14.04 | supera al ensamblado con prob. 0.99                       |
+| resueltos  |   1 | Media Ridge + SARIMA        |         8.65 |    1664 |                 9.19 | Media Ridge + SARIMA        |                       8.65 | supera al ensamblado con prob. 1.00                       |
+| resueltos  |   2 | Ensamblado ponderado        |        11.20 |    1664 |                11.20 | Ridge (judicial)            |                      10.82 | por defecto (ninguna alternativa mejora con prob. ≥ 0,90) |
+| resueltos  |   3 | Ensamblado ponderado        |        13.15 |    1664 |                13.15 | Ridge (judicial)            |                      12.20 | por defecto (ninguna alternativa mejora con prob. ≥ 0,90) |
+| resueltos  |   4 | Ridge (judicial + nacional) |        12.37 |    1664 |                13.74 | Ridge (judicial + nacional) |                      12.37 | supera al ensamblado con prob. 0.98                       |
 
 Regla de la versión 2 (menor WAPE de validación, sin protección frente al ruido), para comparar:
 
 | var        |   h | modelo                               |   WAPE_% |
 |:-----------|----:|:-------------------------------------|---------:|
-| ingresados |   1 | Ensamblado ponderado                 |    12.76 |
-| ingresados |   2 | CatBoost (judicial + nacional)       |    13.07 |
-| ingresados |   3 | CatBoost (judicial + nacional + EPA) |    13.23 |
-| ingresados |   4 | CatBoost (judicial + nacional)       |    12.96 |
-| resueltos  |   1 | Media Ridge + SARIMA                 |     8.57 |
+| ingresados |   1 | Ensamblado ponderado                 |    12.65 |
+| ingresados |   2 | Ensamblado ponderado                 |    13.19 |
+| ingresados |   3 | CatBoost (judicial + nacional + EPA) |    13.22 |
+| ingresados |   4 | CatBoost (judicial + nacional)       |    12.59 |
+| resueltos  |   1 | Media Ridge + SARIMA                 |     8.65 |
 | resueltos  |   2 | Ridge (judicial)                     |    10.82 |
 | resueltos  |   3 | Ridge (judicial)                     |    12.20 |
 | resueltos  |   4 | Ridge (judicial + nacional)          |    12.37 |
@@ -304,29 +304,29 @@ Regla de la versión 2 (menor WAPE de validación, sin protección frente al rui
 
 | modelo                                  |   ('ingresados', 1) |   ('ingresados', 2) |   ('ingresados', 3) |   ('ingresados', 4) |   ('resueltos', 1) |   ('resueltos', 2) |   ('resueltos', 3) |   ('resueltos', 4) |
 |:----------------------------------------|--------------------:|--------------------:|--------------------:|--------------------:|-------------------:|-------------------:|-------------------:|-------------------:|
-| CatBoost (judicial + nacional)          |                0.05 |                0    |                0    |                0    |               0.14 |               0    |               0    |               0    |
-| ETS (Holt-Winters amortiguado)          |                0.29 |                0.19 |                0.06 |                0    |               0.17 |               0.06 |               0    |               0    |
-| HGB (judicial + EPA)                    |                0    |                0    |                0    |                0    |               0.14 |               0.22 |               0    |               0    |
-| Intervencion (nivel reciente + escalon) |                0    |                0    |                0    |                0    |               0    |               0    |               0    |               0    |
-| Jerarquico Top-Down                     |                0.51 |                0.62 |                0.69 |                0.76 |               0.08 |               0.21 |               0.47 |               0.6  |
-| Ridge (judicial + EPA)                  |                0    |                0    |                0    |                0    |               0.01 |               0    |               0    |               0    |
-| Ridge (judicial + nacional)             |                0    |                0    |                0    |                0    |               0    |               0    |               0    |               0.14 |
-| Ridge (judicial)                        |                0    |                0    |                0    |                0    |               0.18 |               0.28 |               0.21 |               0    |
-| SARIMA                                  |                0.14 |                0.19 |                0.24 |                0.24 |               0.27 |               0.23 |               0.32 |               0.25 |
+| CatBoost (judicial + nacional)          |                0.17 |                0    |                0    |                0.11 |               0.39 |               0.34 |               0.16 |               0    |
+| ETS (Holt-Winters amortiguado)          |                0.3  |                0.2  |                0.08 |                0    |               0.17 |               0.08 |               0    |               0    |
+| HGB (judicial + EPA)                    |                0    |                0    |                0    |                0    |               0    |               0    |               0    |               0    |
+| Intervencion (nivel reciente + escalon) |                0    |                0.02 |                0    |                0    |               0    |               0    |               0    |               0    |
+| Jerarquico Top-Down                     |                0.43 |                0.61 |                0.7  |                0.69 |               0.07 |               0.17 |               0.39 |               0.62 |
+| Ridge (judicial + EPA)                  |                0    |                0    |                0    |                0    |               0.05 |               0    |               0    |               0    |
+| Ridge (judicial + nacional)             |                0    |                0    |                0    |                0    |               0    |               0    |               0    |               0.13 |
+| Ridge (judicial)                        |                0    |                0    |                0    |                0    |               0.09 |               0.24 |               0.17 |               0.04 |
+| SARIMA                                  |                0.09 |                0.17 |                0.22 |                0.2  |               0.23 |               0.17 |               0.28 |               0.2  |
 | Seasonal Naive                          |                0    |                0    |                0    |                0    |               0    |               0    |               0    |               0    |
 
 ### Fiabilidad en el diagnóstico (informativa, no se usa para elegir)
 
-| var        |   h | modelo                         |   WAPE_diag |   WAPE_diag_referencia | supera_referencia   |
-|:-----------|----:|:-------------------------------|------------:|-----------------------:|:--------------------|
-| ingresados |   1 | Ensamblado ponderado           |        19.9 |                   26.9 | True                |
-| ingresados |   2 | Ensamblado ponderado           |        25.0 |                   26.9 | True                |
-| ingresados |   3 | CatBoost (judicial + nacional) |        29.0 |                   26.9 | False               |
-| ingresados |   4 | CatBoost (judicial + nacional) |        31.5 |                   26.9 | False               |
-| resueltos  |   1 | Media Ridge + SARIMA           |         9.3 |                   14.9 | True                |
-| resueltos  |   2 | Ensamblado ponderado           |        14.9 |                   14.9 | True                |
-| resueltos  |   3 | Ensamblado ponderado           |        16.3 |                   14.9 | False               |
-| resueltos  |   4 | Ridge (judicial + nacional)    |        15.9 |                   14.9 | False               |
+| var        |   h | modelo                      |   WAPE_diag |   WAPE_diag_referencia | supera_referencia   |
+|:-----------|----:|:----------------------------|------------:|-----------------------:|:--------------------|
+| ingresados |   1 | Ensamblado ponderado        |        19.6 |                   26.9 | True                |
+| ingresados |   2 | Ensamblado ponderado        |        25.0 |                   26.9 | True                |
+| ingresados |   3 | Ensamblado ponderado        |        28.1 |                   26.9 | False               |
+| ingresados |   4 | Jerarquico Top-Down         |        29.0 |                   26.9 | False               |
+| resueltos  |   1 | Media Ridge + SARIMA        |         9.6 |                   14.9 | True                |
+| resueltos  |   2 | Ensamblado ponderado        |        15.0 |                   14.9 | False               |
+| resueltos  |   3 | Ensamblado ponderado        |        16.1 |                   14.9 | False               |
+| resueltos  |   4 | Ridge (judicial + nacional) |        15.9 |                   14.9 | False               |
 
 Donde el modelo elegido no supera a la referencia en el diagnóstico, la app lo marca como de baja fiabilidad y muestra la referencia. A +3 y +4 trimestres, los modelos con EPA elegidos en validación empeoran tras la reforma de 2025.
 
@@ -338,37 +338,37 @@ Cada fila cambia un solo bloque de información, con los mismos periodos, parám
 
 | base                           | alternativa                           |   celdas |   mejora_en |   mejora_media_pp |
 |:-------------------------------|:--------------------------------------|---------:|------------:|------------------:|
-| CatBoost (judicial + nacional) | CatBoost (judicial + nacional + EPA)  |       32 |          12 |             -0.09 |
+| CatBoost (judicial + nacional) | CatBoost (judicial + nacional + EPA)  |       32 |           8 |             -0.21 |
 | HGB (judicial)                 | HGB (judicial + EPA retardos 1,2,4)   |       32 |          13 |             -0.03 |
 | HGB (judicial)                 | HGB (judicial + EPA)                  |       32 |           8 |             -0.10 |
 | Ridge (judicial)               | Ridge (judicial + EPA retardos 1,2,4) |       32 |          20 |              0.02 |
 | Ridge (judicial)               | Ridge (judicial + EPA)                |       32 |          13 |             -0.06 |
 | Ridge (judicial)               | Ridge (judicial + nacional)           |       32 |          13 |             -0.07 |
-| Ridge (judicial)               | Ridge (judicial + reforma)            |       32 |           4 |             -0.00 |
+| Ridge (judicial)               | Ridge (judicial + reforma)            |       32 |           6 |              0.00 |
 
 ### Diagnóstico
 
 | base                           | alternativa                           |   celdas |   mejora_en |   mejora_media_pp |
 |:-------------------------------|:--------------------------------------|---------:|------------:|------------------:|
-| CatBoost (judicial + nacional) | CatBoost (judicial + nacional + EPA)  |       64 |          29 |             -0.02 |
-| HGB (judicial)                 | HGB (judicial + EPA retardos 1,2,4)   |       64 |          29 |              0.01 |
-| HGB (judicial)                 | HGB (judicial + EPA)                  |       64 |          26 |             -0.18 |
+| CatBoost (judicial + nacional) | CatBoost (judicial + nacional + EPA)  |       64 |          18 |             -0.28 |
+| HGB (judicial)                 | HGB (judicial + EPA retardos 1,2,4)   |       64 |          31 |              0.03 |
+| HGB (judicial)                 | HGB (judicial + EPA)                  |       64 |          25 |             -0.18 |
 | Ridge (judicial)               | Ridge (judicial + EPA retardos 1,2,4) |       64 |          30 |             -0.00 |
 | Ridge (judicial)               | Ridge (judicial + EPA)                |       64 |          29 |             -0.08 |
 | Ridge (judicial)               | Ridge (judicial + nacional)           |       64 |          25 |             -0.21 |
-| Ridge (judicial)               | Ridge (judicial + reforma)            |       64 |          17 |             -0.04 |
+| Ridge (judicial)               | Ridge (judicial + reforma)            |       64 |          20 |             -0.04 |
 
 Social (validación), mejora media en puntos de WAPE al añadir cada bloque:
 
 | alternativa                           |   ingresados |   resueltos |
 |:--------------------------------------|-------------:|------------:|
-| CatBoost (judicial + nacional + EPA)  |        -0.07 |       -0.03 |
+| CatBoost (judicial + nacional + EPA)  |         0.08 |       -0.2  |
 | HGB (judicial + EPA retardos 1,2,4)   |        -0.08 |       -0.08 |
 | HGB (judicial + EPA)                  |         0.04 |       -0.18 |
 | Ridge (judicial + EPA retardos 1,2,4) |         0.04 |        0.06 |
 | Ridge (judicial + EPA)                |         0.29 |       -0.23 |
 | Ridge (judicial + nacional)           |         0.38 |       -0.45 |
-| Ridge (judicial + reforma)            |         0    |       -0    |
+| Ridge (judicial + reforma)            |        -0    |        0    |
 
 Ridge + EPA frente a Ridge en el diagnóstico, antes y después de la entrada en vigor de la reforma (2025T2): {'antes de la reforma': 0.39, 'tras la reforma': -0.55}.
 
@@ -382,10 +382,10 @@ Ajuste del balance elegido en validación: Balance (ajuste cero). Todas las alte
 
 | metodo                          |   ('diagnostico', 1) |   ('diagnostico', 2) |   ('diagnostico', 3) |   ('diagnostico', 4) |   ('interna', 1) |   ('interna', 2) |   ('interna', 3) |   ('validacion', 1) |   ('validacion', 2) |   ('validacion', 3) |   ('validacion', 4) |
 |:--------------------------------|---------------------:|---------------------:|---------------------:|---------------------:|-----------------:|-----------------:|-----------------:|--------------------:|--------------------:|--------------------:|--------------------:|
-| Balance (ajuste cero)           |                 4.92 |                 8.7  |                11.92 |                15.18 |             3.11 |             5.14 |             5.91 |                3.74 |                5.82 |                7.77 |                9.44 |
-| Balance (ajuste estacional)     |                 4.92 |                 8.71 |                11.92 |                15.21 |             3.12 |             5.22 |             6.17 |                3.74 |                5.84 |                7.8  |                9.5  |
-| Balance (ajuste mediana)        |                 4.93 |                 8.72 |                11.92 |                15.19 |             3.11 |             5.2  |             6.18 |                3.75 |                5.84 |                7.81 |                9.52 |
-| Combinación balance + directo   |                 4.94 |                 8.7  |                11.92 |                15.18 |             2.83 |             5.14 |             5.91 |                3.71 |                5.82 |                7.77 |                9.44 |
+| Balance (ajuste cero)           |                 4.82 |                 8.75 |                11.8  |                14.04 |             3.26 |             5.29 |             6.42 |                3.71 |                5.82 |                8.29 |               10.5  |
+| Balance (ajuste estacional)     |                 4.82 |                 8.75 |                11.83 |                14.12 |             3.3  |             5.37 |             6.69 |                3.71 |                5.83 |                8.32 |               10.59 |
+| Balance (ajuste mediana)        |                 4.83 |                 8.76 |                11.83 |                14.11 |             3.28 |             5.35 |             6.7  |                3.71 |                5.84 |                8.34 |               10.6  |
+| Combinación balance + directo   |                 4.85 |                 8.75 |                11.8  |                14.04 |             2.94 |             5.29 |             6.42 |                3.69 |                5.82 |                8.29 |               10.5  |
 | Directo (Ridge sobre el cambio) |                 5.33 |                 9.4  |                10.82 |                11.49 |             2.95 |             3.43 |             4.53 |                4.23 |                7.23 |               10.32 |               12.97 |
 | Estacionalidad del cambio neto  |                 7.02 |                11.09 |                14.25 |                16.62 |             3.88 |             6.48 |             9.39 |                4.93 |                7.19 |                9.55 |               11.3  |
 | Persistencia del stock          |                 4.45 |                 7.27 |                 9.24 |                11.05 |             3.64 |             6.28 |             8.22 |                4.95 |                8.76 |               12.38 |               15.64 |
@@ -394,19 +394,19 @@ Ajuste del balance elegido en validación: Balance (ajuste cero). Todas las alte
 
 |   h | metodo                        |   WAPE_val_% |
 |----:|:------------------------------|-------------:|
-|   1 | Combinación balance + directo |         3.71 |
+|   1 | Combinación balance + directo |         3.69 |
 |   2 | Balance (ajuste cero)         |         5.82 |
-|   3 | Balance (ajuste cero)         |         7.77 |
-|   4 | Balance (ajuste cero)         |         9.44 |
+|   3 | Balance (ajuste cero)         |         8.29 |
+|   4 | Balance (ajuste cero)         |        10.50 |
 
 ### Acierto de dirección del cambio en el diagnóstico (%)
 
 | metodo                          |   1 |   2 |   3 |   4 |
 |:--------------------------------|----:|----:|----:|----:|
-| Balance (ajuste cero)           |  61 |  59 |  59 |  57 |
-| Balance (ajuste estacional)     |  61 |  59 |  59 |  57 |
-| Balance (ajuste mediana)        |  61 |  59 |  59 |  57 |
-| Combinación balance + directo   |  60 |  59 |  59 |  57 |
+| Balance (ajuste cero)           |  61 |  58 |  57 |  58 |
+| Balance (ajuste estacional)     |  61 |  58 |  58 |  58 |
+| Balance (ajuste mediana)        |  61 |  59 |  58 |  58 |
+| Combinación balance + directo   |  61 |  58 |  57 |  58 |
 | Directo (Ridge sobre el cambio) |  55 |  53 |  55 |  56 |
 | Estacionalidad del cambio neto  |  55 |  54 |  55 |  54 |
 
@@ -414,76 +414,76 @@ La persistencia no predice ningún cambio, así que no tiene acierto de direcci�
 
 ## Radar
 
-Episodio real de demanda = ingresos acumulados fuera de ±5 % frente a los mismos trimestres del año anterior. Enfoque elegido en validación: **Continua (umbral ajustado)**; umbral de decisión por h: {1: 0.03, 2: 0.06, 3: 0.04, 4: 0.02}.
+Episodio real de demanda = ingresos acumulados fuera de ±5 % frente a los mismos trimestres del año anterior. Enfoque elegido en validación: **Continua (umbral ajustado)**; umbral de decisión por h: {1: 0.06, 2: 0.03, 3: 0.02, 4: 0.02}.
 
 ### Macro-F1 medio por enfoque
 
 | split       |   Continua (umbral ajustado) |   Continua (umbral fijo 5 %) |   Continua + Incierto |   Directa (logística) |
 |:------------|-----------------------------:|-----------------------------:|----------------------:|----------------------:|
-| diagnostico |                        0.507 |                        0.504 |                 0.143 |                 0.36  |
-| interna     |                        0.525 |                        0.531 |                 0.142 |                 0.216 |
-| validacion  |                        0.481 |                        0.469 |                 0.165 |                 0.434 |
+| diagnostico |                        0.514 |                        0.508 |                 0.136 |                 0.36  |
+| interna     |                        0.52  |                        0.518 |                 0.133 |                 0.216 |
+| validacion  |                        0.478 |                        0.457 |                 0.153 |                 0.434 |
 
 ### Precisión y recall del enfoque elegido
 
 |                    |   ('precision', 'Aumento') |   ('precision', 'Descenso') |   ('recall', 'Aumento') |   ('recall', 'Descenso') |
 |:-------------------|---------------------------:|----------------------------:|------------------------:|-------------------------:|
-| ('diagnostico', 1) |                       0.61 |                        0.73 |                    0.72 |                     0.61 |
-| ('diagnostico', 2) |                       0.65 |                        0.79 |                    0.6  |                     0.5  |
-| ('diagnostico', 3) |                       0.57 |                        0.76 |                    0.66 |                     0.48 |
-| ('diagnostico', 4) |                       0.48 |                        0.64 |                    0.8  |                     0.29 |
-| ('interna', 1)     |                       0.75 |                        0.65 |                    0.79 |                     0.66 |
-| ('interna', 2)     |                       0.76 |                        0.61 |                    0.59 |                     0.45 |
-| ('interna', 3)     |                       0.67 |                        0.55 |                    0.61 |                     0.49 |
-| ('interna', 4)     |                       0.54 |                        0.47 |                    0.61 |                     0.35 |
-| ('validacion', 1)  |                       0.74 |                        0.58 |                    0.72 |                     0.57 |
-| ('validacion', 2)  |                       0.78 |                        0.55 |                    0.58 |                     0.46 |
-| ('validacion', 3)  |                       0.75 |                        0.47 |                    0.67 |                     0.39 |
-| ('validacion', 4)  |                       0.68 |                        0.42 |                    0.78 |                     0.31 |
+| ('diagnostico', 1) |                       0.65 |                        0.8  |                    0.64 |                     0.53 |
+| ('diagnostico', 2) |                       0.62 |                        0.72 |                    0.73 |                     0.59 |
+| ('diagnostico', 3) |                       0.56 |                        0.71 |                    0.74 |                     0.58 |
+| ('diagnostico', 4) |                       0.51 |                        0.62 |                    0.75 |                     0.33 |
+| ('interna', 1)     |                       0.8  |                        0.69 |                    0.72 |                     0.6  |
+| ('interna', 2)     |                       0.75 |                        0.56 |                    0.68 |                     0.6  |
+| ('interna', 3)     |                       0.67 |                        0.47 |                    0.63 |                     0.66 |
+| ('interna', 4)     |                       0.58 |                        0.4  |                    0.43 |                     0.6  |
+| ('validacion', 1)  |                       0.77 |                        0.63 |                    0.64 |                     0.47 |
+| ('validacion', 2)  |                       0.75 |                        0.48 |                    0.69 |                     0.52 |
+| ('validacion', 3)  |                       0.74 |                        0.42 |                    0.68 |                     0.52 |
+| ('validacion', 4)  |                       0.69 |                        0.36 |                    0.67 |                     0.32 |
 
 ### Abstenciones con la categoría «Incierto»
 
 |                    |   abstenciones |    n |
 |:-------------------|---------------:|-----:|
-| ('diagnostico', 1) |           1056 | 1248 |
-| ('diagnostico', 2) |            949 | 1248 |
-| ('diagnostico', 3) |           1064 | 1248 |
-| ('diagnostico', 4) |           1159 | 1248 |
-| ('interna', 1)     |           1210 | 1456 |
-| ('interna', 2)     |            991 | 1248 |
-| ('interna', 3)     |            900 | 1040 |
-| ('interna', 4)     |            789 |  832 |
-| ('validacion', 1)  |           1343 | 1664 |
-| ('validacion', 2)  |           1218 | 1664 |
-| ('validacion', 3)  |           1345 | 1664 |
-| ('validacion', 4)  |           1511 | 1664 |
+| ('diagnostico', 1) |           1015 | 1248 |
+| ('diagnostico', 2) |           1015 | 1248 |
+| ('diagnostico', 3) |           1086 | 1248 |
+| ('diagnostico', 4) |           1151 | 1248 |
+| ('interna', 1)     |           1166 | 1456 |
+| ('interna', 2)     |           1052 | 1248 |
+| ('interna', 3)     |            919 | 1040 |
+| ('interna', 4)     |            772 |  832 |
+| ('validacion', 1)  |           1292 | 1664 |
+| ('validacion', 2)  |           1306 | 1664 |
+| ('validacion', 3)  |           1431 | 1664 |
+| ('validacion', 4)  |           1510 | 1664 |
 
 ### Señales de pendencia (±2 %)
 
 | senal                    |   episodios_reales |   avisos |   aciertos |   precision |   recall |   F1 |   abstenciones |    n | split       |   h |
 |:-------------------------|-------------------:|---------:|-----------:|------------:|---------:|-----:|---------------:|-----:|:------------|----:|
-| Aumento de presión       |                548 |      529 |        285 |        0.54 |     0.52 | 0.53 |              0 | 1248 | diagnostico |   1 |
-| Margen para recuperación |                411 |      306 |        151 |        0.49 |     0.37 | 0.42 |              0 | 1248 | diagnostico |   1 |
-| Aumento de presión       |                638 |      659 |        378 |        0.57 |     0.59 | 0.58 |              0 | 1248 | diagnostico |   2 |
-| Margen para recuperación |                443 |      377 |        172 |        0.46 |     0.39 | 0.42 |              0 | 1248 | diagnostico |   2 |
-| Aumento de presión       |                659 |      818 |        469 |        0.57 |     0.71 | 0.64 |              0 | 1248 | diagnostico |   3 |
-| Margen para recuperación |                441 |      317 |        135 |        0.43 |     0.31 | 0.36 |              0 | 1248 | diagnostico |   3 |
-| Aumento de presión       |                689 |      930 |        527 |        0.57 |     0.76 | 0.65 |              0 | 1248 | diagnostico |   4 |
-| Margen para recuperación |                449 |      243 |        101 |        0.42 |     0.22 | 0.29 |              0 | 1248 | diagnostico |   4 |
-| Aumento de presión       |                310 |      230 |        165 |        0.72 |     0.53 | 0.61 |              0 |  624 | interna     |   1 |
-| Margen para recuperación |                164 |      215 |         90 |        0.42 |     0.55 | 0.47 |              0 |  624 | interna     |   1 |
-| Aumento de presión       |                273 |      191 |        146 |        0.76 |     0.53 | 0.63 |              0 |  416 | interna     |   2 |
-| Margen para recuperación |                 81 |      134 |         40 |        0.30 |     0.49 | 0.37 |              0 |  416 | interna     |   2 |
-| Aumento de presión       |                139 |       96 |         75 |        0.78 |     0.54 | 0.64 |              0 |  208 | interna     |   3 |
-| Margen para recuperación |                 44 |       84 |         23 |        0.27 |     0.52 | 0.36 |              0 |  208 | interna     |   3 |
-| Aumento de presión       |                972 |      823 |        567 |        0.69 |     0.58 | 0.63 |              0 | 1664 | validacion  |   1 |
-| Margen para recuperación |                383 |      339 |        145 |        0.43 |     0.38 | 0.40 |              0 | 1664 | validacion  |   1 |
-| Aumento de presión       |               1144 |     1074 |        792 |        0.74 |     0.69 | 0.71 |              0 | 1664 | validacion  |   2 |
-| Margen para recuperación |                358 |      377 |        131 |        0.35 |     0.37 | 0.36 |              0 | 1664 | validacion  |   2 |
-| Aumento de presión       |               1201 |     1173 |        887 |        0.76 |     0.74 | 0.75 |              0 | 1664 | validacion  |   3 |
-| Margen para recuperación |                335 |      370 |        112 |        0.30 |     0.33 | 0.32 |              0 | 1664 | validacion  |   3 |
-| Aumento de presión       |               1263 |     1165 |        913 |        0.78 |     0.72 | 0.75 |              0 | 1664 | validacion  |   4 |
-| Margen para recuperación |                321 |      394 |        101 |        0.26 |     0.31 | 0.28 |              0 | 1664 | validacion  |   4 |
+| Aumento de presión       |                548 |      522 |        286 |        0.55 |     0.52 | 0.53 |              0 | 1248 | diagnostico |   1 |
+| Margen para recuperación |                411 |      314 |        156 |        0.50 |     0.38 | 0.43 |              0 | 1248 | diagnostico |   1 |
+| Aumento de presión       |                638 |      650 |        374 |        0.58 |     0.59 | 0.58 |              0 | 1248 | diagnostico |   2 |
+| Margen para recuperación |                443 |      382 |        171 |        0.45 |     0.39 | 0.41 |              0 | 1248 | diagnostico |   2 |
+| Aumento de presión       |                659 |      794 |        456 |        0.57 |     0.69 | 0.63 |              0 | 1248 | diagnostico |   3 |
+| Margen para recuperación |                441 |      334 |        144 |        0.43 |     0.33 | 0.37 |              0 | 1248 | diagnostico |   3 |
+| Aumento de presión       |                689 |      888 |        511 |        0.58 |     0.74 | 0.65 |              0 | 1248 | diagnostico |   4 |
+| Margen para recuperación |                449 |      278 |        117 |        0.42 |     0.26 | 0.32 |              0 | 1248 | diagnostico |   4 |
+| Aumento de presión       |                310 |      219 |        155 |        0.71 |     0.50 | 0.59 |              0 |  624 | interna     |   1 |
+| Margen para recuperación |                164 |      217 |         93 |        0.43 |     0.57 | 0.49 |              0 |  624 | interna     |   1 |
+| Aumento de presión       |                273 |      193 |        145 |        0.75 |     0.53 | 0.62 |              0 |  416 | interna     |   2 |
+| Margen para recuperación |                 81 |      139 |         42 |        0.30 |     0.52 | 0.38 |              0 |  416 | interna     |   2 |
+| Aumento de presión       |                139 |       85 |         65 |        0.76 |     0.47 | 0.58 |              0 |  208 | interna     |   3 |
+| Margen para recuperación |                 44 |       90 |         24 |        0.27 |     0.55 | 0.36 |              0 |  208 | interna     |   3 |
+| Aumento de presión       |                972 |      813 |        561 |        0.69 |     0.58 | 0.63 |              0 | 1664 | validacion  |   1 |
+| Margen para recuperación |                383 |      343 |        142 |        0.41 |     0.37 | 0.39 |              0 | 1664 | validacion  |   1 |
+| Aumento de presión       |               1144 |     1064 |        785 |        0.74 |     0.69 | 0.71 |              0 | 1664 | validacion  |   2 |
+| Margen para recuperación |                358 |      383 |        137 |        0.36 |     0.38 | 0.37 |              0 | 1664 | validacion  |   2 |
+| Aumento de presión       |               1201 |     1088 |        826 |        0.76 |     0.69 | 0.72 |              0 | 1664 | validacion  |   3 |
+| Margen para recuperación |                335 |      407 |        119 |        0.29 |     0.36 | 0.32 |              0 | 1664 | validacion  |   3 |
+| Aumento de presión       |               1263 |     1089 |        853 |        0.78 |     0.68 | 0.73 |              0 | 1664 | validacion  |   4 |
+| Margen para recuperación |                321 |      438 |        107 |        0.24 |     0.33 | 0.28 |              0 | 1664 | validacion  |   4 |
 
 Las matrices de confusión completas están en models/radar_confusion.csv.
 
@@ -492,7 +492,7 @@ Las matrices de confusión completas están en models/radar_confusion.csv.
 | metodo                                   |   ('diagnostico', 1) |   ('diagnostico', 2) |   ('diagnostico', 3) |   ('diagnostico', 4) |   ('interna', 1) |   ('interna', 2) |   ('interna', 3) |   ('validacion', 1) |   ('validacion', 2) |   ('validacion', 3) |   ('validacion', 4) |
 |:-----------------------------------------|---------------------:|---------------------:|---------------------:|---------------------:|-----------------:|-----------------:|-----------------:|--------------------:|--------------------:|--------------------:|--------------------:|
 | ETA del mismo trimestre del año anterior |                 3.49 |                 3.49 |                 3.49 |                 3.49 |             2.38 |             2.66 |             2.36 |                4.43 |                4.43 |                4.43 |                4.43 |
-| Modelo (stock y resoluciones previstos)  |                 2.52 |                 3.07 |                 3.6  |                 3.51 |             2    |             2.71 |             2.65 |                3.35 |                4.15 |                4.73 |                4.81 |
+| Modelo (stock y resoluciones previstos)  |                 2.52 |                 3.06 |                 3.51 |                 3.49 |             2.03 |             2.73 |             2.64 |                3.37 |                4.17 |                4.68 |                4.76 |
 | Persistencia del ETA                     |                 3.41 |                 4.14 |                 4.57 |                 3.49 |             3.32 |             3.54 |             2.56 |                4.72 |                4.89 |                5.37 |                4.43 |
 
 ## Incertidumbre
@@ -503,29 +503,29 @@ Rangos del 80 % calibrados en validación por variable × horizonte × área (co
 
 | var        |   h |    n |   cobertura_80_% |   anchura_media_% |
 |:-----------|----:|-----:|-----------------:|------------------:|
-| ingresados |   1 | 1248 |             79.3 |              68.3 |
-| ingresados |   2 | 1248 |             74.6 |              71.8 |
-| ingresados |   3 | 1248 |             74.0 |              76.0 |
-| ingresados |   4 | 1248 |             69.0 |              80.4 |
-| resueltos  |   1 | 1248 |             86.0 |              61.7 |
-| resueltos  |   2 | 1248 |             86.4 |              76.5 |
-| resueltos  |   3 | 1248 |             85.6 |              87.4 |
+| ingresados |   1 | 1248 |             79.5 |              68.1 |
+| ingresados |   2 | 1248 |             75.1 |              72.4 |
+| ingresados |   3 | 1248 |             73.3 |              77.5 |
+| ingresados |   4 | 1248 |             68.6 |              75.0 |
+| resueltos  |   1 | 1248 |             86.4 |              62.2 |
+| resueltos  |   2 | 1248 |             86.1 |              77.1 |
+| resueltos  |   3 | 1248 |             85.3 |              88.1 |
 | resueltos  |   4 | 1248 |             88.1 |              88.2 |
 
 ### Pendencia: cobertura en el diagnóstico
 
 |   h |      n |   cobertura_80_% |   anchura_media_rel_pct |
 |----:|-------:|-----------------:|------------------------:|
-| 1.0 | 1248.0 |             81.9 |                    30.8 |
-| 2.0 | 1040.0 |             80.4 |                    51.8 |
-| 3.0 |  832.0 |             74.8 |                   206.8 |
-| 4.0 |  624.0 |             71.3 |                   133.1 |
+| 1.0 | 1248.0 |             82.1 |                    31.4 |
+| 2.0 | 1040.0 |             80.5 |                    52.6 |
+| 3.0 |  832.0 |             74.2 |                    70.3 |
+| 4.0 |  624.0 |             68.3 |                   133.8 |
 
 El 80 % es un objetivo nominal, no una garantía para cada caso.
 
 ## Reproducibilidad
 
-SARIMA: 10400 ajustes (serie × origen); en 385 se descartó al menos un orden por no converger; recurso explícito a Seasonal Naive: 6. Entorno: {'python': '3.12.10', 'sistema': 'Windows-10-10.0.19045-SP0', 'pandas': '3.1.2', 'numpy': '2.5.5', 'scikit-learn': '1.9.1', 'statsmodels': '0.15.0', 'streamlit': '1.68.0'}. Hash de entradas: `7701e3c5b7cd2a14…`. Duración: 2459.9 s.
+SARIMA: 10400 ajustes (serie × origen); en 1770 se descartó al menos un orden por no converger; recurso explícito a Seasonal Naive: 0. Entorno: {'python': '3.12.16', 'sistema': 'Linux-7.0.0-1018-aws-x86_64-with-glibc2.43', 'pandas': '3.1.2', 'numpy': '2.5.5', 'scikit-learn': '1.10.0', 'statsmodels': '0.15.0', 'streamlit': '1.68.0'}. Hash de entradas: `12b7497e923b6885…`. Duración: 1575.8 s.
 
 ## Límites
 
