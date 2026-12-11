@@ -42,10 +42,12 @@ AREAS = {
     "contencioso": "Contencioso-administrativo",
     "civil": "Civil sin Mercantil",
 }
-RAW_AREAS = ["social", "mercantil", "contencioso", "civil"]  # ficheros en data/raw/cgpj
+RAW_AREAS = ["social", "mercantil", "contencioso", "civil"]
 COUNT_COLS = ["pend_ini", "ingresados", "resueltos", "pend_fin"]
 KEYS = ["provincia", "area", "q"]
 EPA_RETRASO_DIAS = 30  # aproximación: el INE publica la EPA ~4 semanas tras el cierre
+INE_ADV_RETRASO_DIAS = 55  # aproximación: el INE publica hipotecas/compraventas ~55 días tras el cierre
+INE_ADV_COLS = ["hipotecas_constituidas", "compraventas_vivienda", "efectos_impagados"]
 
 
 class DataValidationError(ValueError):
@@ -118,7 +120,6 @@ def load_cgpj() -> tuple[pd.DataFrame, pd.DataFrame]:
     neg = (civ[COUNT_COLS] < 0).any(axis=1)
     if neg.any():
         raise DataValidationError(f"Civil sin Mercantil negativo en {civ.loc[neg, ['provincia', 'periodo']].to_dict('records')}")
-    # Órganos: no aditivos. Se conserva el total de la jurisdicción civil como indicador de capacidad.
     civ = civ.drop(columns=[c for c in civ.columns if c.endswith("_merc")])
     raw["civil"] = civ
     frames = [raw[a].assign(area=a) for a in AREAS]
@@ -126,7 +127,6 @@ def load_cgpj() -> tuple[pd.DataFrame, pd.DataFrame]:
     df["q"] = periodo_to_period(df["periodo"])
     df["fecha_informe"] = pd.to_datetime(df["fecha_informe"])
     _check_unique(df, KEYS, "CGPJ (todas las áreas)")
-    # Disponibilidad: fecha del informe como aproximación de la publicación (no verificada).
     df["disponible_desde"] = df["fecha_informe"]
     return df, pd.concat(rejs, ignore_index=True)
 
@@ -145,6 +145,34 @@ def load_epa() -> pd.DataFrame:
     return e.drop(columns="periodo")
 
 
+def load_ine_adelantados() -> pd.DataFrame:
+    """Carga indicadores adelantados provinciales del INE (hipotecas, compraventas, impagos).
+
+    Si el CSV aún no existe en data/raw/ine/indicadores_adelantados.csv, devuelve un DataFrame
+    vacío tipado para que el panel mantenga su estructura sin fallo.
+    """
+    f = RAW / "ine" / "indicadores_adelantados.csv"
+    if not f.exists():
+        cols = ["provincia", "q", "ine_adv_disponible_desde"] + INE_ADV_COLS
+        empty = pd.DataFrame(columns=cols)
+        empty["q"] = pd.PeriodIndex([], freq="Q")
+        empty["ine_adv_disponible_desde"] = pd.to_datetime([])
+        return empty
+
+    d = pd.read_csv(f, dtype={"provincia": str})
+    _check_codes(d, "INE_ADELANTADOS")
+    _check_unique(d, ["provincia", "periodo"], "INE_ADELANTADOS")
+    for c in INE_ADV_COLS:
+        if c not in d.columns:
+            d[c] = np.nan
+        neg = d[c].notna() & (d[c] < 0)
+        if neg.any():
+            raise DataValidationError(f"{c} negativo en INE_ADELANTADOS: {d.loc[neg, ['provincia', 'periodo']].to_dict('records')}")
+    d["q"] = periodo_to_period(d["periodo"])
+    d["ine_adv_disponible_desde"] = d["q"].dt.end_time.dt.normalize() + pd.Timedelta(days=INE_ADV_RETRASO_DIAS)
+    return d[["provincia", "q", "ine_adv_disponible_desde"] + INE_ADV_COLS]
+
+
 def build_panel(last_q: str | None = None, fecha_emision: str | pd.Timestamp | None = None) -> pd.DataFrame:
     """Panel con rejilla regular. Si se da `fecha_emision`, oculta todo lo no publicado aún."""
     cg, _ = load_cgpj()
@@ -155,18 +183,16 @@ def build_panel(last_q: str | None = None, fecha_emision: str | pd.Timestamp | N
     ).to_frame(index=False)
     df = grid.merge(cg.drop(columns="periodo"), on=KEYS, how="left", validate="one_to_one")
     df = df.merge(load_epa(), on=["provincia", "q"], how="left", validate="many_to_one")
+    df = df.merge(load_ine_adelantados(), on=["provincia", "q"], how="left", validate="many_to_one")
     if len(df) != len(grid):
         raise DataValidationError("La unión ha cambiado el número de filas de la rejilla")
     if fecha_emision is not None:
         df = mask_unavailable(df, fecha_emision)
     df = df.sort_values(KEYS).reset_index(drop=True)
     df["publicado"] = df["ingresados"].notna() & df["resueltos"].notna()
-    # Balance contable: pend_fin = pend_ini + ingresados − resueltos + ajustes (A)
     df["ajustes"] = df["pend_fin"] - (df["pend_ini"] + df["ingresados"] - df["resueltos"])
     g = df.groupby(["provincia", "area"], sort=False)
-    # Salto de apertura (J): pend_ini(t) − pend_fin(t−1)
     df["salto_stock"] = df["pend_ini"] - g["pend_fin"].shift(1)
-    # Cambio no explicado por flujos entre cierres: U = A + J (lo que importa al proyectar desde un cierre)
     df["cambio_no_explicado"] = df["pend_fin"] - g["pend_fin"].shift(1) - (df["ingresados"] - df["resueltos"])
     df["trimestre"] = df["q"].dt.quarter
     df["anio"] = df["q"].dt.year
@@ -174,7 +200,6 @@ def build_panel(last_q: str | None = None, fecha_emision: str | pd.Timestamp | N
     df["provincia_nombre"] = df["provincia"].map(CATALOGO_PROVINCIAS)
     df["comunidad"] = df["provincia"].map(COMUNIDAD)
     df = _variables_nacionales(df)
-    # Series modelables: con datos y con actividad (excluye Mercantil donde no hay juzgados)
     act = df.groupby(["provincia", "area"])["ingresados"].transform(lambda x: (x.fillna(0) > 0).sum())
     df["modelable"] = act >= 16
     return df
@@ -199,6 +224,9 @@ def mask_unavailable(df: pd.DataFrame, fecha_emision) -> pd.DataFrame:
     out.loc[late, cg_cols] = np.nan
     epa_late = out["epa_disponible_desde"].notna() & (out["epa_disponible_desde"] > f)
     out.loc[epa_late, ["tasa_actividad", "tasa_paro", "tasa_empleo"]] = np.nan
+    if "ine_adv_disponible_desde" in out.columns:
+        adv_late = out["ine_adv_disponible_desde"].notna() & (out["ine_adv_disponible_desde"] > f)
+        out.loc[adv_late, [c for c in INE_ADV_COLS if c in out.columns]] = np.nan
     return out
 
 
