@@ -36,18 +36,16 @@ jobs:
 
       - name: Extraer datos del CGPJ automáticamente
         run: |
-          PYTHONPATH=src python scripts/extraer_cgpj_auto.py
-          PYTHONPATH=src python scripts/preparar_extraccion.py
-          PYTHONPATH=src python scripts/verificar_extraccion.py
+          PYTHONPATH=src python -u scripts/extraer_cgpj_auto.py
 
       - name: Actualizar datos de la EPA (INE)
         run: |
-          PYTHONPATH=src python scripts/actualizar_epa.py
+          PYTHONPATH=src python -u scripts/actualizar_epa.py
 
       - name: Ejecutar pipeline completo y regenerar hashes
         run: |
           FECHA_HOY=$(date -u +%Y-%m-%d)
-          PYTHONPATH=src python -m jurisflow.pipeline --fecha-emision "$FECHA_HOY"
+          PYTHONPATH=src python -u -m jurisflow.pipeline --fecha-emision "$FECHA_HOY"
 
       - name: Publicar nuevos datos y modelos en main
         run: |
