@@ -1,3 +1,13 @@
+---
+title: JurisFlow
+emoji: ⚖️
+colorFrom: blue
+colorTo: gray
+sdk: streamlit
+python_version: "3.12"
+app_file: app/streamlit_app.py
+pinned: false
+---
 # JurisFlow Justice-ML
 
 Inteligencia predictiva para la planificación de la Justicia en España: 52 provincias, empezando por la

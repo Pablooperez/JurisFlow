@@ -1,65 +1,81 @@
 var,h,modelo,peso,n_filas
 ingresados,1,Seasonal Naive,0.0,4576
 ingresados,1,Ridge (judicial),0.0,4576
-ingresados,1,Ridge (judicial + nacional),0.12527257142510606,4576
+ingresados,1,Ridge (judicial + nacional),0.0,4576
 ingresados,1,Ridge (judicial + EPA),0.0,4576
-ingresados,1,CatBoost (judicial + nacional),0.05013959518779868,4576
+ingresados,1,CatBoost (judicial + nacional),0.05240740327777797,4576
 ingresados,1,HGB (judicial + EPA),0.0,4576
-ingresados,1,SARIMA,0.31527781244431546,4576
-ingresados,1,ETS (Holt-Winters amortiguado),0.50931002094278,4576
+ingresados,1,Jerarquico Top-Down,0.5132970300373052,4576
+ingresados,1,Intervencion (nivel reciente + escalon),0.0,4576
+ingresados,1,SARIMA,0.14198261190202488,4576
+ingresados,1,ETS (Holt-Winters amortiguado),0.29231295478289193,4576
 ingresados,2,Seasonal Naive,0.0,4576
 ingresados,2,Ridge (judicial),0.0,4576
 ingresados,2,Ridge (judicial + nacional),0.0,4576
-ingresados,2,Ridge (judicial + EPA),0.13297416820753125,4576
-ingresados,2,CatBoost (judicial + nacional),0.06885128237098817,4576
+ingresados,2,Ridge (judicial + EPA),0.0,4576
+ingresados,2,CatBoost (judicial + nacional),0.0,4576
 ingresados,2,HGB (judicial + EPA),0.0,4576
-ingresados,2,SARIMA,0.3380389908217275,4576
-ingresados,2,ETS (Holt-Winters amortiguado),0.4601355585997531,4576
-ingresados,3,Seasonal Naive,0.03457780895233052,4576
+ingresados,2,Jerarquico Top-Down,0.623478252020686,4576
+ingresados,2,Intervencion (nivel reciente + escalon),0.0,4576
+ingresados,2,SARIMA,0.1876930901249979,4576
+ingresados,2,ETS (Holt-Winters amortiguado),0.1888286578543161,4576
+ingresados,3,Seasonal Naive,0.0,4576
 ingresados,3,Ridge (judicial),0.0,4576
-ingresados,3,Ridge (judicial + nacional),0.14842656774430207,4576
-ingresados,3,Ridge (judicial + EPA),0.1522267137737893,4576
-ingresados,3,CatBoost (judicial + nacional),0.0038072733708117913,4576
+ingresados,3,Ridge (judicial + nacional),0.0,4576
+ingresados,3,Ridge (judicial + EPA),0.0,4576
+ingresados,3,CatBoost (judicial + nacional),0.0,4576
 ingresados,3,HGB (judicial + EPA),0.0,4576
-ingresados,3,SARIMA,0.44653253397620774,4576
-ingresados,3,ETS (Holt-Winters amortiguado),0.21442910218255867,4576
-ingresados,4,Seasonal Naive,0.036361008656706016,4576
+ingresados,3,Jerarquico Top-Down,0.6945803924969695,4576
+ingresados,3,Intervencion (nivel reciente + escalon),0.0,4576
+ingresados,3,SARIMA,0.24119792456443895,4576
+ingresados,3,ETS (Holt-Winters amortiguado),0.06422168293859157,4576
+ingresados,4,Seasonal Naive,0.0,4576
 ingresados,4,Ridge (judicial),0.0,4576
-ingresados,4,Ridge (judicial + nacional),0.17869300903656984,4576
-ingresados,4,Ridge (judicial + EPA),0.445893731297628,4576
+ingresados,4,Ridge (judicial + nacional),0.0,4576
+ingresados,4,Ridge (judicial + EPA),0.0,4576
 ingresados,4,CatBoost (judicial + nacional),0.0,4576
 ingresados,4,HGB (judicial + EPA),0.0,4576
-ingresados,4,SARIMA,0.3204480168894245,4576
-ingresados,4,ETS (Holt-Winters amortiguado),0.01860423411967162,4576
+ingresados,4,Jerarquico Top-Down,0.7591110622957374,4576
+ingresados,4,Intervencion (nivel reciente + escalon),0.0,4576
+ingresados,4,SARIMA,0.24088893770426253,4576
+ingresados,4,ETS (Holt-Winters amortiguado),0.0,4576
 resueltos,1,Seasonal Naive,0.0,4576
-resueltos,1,Ridge (judicial),0.05434035037685185,4576
+resueltos,1,Ridge (judicial),0.18128725624042422,4576
 resueltos,1,Ridge (judicial + nacional),0.0,4576
-resueltos,1,Ridge (judicial + EPA),0.007111718963480915,4576
-resueltos,1,CatBoost (judicial + nacional),0.1247043026309903,4576
-resueltos,1,HGB (judicial + EPA),0.0,4576
-resueltos,1,SARIMA,0.6581288529064889,4576
-resueltos,1,ETS (Holt-Winters amortiguado),0.15571477512218795,4576
+resueltos,1,Ridge (judicial + EPA),0.011308785469930378,4576
+resueltos,1,CatBoost (judicial + nacional),0.14257089482003937,4576
+resueltos,1,HGB (judicial + EPA),0.1438009256233255,4576
+resueltos,1,Jerarquico Top-Down,0.08231825288764318,4576
+resueltos,1,Intervencion (nivel reciente + escalon),0.0,4576
+resueltos,1,SARIMA,0.2720546607871267,4576
+resueltos,1,ETS (Holt-Winters amortiguado),0.1666592241715106,4576
 resueltos,2,Seasonal Naive,0.0,4576
-resueltos,2,Ridge (judicial),0.263359084961474,4576
+resueltos,2,Ridge (judicial),0.27874819598494144,4576
 resueltos,2,Ridge (judicial + nacional),0.0,4576
 resueltos,2,Ridge (judicial + EPA),0.0,4576
-resueltos,2,CatBoost (judicial + nacional),0.07030749486310552,4576
-resueltos,2,HGB (judicial + EPA),0.0,4576
-resueltos,2,SARIMA,0.5561140984492061,4576
-resueltos,2,ETS (Holt-Winters amortiguado),0.11021932172621442,4576
+resueltos,2,CatBoost (judicial + nacional),0.0,4576
+resueltos,2,HGB (judicial + EPA),0.22203049913280343,4576
+resueltos,2,Jerarquico Top-Down,0.20532419350328052,4576
+resueltos,2,Intervencion (nivel reciente + escalon),0.0,4576
+resueltos,2,SARIMA,0.23472580076525779,4576
+resueltos,2,ETS (Holt-Winters amortiguado),0.059171310613716936,4576
 resueltos,3,Seasonal Naive,0.0,4576
-resueltos,3,Ridge (judicial),0.34805228747723216,4576
+resueltos,3,Ridge (judicial),0.2084124496848472,4576
 resueltos,3,Ridge (judicial + nacional),0.0,4576
 resueltos,3,Ridge (judicial + EPA),0.0,4576
 resueltos,3,CatBoost (judicial + nacional),0.0,4576
-resueltos,3,HGB (judicial + EPA),0.03781503270828967,4576
-resueltos,3,SARIMA,0.6141326798144782,4576
+resueltos,3,HGB (judicial + EPA),0.0,4576
+resueltos,3,Jerarquico Top-Down,0.46789066035581,4576
+resueltos,3,Intervencion (nivel reciente + escalon),0.0,4576
+resueltos,3,SARIMA,0.3236968899593427,4576
 resueltos,3,ETS (Holt-Winters amortiguado),0.0,4576
 resueltos,4,Seasonal Naive,0.0,4576
-resueltos,4,Ridge (judicial),0.4393207728694625,4576
-resueltos,4,Ridge (judicial + nacional),0.0,4576
-resueltos,4,Ridge (judicial + EPA),0.18446334564770686,4576
-resueltos,4,CatBoost (judicial + nacional),0.053525603885817855,4576
+resueltos,4,Ridge (judicial),0.0,4576
+resueltos,4,Ridge (judicial + nacional),0.14390316729953426,4576
+resueltos,4,Ridge (judicial + EPA),0.0,4576
+resueltos,4,CatBoost (judicial + nacional),0.0,4576
 resueltos,4,HGB (judicial + EPA),0.0,4576
-resueltos,4,SARIMA,0.3226902775970127,4576
+resueltos,4,Jerarquico Top-Down,0.603821506804753,4576
+resueltos,4,Intervencion (nivel reciente + escalon),0.0,4576
+resueltos,4,SARIMA,0.2522753258957128,4576
 resueltos,4,ETS (Holt-Winters amortiguado),0.0,4576

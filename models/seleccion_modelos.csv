@@ -1,9 +1,9 @@
 var,h,modelo,WAPE_val_%,n_val,WAPE_por_defecto_%,mejor_alternativa,WAPE_mejor_alternativa_%,motivo
-ingresados,1,Ensamblado ponderado,13.174379176561375,1664,13.174379176561375,ETS (Holt-Winters amortiguado),12.897056767001686,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
-ingresados,2,Ensamblado ponderado,13.684409299292007,1664,13.684409299292007,Media Ridge + SARIMA,13.869202576652276,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
-ingresados,3,Ridge (judicial + nacional),12.994540965037428,1664,15.173853180250363,Ridge (judicial + nacional),12.994540965037428,supera al ensamblado con prob. 0.97
-ingresados,4,Ridge (judicial + EPA),12.920743152940174,1664,14.798450317791778,Ridge (judicial + EPA),12.920743152940174,supera al ensamblado con prob. 1.00
-resueltos,1,Media Ridge + SARIMA,8.949666129270982,1664,9.74007557877227,Media Ridge + SARIMA,8.949666129270982,supera al ensamblado con prob. 0.90
-resueltos,2,Media Ridge + SARIMA,11.11857352615014,1664,12.161831248066804,Media Ridge + SARIMA,11.11857352615014,supera al ensamblado con prob. 0.94
-resueltos,3,Ensamblado ponderado,13.104724581337392,1664,13.104724581337392,Ridge (judicial + nacional),11.88107266410312,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
-resueltos,4,Ridge (judicial + nacional),10.907432591052302,1664,12.255087104671274,Ridge (judicial + nacional),10.907432591052302,supera al ensamblado con prob. 0.91
+ingresados,1,Ensamblado ponderado,12.764934094298347,1664,12.764934094298347,HGB (judicial),12.769179587909264,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
+ingresados,2,Ensamblado ponderado,13.333116412234585,1664,13.333116412234585,CatBoost (judicial + nacional),13.073868784515824,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
+ingresados,3,CatBoost (judicial + nacional),13.249039906165585,1664,14.951696352232382,CatBoost (judicial + nacional),13.249039906165585,supera al ensamblado con prob. 0.91
+ingresados,4,CatBoost (judicial + nacional),12.963278603252359,1664,15.489348515216257,CatBoost (judicial + nacional),12.963278603252359,supera al ensamblado con prob. 1.00
+resueltos,1,Media Ridge + SARIMA,8.572860386127473,1664,9.172616105576866,Media Ridge + SARIMA,8.572860386127473,supera al ensamblado con prob. 1.00
+resueltos,2,Ensamblado ponderado,11.48505937255532,1664,11.48505937255532,Ridge (judicial),10.816267746859554,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
+resueltos,3,Ensamblado ponderado,13.446383217679937,1664,13.446383217679937,Ridge (judicial),12.201593662599645,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
+resueltos,4,Ridge (judicial + nacional),12.372367451278615,1664,14.326250292493297,Ridge (judicial + nacional),12.372367451278615,supera al ensamblado con prob. 0.98

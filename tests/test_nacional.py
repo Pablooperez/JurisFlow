@@ -2,6 +2,7 @@
 import io
 import json
 import subprocess
+import shutil
 import sys
 from pathlib import Path
 
@@ -46,7 +47,7 @@ def test_preparar_extraccion_une_lotes_y_marca_mercantil(tmp_path, monkeypatch):
     (lote / "jurisflow_filas_b.csv").write_text(cols + filas[0] + "\n", encoding="utf-8")  # duplicado idéntico: se admite
     out = tmp_path / "repo"
     (out / "data" / "raw" / "cgpj").mkdir(parents=True)
-    (out / "src").symlink_to(ROOT / "src")
+    shutil.copytree(ROOT / "src", out / "src")
     (out / "scripts").mkdir()
     (out / "scripts" / "p.py").write_text((ROOT / "scripts" / "preparar_extraccion.py").read_text(encoding="utf-8"), encoding="utf-8")
     subprocess.run([sys.executable, str(out / "scripts" / "p.py"), str(lote)], check=True, capture_output=True)

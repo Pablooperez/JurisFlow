@@ -150,7 +150,7 @@ def coverage_flows(resid: pd.DataFrame, qt: pd.DataFrame) -> pd.DataFrame:
     d["lo_v"] = M._unlog(M._log(d["y_pred"]) + d["lo"])
     d["hi_v"] = M._unlog(M._log(d["y_pred"]) + d["hi"])
     d["dentro"] = (d["y_true"] >= d["lo_v"]) & (d["y_true"] <= d["hi_v"])
-    d["anchura_rel_%"] = 100 * (d["hi_v"] - d["lo_v"]) / d["y_pred"]
+    d["anchura_rel_%"] = 100 * (d["hi_v"] - d["lo_v"]) / np.maximum(d["y_pred"], 1.0)
     return d.groupby(["var", "h", "area"]).agg(n=("dentro", "size"), cobertura_80=("dentro", "mean"),
                                                anchura_media_rel_pct=("anchura_rel_%", "mean")).reset_index()
 
@@ -171,7 +171,8 @@ def coverage_stock(flow_sel: pd.DataFrame, panel: pd.DataFrame, vecs: list[dict]
         for i, h in enumerate(hs):
             real = P.get((p, a, o + h), np.nan)
             if np.isfinite(real):
-                rows.append({"h": h, "area": a, "dentro": b[0, i] <= real <= b[2, i], "anchura_rel_%": 100 * (b[2, i] - b[0, i]) / b[1, i]})
+                denom = max(float(b[1, i]), 1.0)
+                rows.append({"h": h, "area": a, "dentro": b[0, i] <= real <= b[2, i], "anchura_rel_%": 100 * (b[2, i] - b[0, i]) / denom})
     r = pd.DataFrame(rows)
     return r.groupby("h").agg(n=("dentro", "size"), cobertura_80=("dentro", "mean"), anchura_media_rel_pct=("anchura_rel_%", "mean")).reset_index()
 
@@ -332,7 +333,11 @@ def main(fecha_emision: str | None = None) -> dict:
                   "umbral_episodio": R.UMBRAL_EPISODIO, "umbral_presion": R.UMBRAL_PRESION},
         "train": f"hasta {lab(M.TRAIN_END)}", "validacion": "2023T1–2024T4", "diagnostico": f"2025T1–{lab(last)} (ya inspeccionado en v1)",
         "n_series": int(panel.groupby(["provincia", "area"]).ngroups), "n_provincias": int(panel["provincia"].nunique()),
-        "regla_seleccion": "Ensamblado ponderado (pesos móviles) por defecto; otro modelo solo si mejora el WAPE de validación con prob. bootstrap ≥ 0,90",
+        "regla_seleccion": (
+            "Ensamblado ponderado (pesos móviles con decaimiento exponencial λ = 0,88) por defecto; "
+            "otro modelo solo si mejora el WAPE de validación con prob. bootstrap ≥ 0,90 "
+            "(en h ≥ 3 se excluyen modelos con bloque EPA)"
+        ),
         "sarima": {"ajustes": len(sar_log), "con_orden_descartado_por_convergencia": int(sum("convergencia" in s["avisos"] for s in sar_log)),
                    "fallback_seasonal_naive": int(sum(s["fallback"] for s in sar_log))},
         "entorno": {"python": platform.python_version(), "sistema": platform.platform(),

@@ -5,3 +5,6 @@ __pycache__/
 models/runs/
 data/extraccion/
 tests/js/node_modules
+
+.idea/
+jurisflow_completo.txt
