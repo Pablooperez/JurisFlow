@@ -10,7 +10,11 @@ JS_PATH = ROOT / "scripts" / "extraer_cgpj_navegador.js"
 OUT_DIR = ROOT / "data" / "extraccion"
 
 # Sustituye por la URL exacta de informes por territorios que abre tu script
-URL_CGPJ = "https://www6.poderjudicial.es/PXWeb/pxweb/es/Estadistica%20Judicial/"
+URL_CGPJ = (
+    "https://www.poderjudicial.es/cgpj/es/Temas/Estadistica-Judicial/"
+    "Estadistica-por-temas/Actividad-de-los-organos-judiciales/"
+    "Juzgados-y-Tribunales/Informes-por-territorios-sobre-la-actividad-de-los-organos-judiciales/"
+)
 
 
 async def main() -> None:
