@@ -1,7 +1,7 @@
 {
-  "run_id": "20261211-205855-12b7497e",
-  "generado": "2026-12-11T21:25:11",
-  "fecha_emision": "2026-12-11",
+  "run_id": "20261215-000003-3d6f46f5",
+  "generado": "2026-12-15T00:25:23",
+  "fecha_emision": "2026-12-15",
   "ultimo_trimestre_publicado": "2026T2",
   "fecha_publicacion_ultimo": "2026-10-06",
   "fecha_publicacion_es_aproximada": true,
@@ -9,22 +9,22 @@
     "h1": {
       "trimestre": "2026T3",
       "estado": "terminado sin publicar (nowcast)",
-      "dias_hasta_cierre": -72
+      "dias_hasta_cierre": -76
     },
     "h2": {
       "trimestre": "2026T4",
       "estado": "en curso",
-      "dias_hasta_cierre": 20
+      "dias_hasta_cierre": 16
     },
     "h3": {
       "trimestre": "2027T1",
       "estado": "futuro",
-      "dias_hasta_cierre": 110
+      "dias_hasta_cierre": 106
     },
     "h4": {
       "trimestre": "2027T2",
       "estado": "futuro",
-      "dias_hasta_cierre": 201
+      "dias_hasta_cierre": 197
     }
   },
   "seleccion_flujos": [
@@ -139,7 +139,7 @@
       "var": "resueltos",
       "h": 2,
       "modelo": "Ensamblado ponderado",
-      "WAPE_diag": 15.0,
+      "WAPE_diag": 14.9,
       "WAPE_diag_referencia": 14.9,
       "supera_referencia": false
     },
@@ -147,7 +147,7 @@
       "var": "resueltos",
       "h": 3,
       "modelo": "Ensamblado ponderado",
-      "WAPE_diag": 16.1,
+      "WAPE_diag": 16.0,
       "WAPE_diag_referencia": 14.9,
       "supera_referencia": false
     },
@@ -203,7 +203,7 @@
   "regla_seleccion": "Ensamblado ponderado (pesos móviles con decaimiento exponencial λ = 0,88) por defecto; otro modelo solo si mejora el WAPE de validación con prob. bootstrap ≥ 0,90 (en h ≥ 3 se excluyen modelos con bloque EPA)",
   "sarima": {
     "ajustes": 10400,
-    "con_orden_descartado_por_convergencia": 1770,
+    "con_orden_descartado_por_convergencia": 1771,
     "fallback_seasonal_naive": 0
   },
   "entorno": {
@@ -215,6 +215,6 @@
     "statsmodels": "0.15.0",
     "streamlit": "1.68.0"
   },
-  "hash_entradas": "12b7497e923b6885a71816e3368e556fd7fcddd3dd507315a08f937ad0f8c949",
-  "segundos": 1575.8
+  "hash_entradas": "3d6f46f5249d39faed3e5e68741cb7e0308d881b2560468b6c2e3756eff5d9f0",
+  "segundos": 1520.4
 }

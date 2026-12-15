@@ -4,14 +4,14 @@ Aumento,Estable,140,diagnostico,1,Continua (umbral ajustado)
 Aumento,Descenso,40,diagnostico,1,Continua (umbral ajustado)
 Aumento,Incierto,0,diagnostico,1,Continua (umbral ajustado)
 Aumento,Sin datos,0,diagnostico,1,Continua (umbral ajustado)
-Estable,Aumento,74,diagnostico,1,Continua (umbral ajustado)
-Estable,Estable,91,diagnostico,1,Continua (umbral ajustado)
-Estable,Descenso,33,diagnostico,1,Continua (umbral ajustado)
+Estable,Aumento,75,diagnostico,1,Continua (umbral ajustado)
+Estable,Estable,89,diagnostico,1,Continua (umbral ajustado)
+Estable,Descenso,34,diagnostico,1,Continua (umbral ajustado)
 Estable,Incierto,0,diagnostico,1,Continua (umbral ajustado)
 Estable,Sin datos,0,diagnostico,1,Continua (umbral ajustado)
-Descenso,Aumento,102,diagnostico,1,Continua (umbral ajustado)
-Descenso,Estable,156,diagnostico,1,Continua (umbral ajustado)
-Descenso,Descenso,289,diagnostico,1,Continua (umbral ajustado)
+Descenso,Aumento,105,diagnostico,1,Continua (umbral ajustado)
+Descenso,Estable,150,diagnostico,1,Continua (umbral ajustado)
+Descenso,Descenso,292,diagnostico,1,Continua (umbral ajustado)
 Descenso,Incierto,0,diagnostico,1,Continua (umbral ajustado)
 Descenso,Sin datos,0,diagnostico,1,Continua (umbral ajustado)
 Sin datos,Aumento,0,diagnostico,1,Continua (umbral ajustado)
@@ -19,20 +19,20 @@ Sin datos,Estable,0,diagnostico,1,Continua (umbral ajustado)
 Sin datos,Descenso,0,diagnostico,1,Continua (umbral ajustado)
 Sin datos,Incierto,0,diagnostico,1,Continua (umbral ajustado)
 Sin datos,Sin datos,0,diagnostico,1,Continua (umbral ajustado)
-Aumento,Aumento,115,diagnostico,1,Continua + Incierto
+Aumento,Aumento,114,diagnostico,1,Continua + Incierto
 Aumento,Estable,0,diagnostico,1,Continua + Incierto
-Aumento,Descenso,3,diagnostico,1,Continua + Incierto
-Aumento,Incierto,385,diagnostico,1,Continua + Incierto
+Aumento,Descenso,2,diagnostico,1,Continua + Incierto
+Aumento,Incierto,387,diagnostico,1,Continua + Incierto
 Aumento,Sin datos,0,diagnostico,1,Continua + Incierto
-Estable,Aumento,17,diagnostico,1,Continua + Incierto
+Estable,Aumento,16,diagnostico,1,Continua + Incierto
 Estable,Estable,0,diagnostico,1,Continua + Incierto
 Estable,Descenso,3,diagnostico,1,Continua + Incierto
-Estable,Incierto,178,diagnostico,1,Continua + Incierto
+Estable,Incierto,179,diagnostico,1,Continua + Incierto
 Estable,Sin datos,0,diagnostico,1,Continua + Incierto
 Descenso,Aumento,29,diagnostico,1,Continua + Incierto
 Descenso,Estable,0,diagnostico,1,Continua + Incierto
-Descenso,Descenso,66,diagnostico,1,Continua + Incierto
-Descenso,Incierto,452,diagnostico,1,Continua + Incierto
+Descenso,Descenso,68,diagnostico,1,Continua + Incierto
+Descenso,Incierto,450,diagnostico,1,Continua + Incierto
 Descenso,Sin datos,0,diagnostico,1,Continua + Incierto
 Sin datos,Aumento,0,diagnostico,1,Continua + Incierto
 Sin datos,Estable,0,diagnostico,1,Continua + Incierto
@@ -59,18 +59,18 @@ Sin datos,Estable,0,diagnostico,1,Directa (logística)
 Sin datos,Descenso,0,diagnostico,1,Directa (logística)
 Sin datos,Incierto,0,diagnostico,1,Directa (logística)
 Sin datos,Sin datos,0,diagnostico,1,Directa (logística)
-Aumento,Aumento,335,diagnostico,1,Continua (umbral fijo 5 %)
-Aumento,Estable,120,diagnostico,1,Continua (umbral fijo 5 %)
-Aumento,Descenso,48,diagnostico,1,Continua (umbral fijo 5 %)
+Aumento,Aumento,337,diagnostico,1,Continua (umbral fijo 5 %)
+Aumento,Estable,119,diagnostico,1,Continua (umbral fijo 5 %)
+Aumento,Descenso,47,diagnostico,1,Continua (umbral fijo 5 %)
 Aumento,Incierto,0,diagnostico,1,Continua (umbral fijo 5 %)
 Aumento,Sin datos,0,diagnostico,1,Continua (umbral fijo 5 %)
-Estable,Aumento,81,diagnostico,1,Continua (umbral fijo 5 %)
-Estable,Estable,77,diagnostico,1,Continua (umbral fijo 5 %)
+Estable,Aumento,80,diagnostico,1,Continua (umbral fijo 5 %)
+Estable,Estable,78,diagnostico,1,Continua (umbral fijo 5 %)
 Estable,Descenso,40,diagnostico,1,Continua (umbral fijo 5 %)
 Estable,Incierto,0,diagnostico,1,Continua (umbral fijo 5 %)
 Estable,Sin datos,0,diagnostico,1,Continua (umbral fijo 5 %)
-Descenso,Aumento,108,diagnostico,1,Continua (umbral fijo 5 %)
-Descenso,Estable,135,diagnostico,1,Continua (umbral fijo 5 %)
+Descenso,Aumento,110,diagnostico,1,Continua (umbral fijo 5 %)
+Descenso,Estable,133,diagnostico,1,Continua (umbral fijo 5 %)
 Descenso,Descenso,304,diagnostico,1,Continua (umbral fijo 5 %)
 Descenso,Incierto,0,diagnostico,1,Continua (umbral fijo 5 %)
 Descenso,Sin datos,0,diagnostico,1,Continua (umbral fijo 5 %)
@@ -85,13 +85,13 @@ Aumento,Descenso,40,diagnostico,2,Continua (umbral ajustado)
 Aumento,Incierto,0,diagnostico,2,Continua (umbral ajustado)
 Aumento,Sin datos,0,diagnostico,2,Continua (umbral ajustado)
 Estable,Aumento,85,diagnostico,2,Continua (umbral ajustado)
-Estable,Estable,84,diagnostico,2,Continua (umbral ajustado)
-Estable,Descenso,77,diagnostico,2,Continua (umbral ajustado)
+Estable,Estable,83,diagnostico,2,Continua (umbral ajustado)
+Estable,Descenso,78,diagnostico,2,Continua (umbral ajustado)
 Estable,Incierto,0,diagnostico,2,Continua (umbral ajustado)
 Estable,Sin datos,0,diagnostico,2,Continua (umbral ajustado)
 Descenso,Aumento,131,diagnostico,2,Continua (umbral ajustado)
-Descenso,Estable,79,diagnostico,2,Continua (umbral ajustado)
-Descenso,Descenso,297,diagnostico,2,Continua (umbral ajustado)
+Descenso,Estable,80,diagnostico,2,Continua (umbral ajustado)
+Descenso,Descenso,296,diagnostico,2,Continua (umbral ajustado)
 Descenso,Incierto,0,diagnostico,2,Continua (umbral ajustado)
 Descenso,Sin datos,0,diagnostico,2,Continua (umbral ajustado)
 Sin datos,Aumento,0,diagnostico,2,Continua (umbral ajustado)
@@ -99,20 +99,20 @@ Sin datos,Estable,0,diagnostico,2,Continua (umbral ajustado)
 Sin datos,Descenso,0,diagnostico,2,Continua (umbral ajustado)
 Sin datos,Incierto,0,diagnostico,2,Continua (umbral ajustado)
 Sin datos,Sin datos,0,diagnostico,2,Continua (umbral ajustado)
-Aumento,Aumento,140,diagnostico,2,Continua + Incierto
+Aumento,Aumento,139,diagnostico,2,Continua + Incierto
 Aumento,Estable,0,diagnostico,2,Continua + Incierto
 Aumento,Descenso,0,diagnostico,2,Continua + Incierto
-Aumento,Incierto,355,diagnostico,2,Continua + Incierto
+Aumento,Incierto,356,diagnostico,2,Continua + Incierto
 Aumento,Sin datos,0,diagnostico,2,Continua + Incierto
 Estable,Aumento,10,diagnostico,2,Continua + Incierto
 Estable,Estable,0,diagnostico,2,Continua + Incierto
 Estable,Descenso,2,diagnostico,2,Continua + Incierto
 Estable,Incierto,234,diagnostico,2,Continua + Incierto
 Estable,Sin datos,0,diagnostico,2,Continua + Incierto
-Descenso,Aumento,47,diagnostico,2,Continua + Incierto
+Descenso,Aumento,44,diagnostico,2,Continua + Incierto
 Descenso,Estable,0,diagnostico,2,Continua + Incierto
 Descenso,Descenso,34,diagnostico,2,Continua + Incierto
-Descenso,Incierto,426,diagnostico,2,Continua + Incierto
+Descenso,Incierto,429,diagnostico,2,Continua + Incierto
 Descenso,Sin datos,0,diagnostico,2,Continua + Incierto
 Sin datos,Aumento,0,diagnostico,2,Continua + Incierto
 Sin datos,Estable,0,diagnostico,2,Continua + Incierto
@@ -145,12 +145,12 @@ Aumento,Descenso,28,diagnostico,2,Continua (umbral fijo 5 %)
 Aumento,Incierto,0,diagnostico,2,Continua (umbral fijo 5 %)
 Aumento,Sin datos,0,diagnostico,2,Continua (umbral fijo 5 %)
 Estable,Aumento,64,diagnostico,2,Continua (umbral fijo 5 %)
-Estable,Estable,134,diagnostico,2,Continua (umbral fijo 5 %)
-Estable,Descenso,48,diagnostico,2,Continua (umbral fijo 5 %)
+Estable,Estable,133,diagnostico,2,Continua (umbral fijo 5 %)
+Estable,Descenso,49,diagnostico,2,Continua (umbral fijo 5 %)
 Estable,Incierto,0,diagnostico,2,Continua (umbral fijo 5 %)
 Estable,Sin datos,0,diagnostico,2,Continua (umbral fijo 5 %)
-Descenso,Aumento,115,diagnostico,2,Continua (umbral fijo 5 %)
-Descenso,Estable,125,diagnostico,2,Continua (umbral fijo 5 %)
+Descenso,Aumento,116,diagnostico,2,Continua (umbral fijo 5 %)
+Descenso,Estable,124,diagnostico,2,Continua (umbral fijo 5 %)
 Descenso,Descenso,267,diagnostico,2,Continua (umbral fijo 5 %)
 Descenso,Incierto,0,diagnostico,2,Continua (umbral fijo 5 %)
 Descenso,Sin datos,0,diagnostico,2,Continua (umbral fijo 5 %)
@@ -159,8 +159,8 @@ Sin datos,Estable,0,diagnostico,2,Continua (umbral fijo 5 %)
 Sin datos,Descenso,0,diagnostico,2,Continua (umbral fijo 5 %)
 Sin datos,Incierto,0,diagnostico,2,Continua (umbral fijo 5 %)
 Sin datos,Sin datos,0,diagnostico,2,Continua (umbral fijo 5 %)
-Aumento,Aumento,362,diagnostico,3,Continua (umbral ajustado)
-Aumento,Estable,74,diagnostico,3,Continua (umbral ajustado)
+Aumento,Aumento,361,diagnostico,3,Continua (umbral ajustado)
+Aumento,Estable,75,diagnostico,3,Continua (umbral ajustado)
 Aumento,Descenso,50,diagnostico,3,Continua (umbral ajustado)
 Aumento,Incierto,0,diagnostico,3,Continua (umbral ajustado)
 Aumento,Sin datos,0,diagnostico,3,Continua (umbral ajustado)
@@ -169,8 +169,8 @@ Estable,Estable,78,diagnostico,3,Continua (umbral ajustado)
 Estable,Descenso,63,diagnostico,3,Continua (umbral ajustado)
 Estable,Incierto,0,diagnostico,3,Continua (umbral ajustado)
 Estable,Sin datos,0,diagnostico,3,Continua (umbral ajustado)
-Descenso,Aumento,131,diagnostico,3,Continua (umbral ajustado)
-Descenso,Estable,68,diagnostico,3,Continua (umbral ajustado)
+Descenso,Aumento,132,diagnostico,3,Continua (umbral ajustado)
+Descenso,Estable,67,diagnostico,3,Continua (umbral ajustado)
 Descenso,Descenso,271,diagnostico,3,Continua (umbral ajustado)
 Descenso,Incierto,0,diagnostico,3,Continua (umbral ajustado)
 Descenso,Sin datos,0,diagnostico,3,Continua (umbral ajustado)
@@ -189,10 +189,10 @@ Estable,Estable,0,diagnostico,3,Continua + Incierto
 Estable,Descenso,0,diagnostico,3,Continua + Incierto
 Estable,Incierto,277,diagnostico,3,Continua + Incierto
 Estable,Sin datos,0,diagnostico,3,Continua + Incierto
-Descenso,Aumento,42,diagnostico,3,Continua + Incierto
+Descenso,Aumento,41,diagnostico,3,Continua + Incierto
 Descenso,Estable,0,diagnostico,3,Continua + Incierto
 Descenso,Descenso,11,diagnostico,3,Continua + Incierto
-Descenso,Incierto,417,diagnostico,3,Continua + Incierto
+Descenso,Incierto,418,diagnostico,3,Continua + Incierto
 Descenso,Sin datos,0,diagnostico,3,Continua + Incierto
 Sin datos,Aumento,0,diagnostico,3,Continua + Incierto
 Sin datos,Estable,0,diagnostico,3,Continua + Incierto
@@ -225,12 +225,12 @@ Aumento,Descenso,28,diagnostico,3,Continua (umbral fijo 5 %)
 Aumento,Incierto,0,diagnostico,3,Continua (umbral fijo 5 %)
 Aumento,Sin datos,0,diagnostico,3,Continua (umbral fijo 5 %)
 Estable,Aumento,96,diagnostico,3,Continua (umbral fijo 5 %)
-Estable,Estable,166,diagnostico,3,Continua (umbral fijo 5 %)
-Estable,Descenso,30,diagnostico,3,Continua (umbral fijo 5 %)
+Estable,Estable,165,diagnostico,3,Continua (umbral fijo 5 %)
+Estable,Descenso,31,diagnostico,3,Continua (umbral fijo 5 %)
 Estable,Incierto,0,diagnostico,3,Continua (umbral fijo 5 %)
 Estable,Sin datos,0,diagnostico,3,Continua (umbral fijo 5 %)
-Descenso,Aumento,104,diagnostico,3,Continua (umbral fijo 5 %)
-Descenso,Estable,151,diagnostico,3,Continua (umbral fijo 5 %)
+Descenso,Aumento,103,diagnostico,3,Continua (umbral fijo 5 %)
+Descenso,Estable,152,diagnostico,3,Continua (umbral fijo 5 %)
 Descenso,Descenso,215,diagnostico,3,Continua (umbral fijo 5 %)
 Descenso,Incierto,0,diagnostico,3,Continua (umbral fijo 5 %)
 Descenso,Sin datos,0,diagnostico,3,Continua (umbral fijo 5 %)
@@ -240,8 +240,8 @@ Sin datos,Descenso,0,diagnostico,3,Continua (umbral fijo 5 %)
 Sin datos,Incierto,0,diagnostico,3,Continua (umbral fijo 5 %)
 Sin datos,Sin datos,0,diagnostico,3,Continua (umbral fijo 5 %)
 Aumento,Aumento,379,diagnostico,4,Continua (umbral ajustado)
-Aumento,Estable,79,diagnostico,4,Continua (umbral ajustado)
-Aumento,Descenso,46,diagnostico,4,Continua (umbral ajustado)
+Aumento,Estable,78,diagnostico,4,Continua (umbral ajustado)
+Aumento,Descenso,47,diagnostico,4,Continua (umbral ajustado)
 Aumento,Incierto,0,diagnostico,4,Continua (umbral ajustado)
 Aumento,Sin datos,0,diagnostico,4,Continua (umbral ajustado)
 Estable,Aumento,176,diagnostico,4,Continua (umbral ajustado)
@@ -305,8 +305,8 @@ Aumento,Descenso,23,diagnostico,4,Continua (umbral fijo 5 %)
 Aumento,Incierto,0,diagnostico,4,Continua (umbral fijo 5 %)
 Aumento,Sin datos,0,diagnostico,4,Continua (umbral fijo 5 %)
 Estable,Aumento,99,diagnostico,4,Continua (umbral fijo 5 %)
-Estable,Estable,191,diagnostico,4,Continua (umbral fijo 5 %)
-Estable,Descenso,15,diagnostico,4,Continua (umbral fijo 5 %)
+Estable,Estable,190,diagnostico,4,Continua (umbral fijo 5 %)
+Estable,Descenso,16,diagnostico,4,Continua (umbral fijo 5 %)
 Estable,Incierto,0,diagnostico,4,Continua (umbral fijo 5 %)
 Estable,Sin datos,0,diagnostico,4,Continua (umbral fijo 5 %)
 Descenso,Aumento,122,diagnostico,4,Continua (umbral fijo 5 %)

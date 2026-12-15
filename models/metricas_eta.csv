@@ -1,16 +1,16 @@
 split,h,metodo,n,MAE_meses
-diagnostico,1,Modelo (stock y resoluciones previstos),1248,2.5191841674624267
-diagnostico,1,Persistencia del ETA,1248,3.4143418569182935
-diagnostico,1,ETA del mismo trimestre del año anterior,1248,3.4876177091509115
-diagnostico,2,Modelo (stock y resoluciones previstos),1248,3.0641528311174033
-diagnostico,2,Persistencia del ETA,1248,4.140024526015937
-diagnostico,2,ETA del mismo trimestre del año anterior,1248,3.4876177091509115
-diagnostico,3,Modelo (stock y resoluciones previstos),1248,3.5122873928814986
-diagnostico,3,Persistencia del ETA,1248,4.566611372698001
-diagnostico,3,ETA del mismo trimestre del año anterior,1248,3.4876177091509115
-diagnostico,4,Modelo (stock y resoluciones previstos),1248,3.493849141197419
-diagnostico,4,Persistencia del ETA,1248,3.4876177091509115
-diagnostico,4,ETA del mismo trimestre del año anterior,1248,3.4876177091509115
+diagnostico,1,Modelo (stock y resoluciones previstos),1248,2.5181587149795237
+diagnostico,1,Persistencia del ETA,1248,3.4143273202856848
+diagnostico,1,ETA del mismo trimestre del año anterior,1248,3.4876102389082395
+diagnostico,2,Modelo (stock y resoluciones previstos),1248,3.0612658746671295
+diagnostico,2,Persistencia del ETA,1248,4.140024929868675
+diagnostico,2,ETA del mismo trimestre del año anterior,1248,3.4876102389082395
+diagnostico,3,Modelo (stock y resoluciones previstos),1248,3.5104987834904833
+diagnostico,3,Persistencia del ETA,1248,4.56660390245533
+diagnostico,3,ETA del mismo trimestre del año anterior,1248,3.4876102389082395
+diagnostico,4,Modelo (stock y resoluciones previstos),1248,3.4934246602671544
+diagnostico,4,Persistencia del ETA,1248,3.4876102389082395
+diagnostico,4,ETA del mismo trimestre del año anterior,1248,3.4876102389082395
 interna,1,Modelo (stock y resoluciones previstos),624,2.026596183497554
 interna,1,Persistencia del ETA,624,3.3236198060367466
 interna,1,ETA del mismo trimestre del año anterior,624,2.381632869722718

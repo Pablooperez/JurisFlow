@@ -2657,30 +2657,6 @@ comunidad,provincia_cgpj,nombre_cgpj,periodo,jurisdiccion,fila,organos,pend_ini,
 01,04,Almería,2025A,Social,Jdos. de lo Social,6,8871,7459,7934,8626,2026-03-17,04
 01,04,Almería,2025A,Social,TOTAL,6,8871,7459,7934,8626,2026-03-17,04
 01,04,Almería,2025A,TODAS,TOTAL JURISDICCIONES,65,75798,108694,107511,77479,2026-03-17,04
-01,04,Almería,2025T1,Civil,A.P. Secciones Civiles,1,2503,1044,674,2873,2025-06-03,04
-01,04,Almería,2025T1,Civil,A.P. Secciones Mixtas,0,,,,,2025-06-03,04
-01,04,Almería,2025T1,Civil,En Tramite Al Órganos En Tramite Al Final Del Año: 2025 Trimestre 1 al 1 Inicio Del Ingresados Resueltos Periodo Periodo Media x Media x Media x Nº Asuntos Nº Asuntos Nº Asuntos Nº Asuntos Nº Órgano Órgano Órgano Jdos. 1ª Instancia,9,18172,8733,5039,21887,2025-06-03,04
-01,04,Almería,2025T1,Civil,Jdos. 1ª Instª. e Instr.,24,22973,10170,6079,27245,2025-06-03,04
-01,04,Almería,2025T1,Civil,Jdos. Familia,2,936,488,537,926,2025-06-03,04
-01,04,Almería,2025T1,Civil,Jdos. Violencia contra la mujer,9,641,174,171,645,2025-06-03,04
-01,04,Almería,2025T1,Civil,Jdos. de Menores,1,0,0,0,0,2025-06-03,04
-01,04,Almería,2025T1,Civil,Jdos. de lo Mercantil,2,1402,574,460,1494,2025-06-03,04
-01,04,Almería,2025T1,Civil,TOTAL,41,46627,21183,12960,55070,2025-06-03,04
-01,04,Almería,2025T1,Cont.-Admva.,Jdos Cont.-Admvo.,4,2978,640,1001,2679,2025-06-03,04
-01,04,Almería,2025T1,Cont.-Admva.,TOTAL,4,2978,640,1001,2679,2025-06-03,04
-01,04,Almería,2025T1,Penal,A.P. Secciones Mixtas,0,,,,,2025-06-03,04
-01,04,Almería,2025T1,Penal,A.P. Secciones Penales,2,593,928,868,654,2025-06-03,04
-01,04,Almería,2025T1,Penal,Jdos. 1ª Instª. e Instr.,24,7418,5001,5214,7372,2025-06-03,04
-01,04,Almería,2025T1,Penal,Jdos. Instrucción,6,3747,3959,4503,3216,2025-06-03,04
-01,04,Almería,2025T1,Penal,Jdos. Violencia contra la mujer,9,1195,1376,1474,1102,2025-06-03,04
-01,04,Almería,2025T1,Penal,Jdos. de Menores,1,312,212,147,368,2025-06-03,04
-01,04,Almería,2025T1,Penal,Jdos. de lo Penal,6,4057,1012,879,4221,2025-06-03,04
-01,04,Almería,2025T1,Penal,Jdos. de lo Penal de Ejecutorias,0,,,,,2025-06-03,04
-01,04,Almería,2025T1,Penal,TOTAL,41,17322,12488,13085,16933,2025-06-03,04
-01,04,Almería,2025T1,Social,Jdos. De lo Social de Ejecuciones,0,,,,,2025-06-03,04
-01,04,Almería,2025T1,Social,Jdos. de lo Social,6,8871,1917,2214,8580,2025-06-03,04
-01,04,Almería,2025T1,Social,TOTAL,6,8871,1917,2214,8580,2025-06-03,04
-01,04,Almería,2025T1,TODAS,TOTAL JURISDICCIONES,65,75798,36228,29260,83262,2025-06-03,04
 01,04,Almería,2025T2,Civil,A.P. Secciones Civiles,1,2873,1003,722,3154,2025-09-24,04
 01,04,Almería,2025T2,Civil,A.P. Secciones Mixtas,0,,,,,2025-09-24,04
 01,04,Almería,2025T2,Civil,En Tramite Al Órganos En Tramite Al Final Del Año: 2025 Trimestre 2 al 2 Inicio Del Ingresados Resueltos Periodo Periodo Media x Media x Media x Nº Asuntos Nº Asuntos Nº Asuntos Nº Asuntos Nº Órgano Órgano Órgano Jdos. 1ª Instancia,9,21887,3543,5133,20297,2025-09-24,04
@@ -4053,6 +4029,30 @@ comunidad,provincia_cgpj,nombre_cgpj,periodo,jurisdiccion,fila,organos,pend_ini,
 11,06,Badajoz,2024T4,Civil,Jdos. de Menores,1,0,0,0,0,2025-02-27,06
 11,06,Badajoz,2024T4,Civil,Jdos. de lo Mercantil,2,688,259,190,763,2025-02-27,06
 11,06,Badajoz,2024T4,Civil,TOTAL,39,25527,12097,11394,26322,2025-02-27,06
+11,06,Badajoz,2025A,Civil,A.P. Secciones Civiles,1,1380,2137,1791,1726,2026-03-17,06
+11,06,Badajoz,2025A,Civil,A.P. Secciones Mixtas,1,434,1132,678,888,2026-03-17,06
+11,06,Badajoz,2025A,Civil,Jdos. 1ª Instancia,7,6857,11461,12373,6083,2026-03-17,06
+11,06,Badajoz,2025A,Civil,Jdos. 1ª Instª. e Instr./Secc. Civil y de Inst.,25,16096,21844,22709,15075,2026-03-17,06
+11,06,Badajoz,2025A,Civil,Jdos. Familia,1,545,1215,1242,490,2026-03-17,06
+11,06,Badajoz,2025A,Civil,Jdos. Violencia contra la mujer/Secc Viol.,14,247,302,261,269,2026-03-17,06
+11,06,Badajoz,2025A,Civil,Jdos. de lo Mercantil,2,763,1059,869,946,2026-03-17,06
+11,06,Badajoz,2025A,Civil,TI Jdos. de Menores,1,0,0,0,0,2026-03-17,06
+11,06,Badajoz,2025A,Civil,TOTAL,39,26322,39150,39923,25477,2026-03-17,06
+11,06,Badajoz,2025A,Cont.-Admva.,Jdos Cont.-Admvo.,4,458,878,865,484,2026-03-17,06
+11,06,Badajoz,2025A,Cont.-Admva.,TOTAL,4,458,878,865,484,2026-03-17,06
+11,06,Badajoz,2025A,Penal,A.P. Secciones Mixtas,1,185,821,746,263,2026-03-17,06
+11,06,Badajoz,2025A,Penal,A.P. Secciones Penales,1,133,1198,1244,87,2026-03-17,06
+11,06,Badajoz,2025A,Penal,Jdos. 1ª Instª. e Instr./Secc. Civil y de Inst.,25,8186,20233,19056,9335,2026-03-17,06
+11,06,Badajoz,2025A,Penal,Jdos. Instrucción,4,2272,10513,10605,2289,2026-03-17,06
+11,06,Badajoz,2025A,Penal,Jdos. de Menores,1,174,364,337,201,2026-03-17,06
+11,06,Badajoz,2025A,Penal,Jdos. de lo Penal,5,1483,1853,1768,1646,2026-03-17,06
+11,06,Badajoz,2025A,Penal,Jdos. de lo Penal de Ejecutorias,0,,,,,2026-03-17,06
+11,06,Badajoz,2025A,Penal,TI Jdos. Violencia contra la mujer/Secc Viol.,14,1125,2590,2343,1392,2026-03-17,06
+11,06,Badajoz,2025A,Penal,TOTAL,38,13558,37572,36099,15213,2026-03-17,06
+11,06,Badajoz,2025A,Social,Jdos. De lo Social de Ejecuciones,0,,,,,2026-03-17,06
+11,06,Badajoz,2025A,Social,Jdos. de lo Social,5,5240,4676,5005,4866,2026-03-17,06
+11,06,Badajoz,2025A,Social,TOTAL,5,5240,4676,5005,4866,2026-03-17,06
+11,06,Badajoz,2025A,TODAS,TOTAL JURISDICCIONES,58,45578,82276,81892,46040,2026-03-17,06
 11,06,Badajoz,2025T1,Civil,A.P. Secciones Civiles,1,1380,560,539,1401,2025-06-03,06
 11,06,Badajoz,2025T1,Civil,A.P. Secciones Mixtas,1,434,275,194,515,2025-06-03,06
 11,06,Badajoz,2025T1,Civil,En Tramite Al Órganos En Tramite Al Final Del Año: 2025 Trimestre 1 al 1 Inicio Del Ingresados Resueltos Periodo Periodo Media x Media x Media x Nº Asuntos Nº Asuntos Nº Asuntos Nº Asuntos Nº Órgano Órgano Órgano Jdos. 1ª Instancia,7,6857,5161,3819,8026,2025-06-03,06
@@ -13867,6 +13867,30 @@ comunidad,provincia_cgpj,nombre_cgpj,periodo,jurisdiccion,fila,organos,pend_ini,
 17,20,Gipuzkoa,2025A,Social,Jdos. de lo Social,6,4067,4781,5029,3780,2026-03-17,20
 17,20,Gipuzkoa,2025A,Social,TOTAL,6,4067,4781,5029,3780,2026-03-17,20
 17,20,Gipuzkoa,2025A,TODAS,TOTAL JURISDICCIONES,51,48486,70687,71037,48655,2026-03-17,20
+17,20,Gipuzkoa,2025T1,Civil,A.P. Secciones Civiles,1,2209,618,334,2481,2025-06-04,20
+17,20,Gipuzkoa,2025T1,Civil,A.P. Secciones Mixtas,0,,,,,2025-06-04,20
+17,20,Gipuzkoa,2025T1,Civil,En Tramite Al Órganos En Tramite Al Final Del Año: 2025 Trimestre 1 al 1 Inicio Del Ingresados Resueltos Periodo Periodo Media x Media x Media x Nº Asuntos Nº Asuntos Nº Asuntos Nº Asuntos Nº Órgano Órgano Órgano Jdos. 1ª Instancia,6,17490,4590,4235,17959,2025-06-04,20
+17,20,Gipuzkoa,2025T1,Civil,Jdos. 1ª Instª. e Instr.,17,7120,3483,2787,7751,2025-06-04,20
+17,20,Gipuzkoa,2025T1,Civil,Jdos. Familia,2,537,1161,951,747,2025-06-04,20
+17,20,Gipuzkoa,2025T1,Civil,Jdos. Violencia contra la mujer,6,211,133,98,246,2025-06-04,20
+17,20,Gipuzkoa,2025T1,Civil,Jdos. de Menores,1,0,0,0,0,2025-06-04,20
+17,20,Gipuzkoa,2025T1,Civil,Jdos. de lo Mercantil,2,368,271,327,311,2025-06-04,20
+17,20,Gipuzkoa,2025T1,Civil,TOTAL,30,27935,10256,8732,29495,2025-06-04,20
+17,20,Gipuzkoa,2025T1,Cont.-Admva.,Jdos Cont.-Admvo.,3,1092,321,700,723,2025-06-04,20
+17,20,Gipuzkoa,2025T1,Cont.-Admva.,TOTAL,3,1092,321,700,723,2025-06-04,20
+17,20,Gipuzkoa,2025T1,Penal,A.P. Secciones Mixtas,0,,,,,2025-06-04,20
+17,20,Gipuzkoa,2025T1,Penal,A.P. Secciones Penales,2,672,511,443,725,2025-06-04,20
+17,20,Gipuzkoa,2025T1,Penal,Jdos. 1ª Instª. e Instr.,17,6606,2794,2698,6741,2025-06-04,20
+17,20,Gipuzkoa,2025T1,Penal,Jdos. Instrucción,5,4122,4186,4441,3983,2025-06-04,20
+17,20,Gipuzkoa,2025T1,Penal,Jdos. Violencia contra la mujer,6,923,709,712,920,2025-06-04,20
+17,20,Gipuzkoa,2025T1,Penal,Jdos. de Menores,1,177,85,144,118,2025-06-04,20
+17,20,Gipuzkoa,2025T1,Penal,Jdos. de lo Penal,4,2892,813,642,3074,2025-06-04,20
+17,20,Gipuzkoa,2025T1,Penal,Jdos. de lo Penal de Ejecutorias,1,,,,,2025-06-04,20
+17,20,Gipuzkoa,2025T1,Penal,TOTAL,31,15392,9098,9080,15561,2025-06-04,20
+17,20,Gipuzkoa,2025T1,Social,Jdos. De lo Social de Ejecuciones,0,,,,,2025-06-04,20
+17,20,Gipuzkoa,2025T1,Social,Jdos. de lo Social,6,4067,1341,1462,3972,2025-06-04,20
+17,20,Gipuzkoa,2025T1,Social,TOTAL,6,4067,1341,1462,3972,2025-06-04,20
+17,20,Gipuzkoa,2025T1,TODAS,TOTAL JURISDICCIONES,51,48486,21016,19974,49751,2025-06-04,20
 17,20,Gipuzkoa,2025T2,Civil,A.P. Secciones Civiles,1,2481,630,376,2740,2025-09-25,20
 17,20,Gipuzkoa,2025T2,Civil,A.P. Secciones Mixtas,0,,,,,2025-09-25,20
 17,20,Gipuzkoa,2025T2,Civil,En Tramite Al Órganos En Tramite Al Final Del Año: 2025 Trimestre 2 al 2 Inicio Del Ingresados Resueltos Periodo Periodo Media x Media x Media x Nº Asuntos Nº Asuntos Nº Asuntos Nº Asuntos Nº Órgano Órgano Órgano Jdos. 1ª Instancia,6,17959,3215,3506,17666,2025-09-25,20
