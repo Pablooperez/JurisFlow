@@ -1,417 +1,409 @@
 provincia,area,var,origen,order,seasonal_order,aic,converged,fallback,ets_fallback,avisos,segundos
-01,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-33.625180627744925,True,False,False,,0.431664949999913
-01,civil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-25.883149894112258,True,False,False,,0.30079240899999604
-01,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",72.26268593592705,True,False,False,,0.670553831999996
-01,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",28.202068854359876,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.30946182200000294
-01,mercantil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",35.88575957970019,True,False,False,,0.5046177340000213
-01,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",36.04237740613383,True,False,False,,0.19890829300015866
-01,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-25.806935354344354,True,False,False,,0.44652182999993784
-01,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-63.31734134905231,True,False,False,,0.36705699000003733
-02,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-30.307364088905118,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.2906948550000834
-02,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-60.83964243196715,True,False,False,,0.27224252999985765
-02,contencioso,ingresados,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",-13.154424472231476,True,False,False,"(1, 0, 0)(0, 1, 1, 4): 1 avisos de convergencia",0.5916120520000732
-02,contencioso,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",2.230639438374193,True,False,False,,0.24267539600009513
-02,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",98.33717453836435,True,False,False,,0.3027229739998347
-02,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",60.05348381594748,True,False,False,,0.34200942999996187
-02,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",6.396677057275864,True,False,False,,0.2916413880000164
-02,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-18.448789850431034,True,False,False,,0.3065855669999564
-03,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-66.32601645746999,True,False,False,,0.25348409899993385
-03,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-99.54040962800961,True,False,False,,0.3979008869998779
-03,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-7.503076711527438,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.2690626410001187
-03,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-17.561365610665515,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.3954528729998401
-03,mercantil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-28.465324273530015,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.3256400619998203
-03,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-41.69777469683871,True,False,False,,0.2587830559998565
-03,social,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-78.99085567838172,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.29312983899990286
-03,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-46.64178824645415,True,False,False,,0.3359062960000756
-04,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-41.60553704904646,True,False,False,,0.26626575800014507
-04,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 0, 4)",-88.86170070740073,True,False,False,,0.25615225799992913
-04,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",37.404955525617794,True,False,False,,0.32476906300007613
-04,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-19.596386488057153,True,False,False,,0.2768739599998753
-04,mercantil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",46.98904180885995,True,False,False,,0.19120553200014
-04,mercantil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",56.473383815667546,True,False,False,,0.31077781699991647
-04,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-49.8199926104462,True,False,False,,0.26431081700002323
-04,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-47.104174331969276,True,False,False,,0.2348720739998953
-05,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-5.378061588171764,True,False,False,,0.21164413099995727
-05,civil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-18.25939540902266,True,False,False,,0.21627660000012838
-05,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-10.852345291062072,True,False,False,,0.40500237999981437
-05,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-16.563169438062506,True,False,False,,0.21046387700016567
-05,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",82.69316905006252,True,False,False,,0.2544016310000643
-05,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 0, 4)",72.45607466352898,True,False,False,,0.16018147200020394
-05,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-24.684871572866577,True,False,False,,0.23498985200012612
-05,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",69.68497790139827,True,False,False,,0.3081984680000005
-06,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-39.61085306557419,True,False,False,,0.2871649860001071
-06,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-88.22317137604772,True,False,False,,0.28890636899996025
-06,contencioso,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-3.7889679993805156,True,False,False,,0.23386643499998172
-06,contencioso,resueltos,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",-38.64270888794854,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.27364972600003057
-06,mercantil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",23.53244985752512,True,False,False,,0.3259377939998558
-06,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",5.359376541117788,True,False,False,,0.33983928599991486
-06,social,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-41.8766376404402,True,False,False,"(0, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia | (1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.3001572529999521
-06,social,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-63.70439299079915,True,False,False,,0.30755916499992964
-07,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-60.38785867343579,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.28081608799993774
-07,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-109.58167000169335,True,False,False,,0.43338751900000716
-07,contencioso,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-25.863751482830764,True,False,False,,0.3011768020001
-07,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-34.30741631821526,True,False,False,,0.2280499629998758
-07,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-1.138373521827221,True,False,False,,0.26774944300018433
-07,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-1.1375623124751897,True,False,False,,0.28337247600006776
-07,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-75.54391964679763,True,False,False,,0.28087576899997657
-07,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-69.20120706709696,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.33962324599997373
-08,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-61.86684007550946,True,False,False,,0.27136236100000133
-08,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-115.04571295516186,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.32841209499997603
-08,contencioso,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-69.22737182176802,True,False,False,,0.28515757699983624
-08,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-58.29987233338191,True,False,False,,0.4377367150000282
-08,mercantil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",5.48332833682127,True,False,False,,0.28448794699988866
-08,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-7.865556101373286,True,False,False,,0.24612953899986678
-08,social,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-112.13148737653758,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.3657546150000144
-08,social,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-118.2810165336532,True,False,False,,0.3620545580001817
-09,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-37.84380578004367,True,False,False,,0.23228545699998904
-09,civil,resueltos,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",-68.99235539036593,True,False,False,,0.27871600299999955
-09,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",22.236771274678603,True,False,False,,0.278599659000065
-09,contencioso,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",3.3042396458985372,True,False,False,,0.26046650600005705
-09,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",44.72536145363894,True,False,False,,0.27202789100010705
-09,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",34.030422045440794,True,False,False,,0.21135554700003922
-09,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-11.98750333297927,True,False,False,,0.2726375909999206
-09,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-31.234649593481777,True,False,False,,0.34903779100000065
-10,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-45.627431217554815,True,False,False,,0.22907692099988708
-10,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-73.3538849238765,True,False,False,,0.29605350599990743
-10,contencioso,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-4.091073067072141,True,False,False,,0.31027283100002023
-10,contencioso,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",18.597890008869285,True,False,False,"(1, 0, 0)(0, 1, 1, 4): 1 avisos de convergencia",0.28692906100013715
-10,mercantil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",96.9679271640512,True,False,False,,0.19364247899989095
-10,mercantil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",73.36106259320425,True,False,False,,0.306280341000047
-10,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-26.022831687504024,True,False,False,,0.2559002089999467
-10,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-39.58696102273082,True,False,False,,0.24184647100014445
-11,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-45.59607644703132,True,False,False,,0.27851295300001766
-11,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-92.41995536040578,True,False,False,,0.24804035200008911
-11,contencioso,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",35.7630977902292,True,False,False,,0.32391003599991564
-11,contencioso,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",17.830226448741186,True,False,False,,0.23353629300004286
-11,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",54.33764884119126,True,False,False,,0.26324356800000714
-11,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",4.615051020719485,True,False,False,"(0, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.26674496200007525
-11,social,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-30.25356391714933,True,False,False,,0.2692695210000693
-11,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-30.915039144741982,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.3065100680000796
-12,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-51.56421181965849,True,False,False,,0.22748639999986153
-12,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-88.96248280680356,True,False,False,,0.2627132459999757
-12,contencioso,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-5.875399030208033,True,False,False,,0.27463536100003694
-12,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",30.13820621201881,True,False,False,,0.29791112500015515
-12,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",9.47279071197402,True,False,False,,0.2728063790000306
-12,mercantil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",41.327456611756155,True,False,False,,0.20208131699996557
-12,social,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-31.694399606058774,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.2785894720000215
-12,social,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-61.63997551288216,True,False,False,,0.2843735890000971
-13,civil,ingresados,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",-52.67220617009139,True,False,False,,0.27468089800004236
-13,civil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-84.49649836509569,True,False,False,,0.29121669800019845
-13,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",6.680282464803626,True,False,False,,0.2323234279999724
-13,contencioso,resueltos,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",-6.330008347663602,True,False,False,,0.35442424500001835
-13,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",75.50456947519727,True,False,False,,0.23180070100011108
-13,mercantil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",42.193868053830954,True,False,False,,0.2172407849998308
-13,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-31.53421646393734,True,False,False,,0.38599083700000847
-13,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-47.75137210342108,True,False,False,,0.37455984799998987
-14,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-49.766708639618635,True,False,False,,0.24712989099998595
-14,civil,resueltos,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",-87.8951000463652,True,False,False,,0.2610287840000183
-14,contencioso,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-0.5407831939429162,True,False,False,,0.3120158239999
-14,contencioso,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-15.046247658346214,True,False,False,,0.3576181789999282
-14,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",50.777784974608174,True,False,False,,0.308884111999987
-14,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",28.71889717922996,True,False,False,,0.2709558050000851
-14,social,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-36.692287408080595,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.38595277500007796
-14,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-64.81765729732352,True,False,False,,0.29275129300003755
-15,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-30.548006057383148,True,False,False,,0.28696929099987756
-15,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-52.98026089116407,True,False,False,,0.3110135460001402
-15,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-13.246259911124952,True,False,False,,0.2916180249999343
-15,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-10.72407483163041,True,False,False,,0.2963526710000224
-15,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-11.54293530227801,True,False,False,,0.25431530500009103
-15,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",40.05654882008388,True,False,False,,0.2193829679999908
-15,social,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-61.70369428012616,True,False,False,,0.2946653870001228
-15,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-68.63402995242828,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.38599778799994056
-16,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-35.55142894551449,True,False,False,,0.2330954760000168
-16,civil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-62.70476072694349,True,False,False,,0.3013402070000666
-16,contencioso,ingresados,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",2.749883261434727,True,False,False,,0.28050016399993183
-16,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",19.11867303595069,True,False,False,,0.3267643889998908
-16,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",64.07909932865226,True,False,False,,0.28635020600017924
-16,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",53.348797433193994,True,False,False,,0.1990582450000602
-16,social,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-18.01470913029763,True,False,False,,0.23661415099991245
-16,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",23.672875613166745,True,False,False,,0.3656880050000382
-17,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-47.1989031072025,True,False,False,,0.2966754670001137
-17,civil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-96.56315427182211,True,False,False,,0.31020874499995443
-17,contencioso,ingresados,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",-33.98771688238782,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.2870897000000241
-17,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-28.15981806432208,True,False,False,,0.23816938700019818
-17,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",89.57523714292095,True,False,False,,0.24626533300011033
-17,mercantil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",64.22434554561512,True,False,False,,0.17472725800007538
-17,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-75.89523833173915,True,False,False,,0.29184995099990374
-17,social,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-93.00301176484597,True,False,False,"(1, 0, 0)(0, 1, 1, 4): 1 avisos de convergencia",0.31643084200004523
-18,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-42.99383306798042,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.31797313600009147
-18,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-74.8837505017647,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.32914989899995817
-18,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",44.275901276727694,True,False,False,,0.2944908519998535
-18,contencioso,resueltos,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",29.71144283748982,True,False,False,,0.32800374299995383
-18,mercantil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",31.5650268714239,True,False,False,,0.19338995099997192
-18,mercantil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",10.357995587087933,True,False,False,,0.24548264400004882
-18,social,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-57.903737917050634,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.3439733770001112
-18,social,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-65.02856965039994,True,False,False,"(1, 0, 0)(0, 1, 1, 4): 1 avisos de convergencia",0.440881784000112
-19,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",12.087657586836837,True,False,False,,0.23139717599997311
-19,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-42.78766532469236,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.3402565709998271
-19,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",46.4097775487194,True,False,False,,0.2799665630000163
-19,contencioso,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",47.32164838781872,True,False,False,,0.2662983190000432
-19,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",96.1288075026023,True,False,False,,0.18376892599985695
-19,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",57.53450170877554,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.272181436999972
-19,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-30.64793941914359,True,False,False,,0.30065813299984256
-19,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-5.265089657111215,True,False,False,,0.2510451930002091
-20,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-61.0158414506371,True,False,False,,0.3053790039998603
-20,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-99.45753215541998,True,False,False,,0.26842557300005865
-20,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",3.121029329463026,True,False,False,,0.34346781099998225
-20,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-2.5253769542201834,True,False,False,,0.3310429769999246
-20,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",11.439972011988964,True,False,False,,0.22406378400000904
-20,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-1.7184754994477345,True,False,False,"(1, 0, 0)(0, 1, 0, 4): 1 avisos de convergencia",0.23976497000012387
-20,social,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-50.161784536180484,True,False,False,,0.2899895140001263
-20,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-59.279216399649854,True,False,False,,0.35218867200001114
-21,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-26.028557016734695,True,False,False,,0.2476413510000839
-21,civil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-92.20743716689599,True,False,False,,0.32562830799997755
-21,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",49.31761209337997,True,False,False,,0.2719694919999256
-21,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",41.82140068848758,True,False,False,,0.19842162500003724
-21,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",51.31704933652957,True,False,False,,0.29211878699993576
-21,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",72.30678395353429,True,False,False,,0.16178331200012508
-21,social,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-27.841935889371904,True,False,False,,0.2524031789998844
-21,social,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-59.94671644842035,True,False,False,,0.25616773699994155
-22,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-63.728476860043045,True,False,False,,0.27214546499999415
-22,civil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-71.47870930725097,True,False,False,,0.2677637889999005
-22,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-0.03394332457302518,True,False,False,,0.3153897910001433
-22,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",8.988758939553595,True,False,False,,0.2478867719999016
-22,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",76.96738192907465,True,False,False,,0.3036389470000813
-22,mercantil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",27.30186948711146,True,False,False,,0.29586086900008013
-22,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-29.77581505502659,True,False,False,,0.2824198680000336
-22,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-31.710939517800263,True,False,False,,0.24920084800010045
-23,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-37.70657164751078,True,False,False,,0.2641024179999931
-23,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-91.68045733393836,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.41002847400000064
-23,contencioso,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",15.580035501109444,True,False,False,,0.21036571500007994
-23,contencioso,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",9.065887775187967,True,False,False,,0.2398645690000194
-23,mercantil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",54.50758495498082,True,False,False,,0.17768839299992578
-23,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",55.303238145978995,True,False,False,,0.18817847999980586
-23,social,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-54.58001364885915,True,False,False,,0.2701632640000753
-23,social,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-71.40612423148472,True,False,False,,0.282011533000059
-24,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-17.42836454441798,True,False,False,"(1, 0, 0)(0, 1, 0, 4): 1 avisos de convergencia",0.33270651399993767
-24,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-67.41787987320761,True,False,False,,0.27614754000001085
-24,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-19.285465143747587,True,False,False,,0.2858579759999884
-24,contencioso,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",5.6079657853436276,True,False,False,,0.210980802999984
-24,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",77.79891770346444,True,False,False,,0.38490248199991584
-24,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",62.87362430736924,True,False,False,,0.35168511099982425
-24,social,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-14.485277277423478,True,False,False,,0.38043844300000274
-24,social,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-42.718579530802096,True,False,False,,0.3847389939999175
-25,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-48.89405291043957,True,False,False,,0.32486823800013553
-25,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 0, 4)",-96.28974693266117,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.31967771700010417
-25,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-28.650064975698733,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.2695989619999182
-25,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",22.638206526595134,True,False,False,,0.24340927499997633
-25,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",41.674004773024436,True,False,False,,0.23165345999996134
-25,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",20.000477587889975,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.34914370800015604
-25,social,ingresados,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",-44.62988481634441,True,False,False,,0.34047246000000086
-25,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-33.57585241508726,True,False,False,,0.2521223580001788
-26,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-7.562374582257348,True,False,False,,0.23548073599999952
-26,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-20.637469149783325,True,False,False,,0.2269102280001789
-26,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",33.82783626719073,True,False,False,,0.2730480049999642
-26,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-15.180163731364779,True,False,False,,0.24971805399991354
-26,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",41.86121416384062,True,False,False,,0.29889449400002377
-26,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",28.82319183442018,True,False,False,,0.19345928600000661
-26,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-50.67992831138844,True,False,False,,0.2980535599999712
-26,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-14.253653334995146,True,False,False,,0.264275213000019
-27,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-51.42950032965906,True,False,False,,0.22153920599998855
-27,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-90.25944323815574,True,False,False,,0.3247776430000613
-27,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-3.093194067210396,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.36544320900020466
-27,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-6.117130969229388,True,False,False,,0.27560641500008387
-27,mercantil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",46.830300313697364,True,False,False,,0.27527767000015047
-27,mercantil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",30.37768320321569,True,False,False,,0.1975827809999373
-27,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-36.700981644547745,True,False,False,,0.22957691299984617
-27,social,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-27.129198045583827,True,False,False,,0.23228013899984035
-28,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-37.487849821300294,True,False,False,,0.27399131300012414
-28,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-106.87256203510962,True,False,False,,0.35507296099990526
-28,contencioso,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-3.103736810638784,True,False,False,,0.25181707100000494
-28,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-55.98187772603968,True,False,False,,0.3061186649999854
-28,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",22.109471242924663,True,False,False,,0.33279091600002175
-28,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-39.03719721096387,True,False,False,,0.24868497800002842
-28,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-61.79602209609925,True,False,False,,0.24461787000018376
-28,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-109.53694271399189,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.37537475399994946
-29,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-62.303600918200004,True,False,False,,0.2648465980000765
-29,civil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-104.88675289671754,True,False,False,,0.3156788429998869
-29,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",5.915395421127026,True,False,False,,0.2863668059999327
-29,contencioso,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-19.816127500027303,True,False,False,,0.2437183519998598
-29,mercantil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",25.772938060017843,True,False,False,,0.2649957059998087
-29,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-11.883153191655222,True,False,False,,0.2288365120000435
-29,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-38.533979350873054,True,False,False,,0.25640033300010145
-29,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-99.7750843404433,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.3214312190000328
-30,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-43.88022247846344,True,False,False,,0.21152534899988495
-30,civil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-79.4227317441763,True,False,False,,0.346239450999974
-30,contencioso,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-43.14106355812573,True,False,False,"(0, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.3047721160000947
-30,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-55.97726547494598,True,False,False,,0.31301946100006717
-30,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",0.45266187955982495,True,False,False,,0.2791996480000307
-30,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-10.898670954919115,True,False,False,,0.23026034899999104
-30,social,ingresados,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",-21.797451281988295,True,False,False,,0.23376494700005424
-30,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-49.911823807177925,True,False,False,,0.35919375299999956
-31,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-47.187930654662,True,False,False,,0.22876225899995006
-31,civil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-78.46796215682735,True,False,False,,0.27369596299990917
-31,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-22.79106461390036,True,False,False,,0.22366620200000398
-31,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 0, 4)",-2.9165179409544795,True,False,False,,0.20465243499984354
-31,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",10.111274702674658,True,False,False,,0.26707225199993445
-31,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",59.67370160383782,True,False,False,,0.20652697800005626
-31,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-43.67910614768156,True,False,False,,0.276471082000171
-31,social,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-56.10528838348782,True,False,False,,0.30194995200008634
-32,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-48.34060841123624,True,False,False,,0.2795588609999413
-32,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-33.33813729686895,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.35591798799987373
-32,contencioso,ingresados,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",5.0456609302368856,True,False,False,,0.2592479509999066
-32,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",1.1260012189108197,True,False,False,,0.33817258299995956
-32,mercantil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",42.325552087434964,True,False,False,,0.2504994539999643
-32,mercantil,resueltos,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",42.48225801876628,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.24847333499997148
-32,social,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-51.324755516528796,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.4380348470001536
-32,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-34.126505137457684,True,False,False,,0.3247874429998774
-33,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-43.703603595109726,True,False,False,,0.23827131699999882
-33,civil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-76.86792610047789,True,False,False,,0.2897163539998928
-33,contencioso,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-23.023199797417902,True,False,False,,0.3244848389999788
-33,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-10.287407960072024,True,False,False,,0.3577425379999113
-33,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",21.12901743146947,True,False,False,,0.25875549900001715
-33,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-14.857484982232343,True,False,False,,0.1918660720000389
-33,social,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-40.8458133659572,True,False,False,,0.2641086539999833
-33,social,resueltos,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",-66.85122731027744,True,False,False,"(1, 0, 0)(0, 1, 1, 4): 1 avisos de convergencia",0.4288890259999789
-34,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-31.071521297938766,True,False,False,,0.32935089099987636
-34,civil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-42.776391833290084,True,False,False,"(1, 0, 0)(0, 1, 1, 4): 1 avisos de convergencia",0.32788244699986535
-34,contencioso,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",25.272608250089075,True,False,False,,0.3064532579999195
-34,contencioso,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",16.88293815646008,True,False,False,,0.2605366849998063
-34,mercantil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",111.6397795982023,True,False,False,,0.31205152199981967
-34,mercantil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",87.37154821358055,True,False,False,,0.3021209009998529
-34,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-35.814163824572184,True,False,False,,0.2793796309999834
-34,social,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-7.6745516212327765,True,False,False,,0.4171616680000625
-35,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-51.552026140532085,True,False,False,,0.4579987130000518
-35,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-79.32476569724511,True,False,False,,0.28651295700001356
-35,contencioso,ingresados,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",-15.424987779250863,True,False,False,,0.2365637279999646
-35,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-24.794611938515786,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.29177489300013804
-35,mercantil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-20.69699731004139,True,False,False,,0.38985910099995635
-35,mercantil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",11.920090228705849,True,False,False,,0.27639243899989197
-35,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-67.46732034904375,True,False,False,,0.2547800190000089
-35,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-60.054612500721205,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.31475851799996235
-36,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-64.2097075399769,True,False,False,,0.22400167600017085
-36,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-58.74965889516214,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.36639291999995294
-36,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-40.41009072011797,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.468880456000079
-36,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-18.789907704483664,True,False,False,,0.24638758400010374
-36,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",41.414525835564135,True,False,False,,0.2923622969999542
-36,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",8.90583764003808,True,False,False,,0.20229641200012338
-36,social,ingresados,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",-72.87153574788174,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.3372443299999759
-36,social,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-64.37975315094803,True,False,False,,0.34124098699999195
-37,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-66.9118266955357,True,False,False,,0.24514759799990316
-37,civil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-55.97429006028675,True,False,False,,0.3410750639998241
-37,contencioso,ingresados,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",8.05861832874509,True,False,False,,0.4066145039998901
-37,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-23.14389445023281,True,False,False,,0.2301101010000366
-37,mercantil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",76.82739538743938,True,False,False,,0.2378898649999428
-37,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",69.38949659066532,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.32435215100008463
-37,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-43.77765208835127,True,False,False,,0.26924836900002447
-37,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-26.472699642026818,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.30964569799994024
-38,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-46.663225056524425,True,False,False,,0.298820878000015
-38,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-86.59301289621828,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.32484030599994185
-38,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",35.617171454838996,True,False,False,,0.2174134460001369
-38,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",6.064514698806292,True,False,False,,0.2571561190000011
-38,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",2.5579149400759906,True,False,False,,0.24813234499993087
-38,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",18.715193464987394,True,False,False,,0.20982552099985696
-38,social,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-69.56120190307261,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.31723364200001924
-38,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-56.15480920262061,True,False,False,,0.26903240100000403
-39,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-55.39176425694064,True,False,False,,0.2617982680001205
-39,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-83.76511520246326,True,False,False,,0.2750290930000574
-39,contencioso,ingresados,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",-35.23564127745124,True,False,False,"(1, 0, 0)(0, 1, 1, 4): 1 avisos de convergencia",0.5065600989998984
-39,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-20.428232004616454,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.36015786500001923
-39,mercantil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",21.50542542089167,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.30999112799986506
-39,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",39.86190066823788,True,False,False,,0.3132195750001756
-39,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-28.79411012906342,True,False,False,,0.22804796400009764
-39,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-71.61362399663118,True,False,False,,0.30988689600008
-40,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-11.335947761988251,True,False,False,,0.24825652399999854
-40,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-50.464736039679515,True,False,False,"(1, 0, 0)(0, 1, 0, 4): 1 avisos de convergencia",0.38095967400022346
-40,contencioso,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",6.22966532389675,True,False,False,,0.2559778549998555
-40,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",28.17221131714623,True,False,False,,0.19602605099998982
-40,mercantil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",93.22895367016153,True,False,False,,0.29411160299991934
-40,mercantil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",84.95750765620147,True,False,False,,0.35219273300003806
-40,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",1.834784583672672,True,False,False,,0.2537509310000132
-40,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",25.413155030611463,True,False,False,,0.22803260499995304
-41,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-68.29778107332547,True,False,False,,0.27406874300004347
-41,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-108.49280881944362,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.3379903990000912
-41,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-18.940217532057467,True,False,False,,0.22827179000000797
-41,contencioso,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-54.524258310962125,True,False,False,,0.27307176599993
-41,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",1.224674744417511,True,False,False,,0.21904286499989212
-41,mercantil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-1.923748448841712,True,False,False,,0.24714285899995048
-41,social,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-51.69736870390308,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia | (1, 0, 0)(0, 1, 0, 4): 1 avisos de convergencia",0.39763505000018995
-41,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-76.16691714607029,True,False,False,,0.4033667979999791
-42,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-51.40087272346845,True,False,False,,0.2544779209999888
-42,civil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-68.59148993016618,True,False,False,"(1, 0, 0)(0, 1, 1, 4): 1 avisos de convergencia",0.42209776599997895
-42,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",49.15826333216158,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.265948723000065
-42,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",62.79856776524896,True,False,False,,0.19990617899998142
-42,mercantil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",116.59530042221454,True,False,False,,0.3349815760000183
-42,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",59.862373234386716,True,False,False,,0.23278523099997983
-42,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-23.698068905168356,True,False,False,,0.23070163800002774
-42,social,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-5.4439694643077505,True,False,False,,0.25890443100001903
-43,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-46.8580181553635,True,False,False,,0.3199011149999933
-43,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-99.6911681232636,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.41601310300006844
-43,contencioso,ingresados,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",-45.90960260298279,True,False,False,"(1, 0, 0)(0, 1, 1, 4): 1 avisos de convergencia | (1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.3945239439999568
-43,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-29.934274255465425,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.3586137570000574
-43,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",49.54144435109218,True,False,False,,0.3078709849999086
-43,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",30.471109902697744,True,False,False,,0.21957246800002395
-43,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-86.12870515467425,True,False,False,,0.3010527110000112
-43,social,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-106.91387426395809,True,False,False,,0.3390639550000287
-44,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-48.43568430089212,True,False,False,,0.24752803199999107
-44,civil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-43.829264070580614,True,False,False,,0.23762139599989496
-44,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",29.372774644795243,True,False,False,,0.3207104610000897
-44,contencioso,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",18.788670492875344,True,False,False,"(0, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.32768051900006867
-44,mercantil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",82.71938781349819,True,False,False,,0.17640576000007968
-44,mercantil,resueltos,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",64.1796288943157,True,False,False,,0.21641576699994403
-44,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",19.783958184525023,True,False,False,,0.3039457740001126
-44,social,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",30.67274745859647,True,False,False,,0.19747082200001387
-45,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-46.562627880688694,True,False,False,,0.19581579200007582
-45,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-76.72870099319901,True,False,False,,0.3801831610001045
-45,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-35.52038190554008,True,False,False,,0.32737604699991607
-45,contencioso,resueltos,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",-24.23163063651762,True,False,False,,0.21568616800004747
-45,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",52.77230326212708,True,False,False,,0.22351012700005413
-45,mercantil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",55.57865442614035,True,False,False,,0.19530991400006315
-45,social,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-33.55594612457666,True,False,False,,0.23115321399995992
-45,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-25.357584416404386,True,False,False,,0.23310497700003907
-46,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-65.39447588906035,True,False,False,,0.26261644900000647
-46,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-96.13624172969637,True,False,False,,0.31479695300004096
-46,contencioso,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-29.545593403784622,True,False,False,,0.20902591599997322
-46,contencioso,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-45.682697658721835,True,False,False,,0.2663670510000884
-46,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-41.03256848110459,True,False,False,,0.31488129500007744
-46,mercantil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-29.04140739960348,True,False,False,,0.24752854400003343
-46,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-88.2759261900001,True,False,False,,0.31146356299996114
-46,social,resueltos,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",-75.97479524823368,True,False,False,,0.30353626599981
-47,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-7.285263730621434,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.2575606539999171
-47,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-53.461267180916806,True,False,False,,0.2675718739999411
-47,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-28.89096749996856,True,False,False,,0.3811494759997913
-47,contencioso,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",12.297832912185097,True,False,False,,0.22315964099993835
-47,mercantil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",59.32032109650058,True,False,False,,0.18128982299981544
-47,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",45.42752709500003,True,False,False,,0.22166964500001995
-47,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-60.455822478125526,True,False,False,,0.26360903199997665
-47,social,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-41.96408060069461,True,False,False,,0.31200814700014234
-48,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-67.81044369672841,True,False,False,,0.35350794299984045
-48,civil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-83.18512835925748,True,False,False,,0.28108470999995916
-48,contencioso,ingresados,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",32.58800319094948,True,False,False,,0.19546655099998134
-48,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",24.541028693293015,True,False,False,,0.335663593000163
-48,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",9.693092644571484,True,False,False,,0.21114963899981376
-48,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",13.18173161713205,True,False,False,,0.2796101860001272
-48,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-57.769666256950984,True,False,False,"(1, 0, 0)(0, 1, 1, 4): 1 avisos de convergencia",0.35558993699987695
-48,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-73.68286752034234,True,False,False,,0.2718333809998512
-49,civil,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-45.54874201777372,True,False,False,,0.2914069569999356
-49,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-55.765787163291606,True,False,False,,0.2790790969997943
-49,contencioso,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",19.52966386267537,True,False,False,,0.32490228300002855
-49,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",38.63583579508064,True,False,False,,0.21274877099995138
-49,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",98.9002042108645,True,False,False,,0.19652700099982212
-49,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 0, 4)",114.63959607219908,True,False,False,,0.30926275799993164
-49,social,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-6.167152610471502,True,False,False,,0.2230638580001596
-49,social,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-21.322004931938,True,False,False,,0.29664716799993585
-50,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-55.796327400969034,True,False,False,,0.2797022239999478
-50,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-69.54863532594642,True,False,False,,0.2635849109999526
-50,contencioso,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-37.56462491241513,True,False,False,,0.2050463900000068
-50,contencioso,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-38.4978240636504,True,False,False,,0.35272284699999545
-50,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",16.705606132908112,True,False,False,,0.347600224999951
-50,mercantil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",6.627528742235144,True,False,False,,0.3498945049998383
-50,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-72.96130114800259,True,False,False,,0.3806308889998036
-50,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-72.80052025835953,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.410781729999826
-51,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-24.5774595708399,True,False,False,,0.23904264499992678
-51,civil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",-33.357340762885705,True,False,False,,0.22596924199979185
-51,contencioso,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",55.91438414749067,True,False,False,,0.19333384600008685
-51,contencioso,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",66.85740449434618,True,False,False,,0.3109637599998223
-51,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",108.65469807359767,True,False,False,,0.19194056700007422
-51,mercantil,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",119.97329200100194,True,False,False,,0.2949184480000895
-51,social,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",20.864221294344496,True,False,False,,0.29633685699991474
-51,social,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",23.72679197019124,True,False,False,,0.20740128399984314
-52,civil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",-17.454013401854816,True,False,False,,0.2601868710000872
-52,civil,resueltos,2026Q2,"(0, 0, 1)","(0, 1, 1, 4)",-29.775012433600573,True,False,False,,0.2369947779998256
-52,contencioso,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",53.78257603535423,True,False,False,,0.24175624499980586
-52,contencioso,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",34.098837181850826,True,False,False,,0.19506771900000786
-52,mercantil,ingresados,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",128.62559072347852,True,False,False,,0.2611818759999096
-52,mercantil,resueltos,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",133.2901176553878,True,False,False,,0.20424014699983672
-52,social,ingresados,2026Q2,"(1, 0, 0)","(0, 1, 1, 4)",61.22527117949233,True,False,False,,0.14741996799989465
-52,social,resueltos,2026Q2,"(1, 0, 1)","(0, 1, 1, 4)",63.14840995350284,True,False,False,,0.10686178200012364
+01,civil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-35.60733762984383,True,False,False,,0.3986618290000479
+01,civil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-27.3848614294928,True,False,False,,0.3872893920001843
+01,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",72.42198650964781,True,False,False,,0.4809722630000124
+01,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",29.470132938597175,True,False,False,,0.308228212999893
+01,mercantil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",35.30883702018026,True,False,False,,0.47923188100003244
+01,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",35.518461478493116,True,False,False,,0.2267550870001287
+01,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-27.39336465602974,True,False,False,,0.46654737899984866
+01,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-62.0794629260799,True,False,False,,0.2741657409999334
+02,civil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-35.46814145163905,True,False,False,,0.22678588300004776
+02,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-63.12988087950728,True,False,False,,0.2878380779998224
+02,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-13.07662841820585,True,False,False,,0.32764972299992223
+02,contencioso,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",3.129032584883033,True,False,False,,0.2025638349998644
+02,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",99.12389164004779,True,False,False,,0.25194422899994606
+02,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",60.12962313008977,True,False,False,,0.26446260800003074
+02,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",5.230229148380685,True,False,False,,0.25460757599989847
+02,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-20.118250969333005,True,False,False,,0.24755060999996203
+03,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-64.52043008968462,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.2566305089999332
+03,civil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-102.17140247952774,True,False,False,,0.2624797089999902
+03,contencioso,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-14.283355915180273,True,False,False,,0.217300995999949
+03,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-16.632685306764653,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia | (1, 0, 0)(0, 1, 0, 4): 1 avisos de convergencia",0.35120456000004197
+03,mercantil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-22.432961293570564,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.23887538300004962
+03,mercantil,resueltos,2026Q3,"(0, 0, 1)","(0, 1, 1, 4)",-42.39605094547947,True,False,False,,0.27702739999995174
+03,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-80.24130504120711,True,False,False,,0.2066618239998661
+03,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-48.8723207895123,True,False,False,,0.33694136799999796
+04,civil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-43.36012465896598,True,False,False,,0.2522407869998915
+04,civil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-90.26603471673289,True,False,False,,0.2257158419999996
+04,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",36.85445415814917,True,False,False,,0.3492823070000668
+04,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-20.231026315215107,True,False,False,,0.23979270300014832
+04,mercantil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",47.55126328811098,True,False,False,,0.181157125000027
+04,mercantil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",57.836652815917475,True,False,False,,0.21734072499998547
+04,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-51.67040259051886,True,False,False,,0.20840375900002073
+04,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-48.61896371519882,True,False,False,,0.19831737999993493
+05,civil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-6.485144619279474,True,False,False,,0.20852690600008827
+05,civil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-19.43081392886313,True,False,False,,0.19816550300015479
+05,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-12.3765908695581,True,False,False,,0.3393607289999636
+05,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-17.954638066745726,True,False,False,,0.21318639099990833
+05,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",83.12760516087337,True,False,False,,0.21935131300006105
+05,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 0, 4)",73.47424405202256,True,False,False,,0.1709960040000169
+05,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-25.9133324739999,True,False,False,,0.20403471100007664
+05,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",69.79031827848542,True,False,False,,0.2944330389998413
+06,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-37.38452146192704,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.25046614200005024
+06,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-86.7600275286313,True,False,False,,0.24187271599998894
+06,contencioso,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-4.526817688980337,True,False,False,,0.218269939000038
+06,contencioso,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-39.24369524424247,True,False,False,,0.30711192700005085
+06,mercantil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",23.251091190072515,True,False,False,,0.26100838399997883
+06,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",4.445366935574697,True,False,False,,0.34365672300009464
+06,social,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-42.92872999518551,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.27238809200002834
+06,social,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-65.88669392477365,True,False,False,,0.2218721080000705
+07,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-62.537476214722005,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.2374178899999606
+07,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-108.67282384952118,True,False,False,,0.341789960999904
+07,contencioso,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-27.33985276344486,True,False,False,,0.24483950700005153
+07,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-36.17068419379699,True,False,False,,0.2464772929999981
+07,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-2.4276463917049576,True,False,False,,0.2059918889999608
+07,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-2.387419069840826,True,False,False,,0.2703019900000072
+07,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-46.428756821897004,True,False,False,,0.23198904099990614
+07,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-71.41426320631025,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.32595152600015354
+08,civil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-64.1313575962504,True,False,False,,0.2625401560001137
+08,civil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-119.37148152704785,True,False,False,,0.2984610209998664
+08,contencioso,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-69.8008525674102,True,False,False,,0.22986998800001857
+08,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-60.26288591693226,True,False,False,,0.4143662280000626
+08,mercantil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",4.51120879803855,True,False,False,,0.17450290000010682
+08,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-8.598652751231448,True,False,False,,0.20542036599999847
+08,social,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-114.56173615843684,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.3297734339998897
+08,social,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-121.91837818422567,True,False,False,,0.30008192200011763
+09,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-39.7813948311168,True,False,False,,0.22024093200002426
+09,civil,resueltos,2026Q3,"(0, 0, 1)","(0, 1, 1, 4)",-71.09680853953054,True,False,False,,0.19959814399999232
+09,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",21.684600564750692,True,False,False,,0.1924610680000569
+09,contencioso,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",2.04457042213569,True,False,False,,0.233317869000075
+09,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",44.3405178761071,True,False,False,,0.24777069800006757
+09,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",39.15302915237967,True,False,False,,0.28712992900000245
+09,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-11.032102131892522,True,False,False,,0.27480207100006737
+09,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-24.72667170819885,True,False,False,,0.3086751529999674
+10,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-47.70477374520483,True,False,False,,0.24771269799998663
+10,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-71.82144755063628,True,False,False,,0.26027569899997616
+10,contencioso,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-5.2518462816003275,True,False,False,,0.3024048310001035
+10,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",17.546406563727686,True,False,False,,0.2516449280001325
+10,mercantil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",98.0607057540403,True,False,False,,0.17445104900002661
+10,mercantil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",74.21825121136374,True,False,False,,0.2177866100000756
+10,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-25.783119431170597,True,False,False,,0.24805969499993807
+10,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-41.297313925900504,True,False,False,,0.21361266400003842
+11,civil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-47.68687803271277,True,False,False,,0.2527123519998895
+11,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-95.49460371540701,True,False,False,,0.26727862699999605
+11,contencioso,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",35.13077624312749,True,False,False,,0.2753075840000747
+11,contencioso,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",16.91038668496167,True,False,False,,0.20814832899986868
+11,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",54.094975684924066,True,False,False,,0.3006463159999839
+11,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",4.7484281361471545,True,False,False,,0.18163528900004167
+11,social,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-31.9389586908337,True,False,False,,0.19372679899993273
+11,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-32.81711803056528,True,False,False,"(0, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.3059460990000389
+12,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-51.03239944089214,True,False,False,,0.21577904000014314
+12,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-91.72355468388524,True,False,False,,0.25387429900001734
+12,contencioso,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-7.317037751185978,True,False,False,,0.26282493700000487
+12,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",33.40594537024147,True,False,False,,0.2815921689998504
+12,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",9.060705820712041,True,False,False,,0.2767688690000796
+12,mercantil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",40.95707171818991,True,False,False,,0.1809878659998958
+12,social,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-28.616448974388277,True,False,False,,0.23204178200012393
+12,social,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-64.19031220949161,True,False,False,,0.2754792709999947
+13,civil,ingresados,2026Q3,"(0, 0, 1)","(0, 1, 1, 4)",-54.435734992240114,True,False,False,,0.22825984400014931
+13,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-86.54317842698359,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.2973823600000287
+13,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",15.683534065149065,True,False,False,,0.2172194810000292
+13,contencioso,resueltos,2026Q3,"(0, 0, 1)","(0, 1, 1, 4)",-7.75440382571297,True,False,False,,0.3312744819997988
+13,mercantil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",84.64940725062543,True,False,False,,0.24024523999992198
+13,mercantil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",41.96448367566737,True,False,False,,0.20311327899980824
+13,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-33.536065354252266,True,False,False,,0.36485364899999695
+13,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-49.95533987050534,True,False,False,,0.3715343880001001
+14,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-51.80234630921577,True,False,False,,0.23133593800002927
+14,civil,resueltos,2026Q3,"(0, 0, 1)","(0, 1, 1, 4)",-89.87141096520237,True,False,False,,0.24582128799988823
+14,contencioso,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-1.681398295783925,True,False,False,,0.2612754770000265
+14,contencioso,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-15.226606724767588,True,False,False,,0.35267058599993106
+14,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",50.495947522011626,True,False,False,,0.26154492399996343
+14,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",28.529195458634888,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.2729178930001126
+14,social,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-38.723394292461116,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.3643393019999621
+14,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-66.96748608165743,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.27982766700006323
+15,civil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-31.429187395781824,True,False,False,,0.25680695500000184
+15,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-55.21049325552751,True,False,False,,0.28385564600012003
+15,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-13.953760372451274,True,False,False,,0.2240560010000081
+15,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-11.94107627225543,True,False,False,,0.21297862200003692
+15,mercantil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-7.581120474298695,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.245174765999991
+15,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",39.65268527206236,True,False,False,,0.19758724899998015
+15,social,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-58.77244061957792,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.27500869200002853
+15,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-71.13586727404083,True,False,False,"(0, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.3538775849999638
+16,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-36.90096512329304,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.2760946729999887
+16,civil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-65.13908740177702,True,False,False,,0.2540372839998781
+16,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",1.5922555560344334,True,False,False,"(0, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.3371645359998183
+16,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",20.50200481727132,True,False,False,,0.24046368800009077
+16,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",64.27587957264655,True,False,False,,0.2733162789998005
+16,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",54.24362013751353,True,False,False,,0.19805315100006737
+16,social,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-19.559908635145344,True,False,False,,0.20351676500013127
+16,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",22.86653072396058,True,False,False,,0.4076557480000247
+17,civil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-50.348505984073576,True,False,False,,0.2575605970000652
+17,civil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-100.6212280463827,True,False,False,,0.29714535999983127
+17,contencioso,ingresados,2026Q3,"(0, 0, 1)","(0, 1, 1, 4)",-35.82141838997923,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.25679083700015326
+17,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-28.513637351182858,True,False,False,,0.21318975799999862
+17,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",90.26405479148568,True,False,False,,0.23675205100016683
+17,mercantil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",64.56431160627255,True,False,False,,0.1709743520000302
+17,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-78.43790983905812,True,False,False,,0.20711931200003164
+17,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-95.12557480259886,True,False,False,,0.23915093599998727
+18,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-44.80648288481161,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.2505195050000566
+18,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-77.17830700688549,True,False,False,,0.27621198399992863
+18,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",43.87672064744091,True,False,False,,0.3352904599998965
+18,contencioso,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",34.69698230930604,True,False,False,,0.2718805199999679
+18,mercantil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",31.726932531694406,True,False,False,,0.19446811099987826
+18,mercantil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",9.284353976290932,True,False,False,,0.21082877700018798
+18,social,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-60.033177960637886,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.25308338400009234
+18,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-69.31503735195277,True,False,False,,0.35539446300003874
+19,civil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",11.142116920988679,True,False,False,,0.24654942400002255
+19,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-43.61840230452107,True,False,False,,0.25936356900001556
+19,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",46.186565884546695,True,False,False,,0.252644539999892
+19,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",51.33521451164642,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.25190081000005193
+19,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",96.73222801508534,True,False,False,,0.17943236199994317
+19,mercantil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",58.38596686407264,True,False,False,,0.25284101599982023
+19,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-32.4007040683895,True,False,False,,0.21417718899988358
+19,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-6.199698689897028,True,False,False,,0.271270899000001
+20,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-58.53343089943888,True,False,False,,0.3334848140000304
+20,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-101.1005504359033,True,False,False,,0.21893315500005883
+20,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",3.3824311727274132,True,False,False,,0.2593776710000384
+20,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-3.652021211471249,True,False,False,,0.3749584929998946
+20,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",10.598771188864182,True,False,False,,0.20454431500002102
+20,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-2.084197800101835,True,False,False,,0.20328973900018354
+20,social,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-52.15814628467294,True,False,False,,0.3150706760000048
+20,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-61.67342048332871,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.3274627410000903
+21,civil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-27.649419965977486,True,False,False,,0.24264600600008635
+21,civil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-92.36804772480417,True,False,False,,0.30708692200005316
+21,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",49.37377665968475,True,False,False,,0.2456150569998954
+21,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",51.08848593312956,True,False,False,,0.18170682899994972
+21,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",51.69627367663327,True,False,False,,0.24444887200002086
+21,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",72.52503398358127,True,False,False,,0.1613964240000314
+21,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-28.498587356665453,True,False,False,,0.2075269469999057
+21,social,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-61.7108174225403,True,False,False,,0.2578713510001762
+22,civil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-66.22980008676947,True,False,False,,0.22495709999998326
+22,civil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-74.08424295683724,True,False,False,,0.2442360860000008
+22,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-0.49144722068463764,True,False,False,,0.3054417989999365
+22,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",8.24693367625545,True,False,False,,0.19947142499995607
+22,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",77.45812331245381,True,False,False,,0.230299321000075
+22,mercantil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",26.72275052520782,True,False,False,,0.30649323900001946
+22,social,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-27.708497175891758,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.280043459999888
+22,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-32.36993715383607,True,False,False,,0.25952911599983963
+23,civil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-39.37196723326257,True,False,False,,0.23977225499993438
+23,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-90.44460465070763,True,False,False,,0.2639701729999615
+23,contencioso,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",14.577527478890069,True,False,False,,0.22997012800010452
+23,contencioso,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",8.62634262124471,True,False,False,,0.22628262700004598
+23,mercantil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",54.541595574300466,True,False,False,,0.17864621599983366
+23,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",55.29107259628801,True,False,False,,0.17918970400000944
+23,social,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-56.55065721320574,True,False,False,,0.30270704899999146
+23,social,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-73.03780833271557,True,False,False,,0.28659027000003334
+24,civil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-21.996504368855152,True,False,False,,0.24503237299995817
+24,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-69.75492279802916,True,False,False,,0.2629940799999986
+24,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-20.950510774998893,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.2625172759999259
+24,contencioso,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",4.762147675112782,True,False,False,,0.20107962099996257
+24,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",78.01872817443673,True,False,False,,0.31943742600014957
+24,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",62.932358687760114,True,False,False,,0.3044102510000357
+24,social,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-15.683101640628621,True,False,False,,0.33059939400004623
+24,social,resueltos,2026Q3,"(0, 0, 1)","(0, 1, 1, 4)",-44.289560692903954,True,False,False,,0.2976849119997951
+25,civil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-50.743405279939296,True,False,False,,0.19499624500008395
+25,civil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-106.61635176378992,True,False,False,,0.27971677000005
+25,contencioso,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-30.968843291417336,True,False,False,,0.29366397100011454
+25,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",21.859703983197818,True,False,False,,0.18139008499997544
+25,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",41.57936997897744,True,False,False,,0.2048041309999462
+25,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",19.741533338278465,True,False,False,,0.3161631390000821
+25,social,ingresados,2026Q3,"(0, 0, 1)","(0, 1, 1, 4)",-45.942397461632645,True,False,False,,0.3572202200000447
+25,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-32.86927216402768,True,False,False,,0.2238094210001691
+26,civil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-8.983951223029575,True,False,False,,0.24116305400002602
+26,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-22.190051671654494,True,False,False,,0.2115906139999879
+26,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",33.23345377180219,True,False,False,,0.2685488130000522
+26,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-16.474372124645036,True,False,False,,0.20656983499998205
+26,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",42.5628685959857,True,False,False,,0.2495709170000282
+26,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",34.39566852491652,True,False,False,,0.17221786100003555
+26,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-52.97586449390068,True,False,False,,0.27613649699992493
+26,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-15.80555159177879,True,False,False,,0.2269766399999753
+27,civil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-51.20349647748679,True,False,False,,0.2500110829998903
+27,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-89.9367295334247,True,False,False,,0.23728280299997095
+27,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-4.451725756321652,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.3681625039998835
+27,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-6.8624992894784,True,False,False,,0.3360782479999216
+27,mercantil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",47.069420371570025,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.2721823500000937
+27,mercantil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",34.26468714394803,True,False,False,,0.16208199300012893
+27,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-38.751302709879006,True,False,False,,0.2560053909999169
+27,social,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-28.967002164822503,True,False,False,,0.2174061939999774
+28,civil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-38.910638092966536,True,False,False,,0.3082745670001259
+28,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-110.07230444642171,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.34059954899998957
+28,contencioso,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-4.2914158462959655,True,False,False,,0.21033900199995514
+28,contencioso,resueltos,2026Q3,"(0, 0, 1)","(0, 1, 1, 4)",-58.0782146367342,True,False,False,"(1, 0, 0)(0, 1, 1, 4): 1 avisos de convergencia",0.32181456300008904
+28,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",21.27980389566271,True,False,False,,0.28383833800012326
+28,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-40.0910263688662,True,False,False,,0.23123879699983263
+28,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-64.28689549541038,True,False,False,,0.2519066989998464
+28,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-112.89313594557633,True,False,False,,0.34865960900015125
+29,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-61.71190161228289,True,False,False,,0.2326848819998304
+29,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-105.9243636851641,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.28836594799986415
+29,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",4.771277211043043,True,False,False,,0.30981629100006103
+29,contencioso,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-19.16757276704826,True,False,False,,0.20505763999994997
+29,mercantil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",25.461871825311135,True,False,False,,0.2854524649999348
+29,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-12.433736862987992,True,False,False,,0.2540748100000201
+29,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-39.00391101621779,True,False,False,,0.24013558199999352
+29,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-102.74907034783054,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.2671942310000759
+30,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-45.83312129445552,True,False,False,,0.20593751799992788
+30,civil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-81.78240941917755,True,False,False,,0.2514325499998904
+30,contencioso,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-45.28447093839101,True,False,False,,0.2741073709999
+30,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-57.025533552516535,True,False,False,,0.31315876400003617
+30,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-0.7641532521418739,True,False,False,,0.21721445499997571
+30,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-12.34062038519199,True,False,False,,0.20878843499986033
+30,social,ingresados,2026Q3,"(0, 0, 1)","(0, 1, 1, 4)",-22.970870316293652,True,False,False,,0.21217862100002094
+30,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-52.02053268425279,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.3757597489998261
+31,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-48.955507951168805,True,False,False,,0.20917892299985397
+31,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-77.81697928316844,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.29462497000008625
+31,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-24.51606301517414,True,False,False,,0.25818766399993365
+31,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 0, 4)",-3.662980844683334,True,False,False,,0.1658582079999178
+31,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",9.481810361421886,True,False,False,,0.2086168060000091
+31,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",61.054553802737765,True,False,False,,0.19428629599997294
+31,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-45.515956893540434,True,False,False,,0.22188409999989744
+31,social,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-58.228854417655995,True,False,False,,0.24174308600004224
+32,civil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-49.93417600677557,True,False,False,,0.2594120840001324
+32,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-35.2858571604144,True,False,False,,0.30655454799989457
+32,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",4.146758727296023,True,False,False,"(0, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.2592507619999651
+32,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-0.12722809029364335,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.35885314400002244
+32,mercantil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",42.36989783270071,True,False,False,,0.2077221429999554
+32,mercantil,resueltos,2026Q3,"(0, 0, 1)","(0, 1, 1, 4)",44.8066021962601,True,False,False,,0.1741345170000841
+32,social,ingresados,2026Q3,"(0, 0, 1)","(0, 1, 1, 4)",-53.18804233566637,True,False,False,"(1, 0, 0)(0, 1, 1, 4): 1 avisos de convergencia",0.3918711940000321
+32,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-35.22669236300014,True,False,False,,0.33074290800004746
+33,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-45.78688133780092,True,False,False,,0.195448818000159
+33,civil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-79.48142496386838,True,False,False,,0.2710119840000971
+33,contencioso,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-24.710730038163426,True,False,False,,0.24761971099997027
+33,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-10.735212243262424,True,False,False,,0.28913747499996134
+33,mercantil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",26.342064842921594,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.2542315629998484
+33,mercantil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-13.735094606718345,True,False,False,,0.23452636199999688
+33,social,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-41.604846426415655,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.28257433899989337
+33,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-70.11678988551174,True,False,False,,0.3072483620001094
+34,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-32.73772410503687,True,False,False,,0.2552808919999734
+34,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-46.00380273060971,True,False,False,,0.25696333800010507
+34,contencioso,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",24.442616230235146,True,False,False,,0.28424816000006103
+34,contencioso,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",15.890491840849368,True,False,False,,0.21827356899984807
+34,mercantil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",113.25574609784,True,False,False,,0.33974003399998765
+34,mercantil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",88.66387736837785,True,False,False,,0.3378552070000751
+34,social,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-35.61914610078963,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.32146753000006356
+34,social,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-8.130476208048126,True,False,False,,0.24695462299996507
+35,civil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-51.834359706682655,True,False,False,"(1, 0, 0)(0, 1, 1, 4): 1 avisos de convergencia",0.3657750299998952
+35,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-79.28768168240907,True,False,False,,0.2882035300001462
+35,contencioso,ingresados,2026Q3,"(0, 0, 1)","(0, 1, 1, 4)",-14.48625713763333,True,False,False,,0.2261366420000286
+35,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-26.512698079776165,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.2643005129998528
+35,mercantil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-21.968073774135373,True,False,False,,0.29364899799998057
+35,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",17.91072658832228,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.27520538300018416
+35,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-70.03623947118795,True,False,False,,0.2864608989998487
+35,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-62.200496264014944,True,False,False,,0.27764408999996704
+36,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-65.23088088412233,True,False,False,,0.20339368099985222
+36,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-60.89209300371934,True,False,False,,0.33115167799996925
+36,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-42.35652806747194,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.37240746599991326
+36,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-20.32056211520158,True,False,False,,0.2516347749999568
+36,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",41.04117269586588,True,False,False,,0.2586482760000308
+36,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",9.835774546594873,True,False,False,,0.1999882489999436
+36,social,ingresados,2026Q3,"(0, 0, 1)","(0, 1, 1, 4)",-74.94393301501479,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.30469533600012255
+36,social,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-66.62423484287163,True,False,False,,0.2815396729999975
+37,civil,ingresados,2026Q3,"(0, 0, 1)","(0, 1, 1, 4)",-67.60791716122063,True,False,False,,0.24966022000012345
+37,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-55.76125033524772,True,False,False,,0.3183640889999424
+37,contencioso,ingresados,2026Q3,"(0, 0, 1)","(0, 1, 1, 4)",9.106395124733393,True,False,False,,0.32399218399996244
+37,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-24.554769844403296,True,False,False,,0.19983947299988358
+37,mercantil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",77.42984660189744,True,False,False,,0.22870097400004852
+37,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",69.59382021878832,True,False,False,,0.2915391640001417
+37,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-45.891354395854,True,False,False,,0.23183238199999323
+37,social,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-28.081243629787963,True,False,False,,0.2820410730000731
+38,civil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-48.56679711813495,True,False,False,,0.2557321489998685
+38,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-89.54894145129828,True,False,False,,0.2645243259999006
+38,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",35.071841940468985,True,False,False,,0.19720130199993946
+38,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",5.656274832401309,True,False,False,,0.2068076860000474
+38,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",1.5949734842238232,True,False,False,,0.26209505699989677
+38,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",17.884880551924336,True,False,False,,0.15969299700009287
+38,social,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-72.09906802771843,True,False,False,,0.2812364010001147
+38,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-58.050817620455504,True,False,False,,0.2670771660000355
+39,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-57.74878544614012,True,False,False,,0.2253462319999926
+39,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-86.18235680057072,True,False,False,,0.2564473919999273
+39,contencioso,ingresados,2026Q3,"(0, 0, 1)","(0, 1, 1, 4)",-36.41356199032066,True,False,False,,0.3193946080000387
+39,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-22.130405266147044,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.31729440000003706
+39,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",17.7814309550197,True,False,False,,0.2887626790000013
+39,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",41.093109175349504,True,False,False,,0.3836916939999355
+39,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-30.603176481237732,True,False,False,,0.27554196400001274
+39,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-74.27397985417181,True,False,False,,0.2536997679999331
+40,civil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-12.54487922717988,True,False,False,,0.19924202699985472
+40,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-52.69527570262853,True,False,False,,0.3032722189998367
+40,contencioso,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",5.192318070000098,True,False,False,,0.1926232109999546
+40,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",27.534000969176912,True,False,False,,0.1869823469999119
+40,mercantil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",94.34217692121193,True,False,False,,0.2885608849999244
+40,mercantil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",85.32262394920919,True,False,False,,0.3959279680000236
+40,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",0.9974626083981342,True,False,False,,0.21462564699982067
+40,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",24.669020926751777,True,False,False,,0.19970659999989948
+41,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-69.12374910103404,True,False,False,,0.23675161399978606
+41,civil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-111.21551854925733,True,False,False,,0.34601456599989433
+41,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-20.109235950254075,True,False,False,,0.21441105300004892
+41,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-51.8797058115811,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.3369858010000826
+41,mercantil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",2.7140776593286375,True,False,False,"(0, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.2468160259998058
+41,mercantil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-2.7022966619267965,True,False,False,,0.21395073700000466
+41,social,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 0, 4)",-54.496341724247415,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.29227032900007544
+41,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-78.93298566986986,True,False,False,,0.27368938199992954
+42,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-52.90613434191564,True,False,False,,0.20681089999993674
+42,civil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-67.94840348133073,True,False,False,,0.3621435250001923
+42,contencioso,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",39.58359470984324,True,False,False,,0.24550416900001437
+42,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",62.84489762032981,True,False,False,,0.15730922900002042
+42,mercantil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",119.15733336627888,True,False,False,,0.282400872999915
+42,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",62.70446373950793,True,False,False,,0.28307252700005847
+42,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-23.875604362104944,True,False,False,,0.2024441480000405
+42,social,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-6.250831055928533,True,False,False,,0.2522959940001783
+43,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-39.49059893840925,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.23783046199991986
+43,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-102.72458161810349,True,False,False,,0.311202054999967
+43,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-49.020643226491835,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.42501434199994037
+43,contencioso,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-29.937017609180856,True,False,False,,0.2864943199999743
+43,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",49.23862074695911,True,False,False,,0.26373480699999163
+43,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",29.883119662569726,True,False,False,,0.20307250599989857
+43,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-89.36870188524274,True,False,False,,0.27962594700011323
+43,social,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-110.3592669762276,True,False,False,"(1, 0, 0)(0, 1, 0, 4): 1 avisos de convergencia",0.3384942879999926
+44,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-48.84521995696261,True,False,False,,0.2551725490000081
+44,civil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-45.763575138247035,True,False,False,,0.20763558300018303
+44,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",28.867596909960227,True,False,False,,0.2939712410000084
+44,contencioso,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",21.422409549147837,True,False,False,,0.27265487299996494
+44,mercantil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",83.58707567447541,True,False,False,,0.15593770500004211
+44,mercantil,resueltos,2026Q3,"(0, 0, 1)","(0, 1, 1, 4)",65.43752361442816,True,False,False,,0.21513814400009323
+44,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",25.303406433936484,True,False,False,,0.2703580200000033
+44,social,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",30.004178386706734,True,False,False,,0.17583887299997514
+45,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-42.24199182787729,True,False,False,,0.25080015699995784
+45,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-78.77942297496185,True,False,False,,0.25751989000013964
+45,contencioso,ingresados,2026Q3,"(0, 0, 1)","(0, 1, 1, 4)",-30.746993643107132,True,False,False,,0.21450268500007041
+45,contencioso,resueltos,2026Q3,"(0, 0, 1)","(0, 1, 1, 4)",-25.943755137603844,True,False,False,,0.16676663099997313
+45,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",52.551615626033765,True,False,False,,0.19567103200006386
+45,mercantil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",55.50411169263193,True,False,False,,0.17308860000002824
+45,social,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-34.45842343099362,True,False,False,,0.23205387699999847
+45,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-25.201125231259873,True,False,False,,0.20765254399998412
+46,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-66.85023117102385,True,False,False,,0.25502351199997975
+46,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-99.30212739656946,True,False,False,,0.3244386260000738
+46,contencioso,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-31.27473460840126,True,False,False,,0.1987107309998919
+46,contencioso,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-47.688707863679454,True,False,False,,0.28811379900002976
+46,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-40.21618070702339,True,False,False,,0.31726486699994894
+46,mercantil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-30.599109059111264,True,False,False,,0.23348567899984118
+46,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-89.94413111536576,True,False,False,,0.30488460200012923
+46,social,resueltos,2026Q3,"(0, 0, 1)","(0, 1, 1, 4)",-78.42840652250203,True,False,False,,0.2562808570000925
+47,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-8.603451188887732,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.298752309000065
+47,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-55.586411460326424,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.30391578800004027
+47,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-30.178930936128694,True,False,False,,0.3270769329999439
+47,contencioso,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",11.26158874914628,True,False,False,,0.2124299530000826
+47,mercantil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",60.6088358550402,True,False,False,,0.13902787100005298
+47,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",46.79168032777307,True,False,False,"(0, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.2861810479998894
+47,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-58.092502320476655,True,False,False,,0.24091953300012392
+47,social,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-43.39570053376884,True,False,False,,0.26172192700005326
+48,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-68.17928823825824,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.2744939389999672
+48,civil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-86.14925660127011,True,False,False,,0.27121351499999946
+48,contencioso,ingresados,2026Q3,"(0, 0, 1)","(0, 1, 1, 4)",32.02077761913728,True,False,False,,0.1753584260000025
+48,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",24.024368996317484,True,False,False,,0.2723781639999743
+48,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",9.58964831597244,True,False,False,,0.18025241600003028
+48,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",12.999109339558494,True,False,False,,0.2710311719999936
+48,social,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-61.792492430388776,True,False,False,,0.29589176700005737
+48,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-76.41166186125703,True,False,False,,0.2388806530000238
+50,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-51.386962831604656,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.2591780559998824
+50,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-72.1361042954032,True,False,False,,0.2530524339999829
+50,contencioso,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-39.3912078249006,True,False,False,,0.21316140899989477
+50,contencioso,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",-38.20047680709228,True,False,False,,0.23455617200011147
+50,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",15.775385185900124,True,False,False,,0.258596217999866
+50,mercantil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",8.387919751296423,True,False,False,,0.20263104700006807
+50,social,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-72.42191859410747,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.3970249530000274
+50,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-75.06110171123262,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.37576193400013835
+51,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-13.500340920426407,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.23925501799999438
+51,civil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-34.9450235499059,True,False,False,,0.20630608300007225
+51,contencioso,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",56.81997014328343,True,False,False,,0.18831375399986428
+51,contencioso,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",68.6040952578912,True,False,False,,0.3570321199999853
+51,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",109.68850735912234,True,False,False,,0.16672710400007418
+51,mercantil,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",121.3284433859984,True,False,False,,0.2733065859999897
+51,social,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",33.430032564406496,True,False,False,,0.21094841200010706
+51,social,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",23.54320691682747,True,False,False,,0.18815814300000966
+52,civil,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",-5.427762344212743,True,False,False,"(1, 0, 1)(0, 1, 1, 4): 1 avisos de convergencia",0.22517754900013642
+52,civil,resueltos,2026Q3,"(0, 0, 1)","(0, 1, 1, 4)",-31.581748293981143,True,False,False,,0.21095563299991227
+52,contencioso,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",53.63738845798303,True,False,False,,0.1919300800000201
+52,contencioso,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",40.87099479097711,True,False,False,,0.18987167299997054
+52,mercantil,ingresados,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",129.87694725740744,True,False,False,,0.2259539639999275
+52,mercantil,resueltos,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",135.01253050257282,True,False,False,,0.21507682400010708
+52,social,ingresados,2026Q3,"(1, 0, 0)","(0, 1, 1, 4)",68.75896850770852,True,False,False,,0.14741051100008917
+52,social,resueltos,2026Q3,"(1, 0, 1)","(0, 1, 1, 4)",65.65417822144195,True,False,False,,0.08628614000008383

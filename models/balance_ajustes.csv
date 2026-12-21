@@ -53,6 +53,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 01,civil,2025T4,8367.0,7926.0,3.0,0.0,3.0
 01,civil,2026T1,7926.0,7862.0,0.0,0.0,0.0
 01,civil,2026T2,7862.0,8117.0,0.0,0.0,0.0
+01,civil,2026T3,8117.0,8194.0,9.0,0.0,9.0
 01,contencioso,2013T1,722.0,626.0,10.0,,
 01,contencioso,2013T2,626.0,611.0,3.0,0.0,3.0
 01,contencioso,2013T3,611.0,614.0,1.0,0.0,1.0
@@ -107,6 +108,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 01,contencioso,2025T4,1441.0,1240.0,48.0,0.0,48.0
 01,contencioso,2026T1,1240.0,1231.0,71.0,0.0,71.0
 01,contencioso,2026T2,1231.0,1676.0,3.0,0.0,3.0
+01,contencioso,2026T3,1676.0,1669.0,3.0,0.0,3.0
 01,mercantil,2013T1,321.0,338.0,-7.0,,
 01,mercantil,2013T2,338.0,358.0,6.0,0.0,6.0
 01,mercantil,2013T3,358.0,377.0,-3.0,0.0,-3.0
@@ -161,6 +163,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 01,mercantil,2025T4,226.0,357.0,1.0,0.0,1.0
 01,mercantil,2026T1,357.0,407.0,0.0,0.0,0.0
 01,mercantil,2026T2,407.0,415.0,0.0,0.0,0.0
+01,mercantil,2026T3,415.0,429.0,1.0,0.0,1.0
 01,social,2013T1,1437.0,1477.0,-4.0,,
 01,social,2013T2,1477.0,1656.0,-11.0,0.0,-11.0
 01,social,2013T3,1656.0,2220.0,35.0,0.0,35.0
@@ -215,6 +218,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 01,social,2025T4,3107.0,2948.0,-6.0,0.0,-6.0
 01,social,2026T1,2948.0,2853.0,-6.0,0.0,-6.0
 01,social,2026T2,2853.0,2953.0,-5.0,0.0,-5.0
+01,social,2026T3,2953.0,3060.0,-5.0,0.0,-5.0
 02,civil,2013T1,7858.0,7037.0,-88.0,,
 02,civil,2013T2,7037.0,6804.0,0.0,0.0,0.0
 02,civil,2013T3,6804.0,6666.0,-209.0,0.0,-209.0
@@ -269,6 +273,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 02,civil,2025T4,19935.0,18599.0,2.0,0.0,2.0
 02,civil,2026T1,18599.0,18219.0,-35.0,0.0,-35.0
 02,civil,2026T2,18219.0,19225.0,-52.0,0.0,-52.0
+02,civil,2026T3,19225.0,18681.0,-956.0,0.0,-956.0
 02,contencioso,2013T1,727.0,444.0,-31.0,,
 02,contencioso,2013T2,444.0,403.0,0.0,0.0,0.0
 02,contencioso,2013T3,403.0,415.0,0.0,0.0,0.0
@@ -323,6 +328,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 02,contencioso,2025T4,645.0,704.0,1.0,0.0,1.0
 02,contencioso,2026T1,704.0,737.0,12.0,0.0,12.0
 02,contencioso,2026T2,737.0,723.0,1.0,0.0,1.0
+02,contencioso,2026T3,723.0,852.0,0.0,0.0,0.0
 02,mercantil,2013T1,455.0,448.0,0.0,,
 02,mercantil,2013T2,448.0,425.0,-1.0,0.0,-1.0
 02,mercantil,2013T3,425.0,444.0,0.0,0.0,0.0
@@ -377,6 +383,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 02,mercantil,2025T4,417.0,408.0,0.0,0.0,0.0
 02,mercantil,2026T1,408.0,452.0,-3.0,0.0,-3.0
 02,mercantil,2026T2,452.0,507.0,-5.0,0.0,-5.0
+02,mercantil,2026T3,507.0,505.0,-1.0,0.0,-1.0
 02,social,2013T1,2251.0,2562.0,-17.0,,
 02,social,2013T2,2562.0,2810.0,7.0,0.0,7.0
 02,social,2013T3,2810.0,3223.0,9.0,0.0,9.0
@@ -431,6 +438,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 02,social,2025T4,3780.0,3739.0,-1.0,0.0,-1.0
 02,social,2026T1,3739.0,3778.0,-19.0,0.0,-19.0
 02,social,2026T2,3778.0,3997.0,-24.0,0.0,-24.0
+02,social,2026T3,3997.0,4333.0,-4.0,0.0,-4.0
 03,civil,2013T1,68950.0,64603.0,-505.0,,
 03,civil,2013T2,64603.0,61420.0,-306.0,0.0,-306.0
 03,civil,2013T3,61420.0,62302.0,76.0,0.0,76.0
@@ -485,6 +493,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 03,civil,2025T4,110618.0,105620.0,65.0,0.0,65.0
 03,civil,2026T1,105562.0,104485.0,151.0,-58.0,93.0
 03,civil,2026T2,104485.0,104591.0,-134.0,0.0,-134.0
+03,civil,2026T3,104591.0,104856.0,-633.0,0.0,-633.0
 03,contencioso,2013T1,5303.0,4008.0,-951.0,,
 03,contencioso,2013T2,4008.0,3753.0,14.0,0.0,14.0
 03,contencioso,2013T3,3753.0,3725.0,15.0,0.0,15.0
@@ -539,6 +548,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 03,contencioso,2025T4,2183.0,2196.0,27.0,0.0,27.0
 03,contencioso,2026T1,2196.0,1843.0,306.0,0.0,306.0
 03,contencioso,2026T2,1843.0,2164.0,15.0,0.0,15.0
+03,contencioso,2026T3,2164.0,2224.0,9.0,0.0,9.0
 03,mercantil,2013T1,1789.0,1887.0,128.0,,
 03,mercantil,2013T2,1887.0,1934.0,-1.0,0.0,-1.0
 03,mercantil,2013T3,1934.0,1945.0,-1.0,0.0,-1.0
@@ -593,6 +603,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 03,mercantil,2025T4,2723.0,2447.0,-4.0,0.0,-4.0
 03,mercantil,2026T1,2447.0,2750.0,-4.0,0.0,-4.0
 03,mercantil,2026T2,2750.0,2293.0,-380.0,0.0,-380.0
+03,mercantil,2026T3,2293.0,2576.0,1.0,0.0,1.0
 03,social,2013T1,12668.0,12783.0,-121.0,,
 03,social,2013T2,12783.0,12789.0,-184.0,0.0,-184.0
 03,social,2013T3,12789.0,13312.0,-70.0,0.0,-70.0
@@ -647,6 +658,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 03,social,2025T4,20665.0,20719.0,-14.0,0.0,-14.0
 03,social,2026T1,20719.0,20821.0,4.0,0.0,4.0
 03,social,2026T2,20821.0,20674.0,23.0,0.0,23.0
+03,social,2026T3,20674.0,22426.0,-5.0,0.0,-5.0
 04,civil,2013T1,33361.0,31594.0,-121.0,,
 04,civil,2013T2,31594.0,29384.0,74.0,0.0,74.0
 04,civil,2013T3,29384.0,29239.0,483.0,0.0,483.0
@@ -695,12 +707,13 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 04,civil,2024T2,38541.0,40850.0,55.0,0.0,55.0
 04,civil,2024T3,40850.0,42641.0,85.0,0.0,85.0
 04,civil,2024T4,42641.0,45225.0,694.0,0.0,694.0
-04,civil,2025T1,45225.0,53578.0,242.0,0.0,242.0
-04,civil,2025T2,53578.0,50066.0,-69.0,0.0,-69.0
+04,civil,2025T1,45225.0,53576.0,242.0,0.0,242.0
+04,civil,2025T2,53578.0,50066.0,-69.0,2.0,-67.0
 04,civil,2025T3,50064.0,48188.0,-225.0,-2.0,-227.0
 04,civil,2025T4,48188.0,46447.0,0.0,0.0,0.0
 04,civil,2026T1,46447.0,45697.0,-468.0,0.0,-468.0
 04,civil,2026T2,45697.0,46320.0,150.0,0.0,150.0
+04,civil,2026T3,46320.0,47352.0,570.0,0.0,570.0
 04,contencioso,2013T1,3409.0,3185.0,-46.0,,
 04,contencioso,2013T2,3185.0,3084.0,28.0,0.0,28.0
 04,contencioso,2013T3,3084.0,3157.0,1.0,0.0,1.0
@@ -755,6 +768,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 04,contencioso,2025T4,2731.0,2620.0,6.0,0.0,6.0
 04,contencioso,2026T1,2620.0,2795.0,0.0,0.0,0.0
 04,contencioso,2026T2,2795.0,2959.0,0.0,0.0,0.0
+04,contencioso,2026T3,2959.0,3061.0,35.0,0.0,35.0
 04,mercantil,2013T1,606.0,605.0,-3.0,,
 04,mercantil,2013T2,605.0,474.0,-3.0,0.0,-3.0
 04,mercantil,2013T3,474.0,549.0,-2.0,0.0,-2.0
@@ -809,6 +823,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 04,mercantil,2025T4,993.0,1141.0,-3.0,0.0,-3.0
 04,mercantil,2026T1,1141.0,1197.0,-7.0,0.0,-7.0
 04,mercantil,2026T2,1197.0,1171.0,-22.0,0.0,-22.0
+04,mercantil,2026T3,1171.0,1106.0,-5.0,0.0,-5.0
 04,social,2013T1,7404.0,7777.0,-39.0,,
 04,social,2013T2,7777.0,7362.0,-480.0,0.0,-480.0
 04,social,2013T3,7362.0,7877.0,-73.0,0.0,-73.0
@@ -863,6 +878,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 04,social,2025T4,8411.0,8626.0,239.0,0.0,239.0
 04,social,2026T1,8626.0,9027.0,201.0,0.0,201.0
 04,social,2026T2,9027.0,8990.0,-12.0,0.0,-12.0
+04,social,2026T3,8990.0,9384.0,17.0,0.0,17.0
 05,civil,2013T1,2497.0,2360.0,-80.0,,
 05,civil,2013T2,2360.0,2093.0,-100.0,0.0,-100.0
 05,civil,2013T3,2093.0,2123.0,0.0,0.0,0.0
@@ -917,6 +933,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 05,civil,2025T4,5837.0,5540.0,0.0,0.0,0.0
 05,civil,2026T1,5540.0,5845.0,-112.0,0.0,-112.0
 05,civil,2026T2,5845.0,6376.0,1.0,0.0,1.0
+05,civil,2026T3,6376.0,6744.0,0.0,0.0,0.0
 05,contencioso,2013T1,169.0,169.0,0.0,,
 05,contencioso,2013T2,169.0,134.0,0.0,0.0,0.0
 05,contencioso,2013T3,134.0,102.0,0.0,0.0,0.0
@@ -971,6 +988,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 05,contencioso,2025T4,129.0,131.0,0.0,0.0,0.0
 05,contencioso,2026T1,131.0,129.0,0.0,0.0,0.0
 05,contencioso,2026T2,129.0,150.0,0.0,0.0,0.0
+05,contencioso,2026T3,150.0,172.0,-1.0,0.0,-1.0
 05,mercantil,2013T1,96.0,102.0,0.0,,
 05,mercantil,2013T2,102.0,59.0,-29.0,0.0,-29.0
 05,mercantil,2013T3,59.0,95.0,0.0,0.0,0.0
@@ -1025,6 +1043,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 05,mercantil,2025T4,199.0,231.0,0.0,0.0,0.0
 05,mercantil,2026T1,231.0,236.0,0.0,0.0,0.0
 05,mercantil,2026T2,236.0,246.0,11.0,0.0,11.0
+05,mercantil,2026T3,246.0,231.0,0.0,0.0,0.0
 05,social,2013T1,130.0,72.0,0.0,,
 05,social,2013T2,72.0,65.0,-1.0,0.0,-1.0
 05,social,2013T3,65.0,48.0,-3.0,0.0,-3.0
@@ -1079,6 +1098,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 05,social,2025T4,953.0,892.0,1.0,0.0,1.0
 05,social,2026T1,892.0,871.0,1.0,0.0,1.0
 05,social,2026T2,871.0,873.0,-22.0,0.0,-22.0
+05,social,2026T3,873.0,994.0,0.0,0.0,0.0
 06,civil,2013T1,11526.0,10320.0,33.0,,
 06,civil,2013T2,10319.0,10251.0,18.0,-1.0,17.0
 06,civil,2013T3,10251.0,10445.0,-268.0,0.0,-268.0
@@ -1133,6 +1153,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 06,civil,2025T4,25120.0,24531.0,0.0,0.0,0.0
 06,civil,2026T1,24531.0,24323.0,-360.0,0.0,-360.0
 06,civil,2026T2,24323.0,24466.0,-51.0,0.0,-51.0
+06,civil,2026T3,24466.0,24501.0,0.0,0.0,0.0
 06,contencioso,2013T1,682.0,816.0,0.0,,
 06,contencioso,2013T2,816.0,704.0,5.0,0.0,5.0
 06,contencioso,2013T3,704.0,676.0,4.0,0.0,4.0
@@ -1187,6 +1208,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 06,contencioso,2025T4,459.0,484.0,2.0,0.0,2.0
 06,contencioso,2026T1,484.0,537.0,0.0,0.0,0.0
 06,contencioso,2026T2,537.0,506.0,2.0,0.0,2.0
+06,contencioso,2026T3,506.0,546.0,0.0,0.0,0.0
 06,mercantil,2013T1,389.0,416.0,-1.0,,
 06,mercantil,2013T2,416.0,433.0,2.0,0.0,2.0
 06,mercantil,2013T3,433.0,457.0,2.0,0.0,2.0
@@ -1241,6 +1263,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 06,mercantil,2025T4,910.0,946.0,-1.0,0.0,-1.0
 06,mercantil,2026T1,946.0,1073.0,-2.0,0.0,-2.0
 06,mercantil,2026T2,1073.0,1183.0,-2.0,0.0,-2.0
+06,mercantil,2026T3,1183.0,1196.0,-135.0,0.0,-135.0
 06,social,2013T1,2530.0,2515.0,-89.0,,
 06,social,2013T2,2515.0,2419.0,-54.0,0.0,-54.0
 06,social,2013T3,2419.0,2579.0,-46.0,0.0,-46.0
@@ -1295,6 +1318,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 06,social,2025T4,4854.0,4866.0,-1.0,0.0,-1.0
 06,social,2026T1,4866.0,4762.0,-6.0,0.0,-6.0
 06,social,2026T2,4762.0,4776.0,-6.0,0.0,-6.0
+06,social,2026T3,4776.0,5220.0,-4.0,0.0,-4.0
 07,civil,2013T1,31055.0,27804.0,-348.0,,
 07,civil,2013T2,27804.0,25090.0,-138.0,0.0,-138.0
 07,civil,2013T3,25090.0,24151.0,17.0,0.0,17.0
@@ -1349,6 +1373,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 07,civil,2025T4,65983.0,66189.0,78.0,0.0,78.0
 07,civil,2026T1,66189.0,71319.0,-507.0,0.0,-507.0
 07,civil,2026T2,71319.0,74974.0,-8.0,0.0,-8.0
+07,civil,2026T3,74974.0,76742.0,46.0,0.0,46.0
 07,contencioso,2013T1,3476.0,3249.0,-17.0,,
 07,contencioso,2013T2,3249.0,3140.0,-8.0,0.0,-8.0
 07,contencioso,2013T3,3140.0,3163.0,8.0,0.0,8.0
@@ -1403,6 +1428,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 07,contencioso,2025T4,3998.0,4062.0,3.0,0.0,3.0
 07,contencioso,2026T1,4062.0,4066.0,0.0,0.0,0.0
 07,contencioso,2026T2,4066.0,4034.0,16.0,0.0,16.0
+07,contencioso,2026T3,4034.0,4472.0,333.0,0.0,333.0
 07,mercantil,2013T1,1621.0,1607.0,-265.0,,
 07,mercantil,2013T2,1607.0,1624.0,-2.0,0.0,-2.0
 07,mercantil,2013T3,1624.0,1659.0,0.0,0.0,0.0
@@ -1457,6 +1483,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 07,mercantil,2025T4,3001.0,3205.0,0.0,0.0,0.0
 07,mercantil,2026T1,3205.0,3362.0,0.0,0.0,0.0
 07,mercantil,2026T2,3362.0,3324.0,-193.0,0.0,-193.0
+07,mercantil,2026T3,3324.0,3604.0,0.0,0.0,0.0
 07,social,2013T1,8899.0,9041.0,-79.0,,
 07,social,2013T2,9041.0,9023.0,-83.0,0.0,-83.0
 07,social,2013T3,9023.0,9515.0,-50.0,0.0,-50.0
@@ -1511,6 +1538,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 07,social,2025T4,9380.0,9669.0,7.0,0.0,7.0
 07,social,2026T1,9669.0,9911.0,-16.0,0.0,-16.0
 07,social,2026T2,9911.0,10274.0,11.0,0.0,11.0
+07,social,2026T3,10274.0,13243.0,-6.0,0.0,-6.0
 08,civil,2013T1,112631.0,102964.0,-532.0,,
 08,civil,2013T2,102964.0,97778.0,223.0,0.0,223.0
 08,civil,2013T3,97873.0,99565.0,-417.0,95.0,-322.0
@@ -1565,6 +1593,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 08,civil,2025T4,292133.0,285885.0,396.0,0.0,396.0
 08,civil,2026T1,285862.0,299038.0,-125.0,-23.0,-148.0
 08,civil,2026T2,299037.0,308837.0,789.0,-1.0,788.0
+08,civil,2026T3,308829.0,321602.0,-32.0,-8.0,-40.0
 08,contencioso,2013T1,11664.0,10810.0,79.0,,
 08,contencioso,2013T2,10810.0,9908.0,75.0,0.0,75.0
 08,contencioso,2013T3,9908.0,10119.0,40.0,0.0,40.0
@@ -1619,6 +1648,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 08,contencioso,2025T4,11781.0,11769.0,246.0,0.0,246.0
 08,contencioso,2026T1,11769.0,12753.0,683.0,0.0,683.0
 08,contencioso,2026T2,12753.0,12994.0,165.0,0.0,165.0
+08,contencioso,2026T3,12994.0,13768.0,190.0,0.0,190.0
 08,mercantil,2013T1,6614.0,6884.0,102.0,,
 08,mercantil,2013T2,6884.0,6931.0,-46.0,0.0,-46.0
 08,mercantil,2013T3,6931.0,7037.0,1.0,0.0,1.0
@@ -1673,6 +1703,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 08,mercantil,2025T4,16116.0,15666.0,-10.0,0.0,-10.0
 08,mercantil,2026T1,15666.0,16410.0,25.0,0.0,25.0
 08,mercantil,2026T2,16410.0,17679.0,277.0,0.0,277.0
+08,mercantil,2026T3,17679.0,18006.0,0.0,0.0,0.0
 08,social,2013T1,33158.0,34303.0,-449.0,,
 08,social,2013T2,34303.0,34805.0,-326.0,0.0,-326.0
 08,social,2013T3,34805.0,38218.0,-135.0,0.0,-135.0
@@ -1727,6 +1758,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 08,social,2025T4,58352.0,58830.0,-172.0,0.0,-172.0
 08,social,2026T1,58830.0,60316.0,-125.0,0.0,-125.0
 08,social,2026T2,60316.0,61464.0,-111.0,0.0,-111.0
+08,social,2026T3,61464.0,67320.0,-44.0,0.0,-44.0
 09,civil,2013T1,6876.0,6128.0,-147.0,,
 09,civil,2013T2,6128.0,6127.0,4.0,0.0,4.0
 09,civil,2013T3,6127.0,6237.0,5.0,0.0,5.0
@@ -1781,6 +1813,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 09,civil,2025T4,17306.0,16131.0,49.0,0.0,49.0
 09,civil,2026T1,16131.0,16695.0,-135.0,0.0,-135.0
 09,civil,2026T2,16695.0,17519.0,1.0,0.0,1.0
+09,civil,2026T3,17519.0,17860.0,0.0,0.0,0.0
 09,contencioso,2013T1,1443.0,1346.0,0.0,,
 09,contencioso,2013T2,1346.0,1246.0,0.0,0.0,0.0
 09,contencioso,2013T3,1246.0,1223.0,0.0,0.0,0.0
@@ -1835,6 +1868,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 09,contencioso,2025T4,449.0,489.0,0.0,0.0,0.0
 09,contencioso,2026T1,489.0,521.0,0.0,0.0,0.0
 09,contencioso,2026T2,521.0,559.0,0.0,0.0,0.0
+09,contencioso,2026T3,559.0,623.0,0.0,0.0,0.0
 09,mercantil,2013T1,419.0,435.0,0.0,,
 09,mercantil,2013T2,435.0,448.0,0.0,0.0,0.0
 09,mercantil,2013T3,448.0,484.0,0.0,0.0,0.0
@@ -1889,6 +1923,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 09,mercantil,2025T4,788.0,827.0,-2.0,0.0,-2.0
 09,mercantil,2026T1,827.0,952.0,-2.0,0.0,-2.0
 09,mercantil,2026T2,952.0,1056.0,0.0,0.0,0.0
+09,mercantil,2026T3,1056.0,1086.0,36.0,0.0,36.0
 09,social,2013T1,1303.0,1873.0,0.0,,
 09,social,2013T2,1873.0,2169.0,0.0,0.0,0.0
 09,social,2013T3,2169.0,2293.0,0.0,0.0,0.0
@@ -1943,6 +1978,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 09,social,2025T4,3650.0,3793.0,0.0,0.0,0.0
 09,social,2026T1,3793.0,3946.0,-3.0,0.0,-3.0
 09,social,2026T2,3946.0,4142.0,-2.0,0.0,-2.0
+09,social,2026T3,4142.0,4461.0,0.0,0.0,0.0
 10,civil,2013T1,6056.0,5490.0,24.0,,
 10,civil,2013T2,5490.0,5512.0,-13.0,0.0,-13.0
 10,civil,2013T3,5512.0,6016.0,-60.0,0.0,-60.0
@@ -1997,6 +2033,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 10,civil,2025T4,11608.0,11043.0,-8.0,0.0,-8.0
 10,civil,2026T1,11043.0,11839.0,-60.0,0.0,-60.0
 10,civil,2026T2,11839.0,12482.0,-17.0,0.0,-17.0
+10,civil,2026T3,12481.0,11988.0,-394.0,-1.0,-395.0
 10,contencioso,2013T1,425.0,455.0,-3.0,,
 10,contencioso,2013T2,455.0,460.0,-7.0,0.0,-7.0
 10,contencioso,2013T3,460.0,459.0,0.0,0.0,0.0
@@ -2051,6 +2088,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 10,contencioso,2025T4,190.0,211.0,0.0,0.0,0.0
 10,contencioso,2026T1,211.0,228.0,0.0,0.0,0.0
 10,contencioso,2026T2,228.0,242.0,3.0,0.0,3.0
+10,contencioso,2026T3,242.0,291.0,3.0,0.0,3.0
 10,mercantil,2013T1,291.0,306.0,0.0,,
 10,mercantil,2013T2,306.0,323.0,0.0,0.0,0.0
 10,mercantil,2013T3,323.0,327.0,0.0,0.0,0.0
@@ -2105,6 +2143,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 10,mercantil,2025T4,336.0,280.0,-5.0,0.0,-5.0
 10,mercantil,2026T1,280.0,209.0,-2.0,0.0,-2.0
 10,mercantil,2026T2,209.0,224.0,-4.0,0.0,-4.0
+10,mercantil,2026T3,224.0,302.0,49.0,0.0,49.0
 10,social,2013T1,836.0,778.0,-99.0,,
 10,social,2013T2,778.0,761.0,-140.0,0.0,-140.0
 10,social,2013T3,761.0,867.0,-55.0,0.0,-55.0
@@ -2159,6 +2198,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 10,social,2025T4,1918.0,1896.0,-3.0,0.0,-3.0
 10,social,2026T1,1896.0,1903.0,-23.0,0.0,-23.0
 10,social,2026T2,1903.0,1876.0,-4.0,0.0,-4.0
+10,social,2026T3,1876.0,2126.0,-17.0,0.0,-17.0
 11,civil,2013T1,32013.0,27720.0,-608.0,,
 11,civil,2013T2,27720.0,25911.0,-149.0,0.0,-149.0
 11,civil,2013T3,25911.0,25842.0,51.0,0.0,51.0
@@ -2213,6 +2253,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 11,civil,2025T4,71274.0,67072.0,1.0,0.0,1.0
 11,civil,2026T1,68119.0,66948.0,262.0,1047.0,1309.0
 11,civil,2026T2,66948.0,67773.0,139.0,0.0,139.0
+11,civil,2026T3,67773.0,68506.0,-7.0,0.0,-7.0
 11,contencioso,2013T1,7047.0,6332.0,-1.0,,
 11,contencioso,2013T2,6332.0,6453.0,1.0,0.0,1.0
 11,contencioso,2013T3,6453.0,6858.0,82.0,0.0,82.0
@@ -2267,6 +2308,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 11,contencioso,2025T4,2348.0,2374.0,1.0,0.0,1.0
 11,contencioso,2026T1,2374.0,2529.0,-1.0,0.0,-1.0
 11,contencioso,2026T2,2529.0,3026.0,-2.0,0.0,-2.0
+11,contencioso,2026T3,3026.0,3327.0,-1.0,0.0,-1.0
 11,mercantil,2013T1,1067.0,1035.0,-2.0,,
 11,mercantil,2013T2,1035.0,1017.0,-1.0,0.0,-1.0
 11,mercantil,2013T3,1017.0,1173.0,-2.0,0.0,-2.0
@@ -2321,6 +2363,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 11,mercantil,2025T4,1441.0,1488.0,-9.0,0.0,-9.0
 11,mercantil,2026T1,1488.0,1580.0,-6.0,0.0,-6.0
 11,mercantil,2026T2,1580.0,1917.0,-33.0,0.0,-33.0
+11,mercantil,2026T3,1917.0,2008.0,-23.0,0.0,-23.0
 11,social,2013T1,7858.0,7742.0,-242.0,,
 11,social,2013T2,7742.0,7489.0,-225.0,0.0,-225.0
 11,social,2013T3,7489.0,7681.0,-240.0,0.0,-240.0
@@ -2375,6 +2418,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 11,social,2025T4,17080.0,17161.0,-9.0,0.0,-9.0
 11,social,2026T1,17161.0,17475.0,-20.0,0.0,-20.0
 11,social,2026T2,17475.0,17519.0,-9.0,0.0,-9.0
+11,social,2026T3,17519.0,18163.0,-14.0,0.0,-14.0
 12,civil,2013T1,18639.0,17373.0,55.0,,
 12,civil,2013T2,17373.0,16186.0,114.0,0.0,114.0
 12,civil,2013T3,16186.0,15880.0,-37.0,0.0,-37.0
@@ -2429,6 +2473,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 12,civil,2025T4,37890.0,36205.0,2.0,0.0,2.0
 12,civil,2026T1,36205.0,37099.0,44.0,0.0,44.0
 12,civil,2026T2,37078.0,37768.0,25.0,-21.0,4.0
+12,civil,2026T3,37768.0,39480.0,-140.0,0.0,-140.0
 12,contencioso,2013T1,1279.0,1194.0,7.0,,
 12,contencioso,2013T2,1194.0,1186.0,11.0,0.0,11.0
 12,contencioso,2013T3,1186.0,1210.0,7.0,0.0,7.0
@@ -2483,6 +2528,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 12,contencioso,2025T4,1106.0,1042.0,12.0,0.0,12.0
 12,contencioso,2026T1,1042.0,882.0,1.0,0.0,1.0
 12,contencioso,2026T2,882.0,894.0,4.0,0.0,4.0
+12,contencioso,2026T3,894.0,780.0,0.0,0.0,0.0
 12,mercantil,2013T1,1026.0,930.0,-3.0,,
 12,mercantil,2013T2,930.0,948.0,0.0,0.0,0.0
 12,mercantil,2013T3,948.0,1040.0,-3.0,0.0,-3.0
@@ -2537,6 +2583,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 12,mercantil,2025T4,1562.0,1584.0,-4.0,0.0,-4.0
 12,mercantil,2026T1,1584.0,1505.0,-111.0,0.0,-111.0
 12,mercantil,2026T2,1505.0,1581.0,4.0,0.0,4.0
+12,mercantil,2026T3,1581.0,1665.0,4.0,0.0,4.0
 12,social,2013T1,2467.0,2744.0,-185.0,,
 12,social,2013T2,2744.0,2847.0,-272.0,0.0,-272.0
 12,social,2013T3,2847.0,2983.0,-99.0,0.0,-99.0
@@ -2591,6 +2638,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 12,social,2025T4,5219.0,5118.0,-4.0,0.0,-4.0
 12,social,2026T1,5118.0,5002.0,-3.0,0.0,-3.0
 12,social,2026T2,5002.0,5226.0,4.0,0.0,4.0
+12,social,2026T3,5226.0,6136.0,1.0,0.0,1.0
 13,civil,2013T1,12948.0,11777.0,-225.0,,
 13,civil,2013T2,11777.0,11332.0,-45.0,0.0,-45.0
 13,civil,2013T3,11332.0,11529.0,-57.0,0.0,-57.0
@@ -2645,6 +2693,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 13,civil,2025T4,27000.0,25560.0,-4.0,0.0,-4.0
 13,civil,2026T1,25560.0,24947.0,12.0,0.0,12.0
 13,civil,2026T2,24947.0,25718.0,311.0,0.0,311.0
+13,civil,2026T3,25718.0,26628.0,6.0,0.0,6.0
 13,contencioso,2013T1,1458.0,1322.0,1.0,,
 13,contencioso,2013T2,1322.0,1234.0,-7.0,0.0,-7.0
 13,contencioso,2013T3,1234.0,1221.0,0.0,0.0,0.0
@@ -2699,6 +2748,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 13,contencioso,2025T4,523.0,477.0,6.0,0.0,6.0
 13,contencioso,2026T1,477.0,471.0,0.0,0.0,0.0
 13,contencioso,2026T2,471.0,641.0,0.0,0.0,0.0
+13,contencioso,2026T3,641.0,919.0,1.0,0.0,1.0
 13,mercantil,2013T1,468.0,438.0,-5.0,,
 13,mercantil,2013T2,438.0,454.0,0.0,0.0,0.0
 13,mercantil,2013T3,454.0,485.0,0.0,0.0,0.0
@@ -2753,6 +2803,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 13,mercantil,2025T4,435.0,473.0,58.0,0.0,58.0
 13,mercantil,2026T1,473.0,555.0,60.0,0.0,60.0
 13,mercantil,2026T2,555.0,652.0,100.0,0.0,100.0
+13,mercantil,2026T3,652.0,695.0,100.0,0.0,100.0
 13,social,2013T1,4478.0,4976.0,-7.0,,
 13,social,2013T2,4976.0,5306.0,-1.0,0.0,-1.0
 13,social,2013T3,5306.0,3748.0,-1682.0,0.0,-1682.0
@@ -2807,6 +2858,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 13,social,2025T4,2381.0,2288.0,0.0,0.0,0.0
 13,social,2026T1,2288.0,2176.0,9.0,0.0,9.0
 13,social,2026T2,2176.0,2387.0,-33.0,0.0,-33.0
+13,social,2026T3,2387.0,2968.0,251.0,0.0,251.0
 14,civil,2013T1,17129.0,15405.0,52.0,,
 14,civil,2013T2,15405.0,14485.0,212.0,0.0,212.0
 14,civil,2013T3,14485.0,14742.0,38.0,0.0,38.0
@@ -2861,6 +2913,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 14,civil,2025T4,38924.0,36032.0,-470.0,0.0,-470.0
 14,civil,2026T1,36032.0,36016.0,775.0,0.0,775.0
 14,civil,2026T2,36016.0,35689.0,574.0,0.0,574.0
+14,civil,2026T3,35689.0,36815.0,109.0,0.0,109.0
 14,contencioso,2013T1,2259.0,2036.0,12.0,,
 14,contencioso,2013T2,2036.0,2458.0,3.0,0.0,3.0
 14,contencioso,2013T3,2458.0,2541.0,0.0,0.0,0.0
@@ -2915,6 +2968,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 14,contencioso,2025T4,577.0,627.0,0.0,0.0,0.0
 14,contencioso,2026T1,627.0,594.0,0.0,0.0,0.0
 14,contencioso,2026T2,594.0,593.0,1.0,0.0,1.0
+14,contencioso,2026T3,593.0,715.0,1.0,0.0,1.0
 14,mercantil,2013T1,595.0,574.0,-1.0,,
 14,mercantil,2013T2,574.0,615.0,0.0,0.0,0.0
 14,mercantil,2013T3,615.0,720.0,0.0,0.0,0.0
@@ -2969,6 +3023,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 14,mercantil,2025T4,1129.0,1248.0,-1.0,0.0,-1.0
 14,mercantil,2026T1,1248.0,1205.0,-2.0,0.0,-2.0
 14,mercantil,2026T2,1205.0,1286.0,0.0,0.0,0.0
+14,mercantil,2026T3,1286.0,1346.0,-41.0,0.0,-41.0
 14,social,2013T1,2188.0,2350.0,-408.0,,
 14,social,2013T2,2350.0,2298.0,-461.0,0.0,-461.0
 14,social,2013T3,2298.0,2473.0,-219.0,0.0,-219.0
@@ -3023,6 +3078,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 14,social,2025T4,8151.0,8284.0,-2.0,0.0,-2.0
 14,social,2026T1,8284.0,8657.0,43.0,0.0,43.0
 14,social,2026T2,8657.0,9067.0,-77.0,0.0,-77.0
+14,social,2026T3,9067.0,9632.0,-19.0,0.0,-19.0
 15,civil,2013T1,21912.0,19526.0,-281.0,,
 15,civil,2013T2,19526.0,18538.0,-136.0,0.0,-136.0
 15,civil,2013T3,18538.0,18850.0,-268.0,0.0,-268.0
@@ -3077,6 +3133,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 15,civil,2025T4,53258.0,51315.0,-302.0,0.0,-302.0
 15,civil,2026T1,51315.0,51030.0,-1208.0,0.0,-1208.0
 15,civil,2026T2,51030.0,52497.0,9.0,0.0,9.0
+15,civil,2026T3,52497.0,56357.0,204.0,0.0,204.0
 15,contencioso,2013T1,2916.0,2937.0,18.0,,
 15,contencioso,2013T2,2937.0,2703.0,30.0,0.0,30.0
 15,contencioso,2013T3,2703.0,2636.0,6.0,0.0,6.0
@@ -3131,6 +3188,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 15,contencioso,2025T4,2379.0,2392.0,5.0,0.0,5.0
 15,contencioso,2026T1,2392.0,2380.0,103.0,0.0,103.0
 15,contencioso,2026T2,2380.0,2351.0,4.0,0.0,4.0
+15,contencioso,2026T3,2351.0,2484.0,5.0,0.0,5.0
 15,mercantil,2013T1,1224.0,1186.0,1.0,,
 15,mercantil,2013T2,1186.0,1148.0,-93.0,0.0,-93.0
 15,mercantil,2013T3,1148.0,1158.0,-33.0,0.0,-33.0
@@ -3185,6 +3243,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 15,mercantil,2025T4,1140.0,1342.0,83.0,0.0,83.0
 15,mercantil,2026T1,1342.0,1370.0,-36.0,0.0,-36.0
 15,mercantil,2026T2,1370.0,1405.0,-2.0,0.0,-2.0
+15,mercantil,2026T3,1405.0,1578.0,7.0,0.0,7.0
 15,social,2013T1,12890.0,13393.0,-89.0,,
 15,social,2013T2,13393.0,13400.0,-168.0,0.0,-168.0
 15,social,2013T3,13400.0,14330.0,-56.0,0.0,-56.0
@@ -3239,6 +3298,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 15,social,2025T4,10452.0,10388.0,4.0,0.0,4.0
 15,social,2026T1,10388.0,10299.0,-12.0,0.0,-12.0
 15,social,2026T2,10299.0,10833.0,-62.0,0.0,-62.0
+15,social,2026T3,10833.0,12370.0,-4.0,0.0,-4.0
 16,civil,2013T1,4123.0,3650.0,1.0,,
 16,civil,2013T2,3618.0,3459.0,41.0,-32.0,9.0
 16,civil,2013T3,3459.0,3497.0,1.0,0.0,1.0
@@ -3293,6 +3353,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 16,civil,2025T4,11064.0,10329.0,-343.0,0.0,-343.0
 16,civil,2026T1,10329.0,10730.0,0.0,0.0,0.0
 16,civil,2026T2,10730.0,10997.0,0.0,0.0,0.0
+16,civil,2026T3,10997.0,11148.0,12.0,0.0,12.0
 16,contencioso,2013T1,179.0,140.0,0.0,,
 16,contencioso,2013T2,140.0,135.0,0.0,0.0,0.0
 16,contencioso,2013T3,135.0,155.0,0.0,0.0,0.0
@@ -3347,6 +3408,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 16,contencioso,2025T4,259.0,300.0,0.0,0.0,0.0
 16,contencioso,2026T1,300.0,344.0,0.0,0.0,0.0
 16,contencioso,2026T2,344.0,366.0,0.0,0.0,0.0
+16,contencioso,2026T3,366.0,414.0,0.0,0.0,0.0
 16,mercantil,2013T1,119.0,132.0,0.0,,
 16,mercantil,2013T2,132.0,146.0,-1.0,0.0,-1.0
 16,mercantil,2013T3,146.0,170.0,9.0,0.0,9.0
@@ -3401,6 +3463,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 16,mercantil,2025T4,277.0,326.0,0.0,0.0,0.0
 16,mercantil,2026T1,326.0,332.0,0.0,0.0,0.0
 16,mercantil,2026T2,332.0,334.0,-2.0,0.0,-2.0
+16,mercantil,2026T3,334.0,347.0,-2.0,0.0,-2.0
 16,social,2013T1,792.0,819.0,0.0,,
 16,social,2013T2,819.0,859.0,0.0,0.0,0.0
 16,social,2013T3,859.0,922.0,0.0,0.0,0.0
@@ -3455,6 +3518,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 16,social,2025T4,1250.0,1064.0,-185.0,0.0,-185.0
 16,social,2026T1,1064.0,1083.0,-22.0,0.0,-22.0
 16,social,2026T2,1083.0,1165.0,-9.0,0.0,-9.0
+16,social,2026T3,1165.0,1289.0,-6.0,0.0,-6.0
 17,civil,2013T1,16235.0,15417.0,-35.0,,
 17,civil,2013T2,15417.0,14531.0,-51.0,0.0,-51.0
 17,civil,2013T3,14531.0,15505.0,282.0,0.0,282.0
@@ -3509,6 +3573,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 17,civil,2025T4,37672.0,35237.0,79.0,0.0,79.0
 17,civil,2026T1,35237.0,36671.0,43.0,0.0,43.0
 17,civil,2026T2,36671.0,38115.0,68.0,0.0,68.0
+17,civil,2026T3,38115.0,39809.0,33.0,0.0,33.0
 17,contencioso,2013T1,1760.0,1807.0,178.0,,
 17,contencioso,2013T2,1807.0,1599.0,10.0,0.0,10.0
 17,contencioso,2013T3,1599.0,1692.0,3.0,0.0,3.0
@@ -3563,6 +3628,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 17,contencioso,2025T4,1087.0,1140.0,5.0,0.0,5.0
 17,contencioso,2026T1,1140.0,1186.0,6.0,0.0,6.0
 17,contencioso,2026T2,1186.0,1203.0,-3.0,0.0,-3.0
+17,contencioso,2026T3,1203.0,1273.0,4.0,0.0,4.0
 17,mercantil,2013T1,876.0,908.0,0.0,,
 17,mercantil,2013T2,908.0,952.0,0.0,0.0,0.0
 17,mercantil,2013T3,952.0,1031.0,0.0,0.0,0.0
@@ -3617,6 +3683,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 17,mercantil,2025T4,832.0,1038.0,-1.0,0.0,-1.0
 17,mercantil,2026T1,1038.0,1054.0,-1.0,0.0,-1.0
 17,mercantil,2026T2,1054.0,969.0,65.0,0.0,65.0
+17,mercantil,2026T3,969.0,1052.0,-1.0,0.0,-1.0
 17,social,2013T1,2880.0,2849.0,-11.0,,
 17,social,2013T2,2849.0,2703.0,-43.0,0.0,-43.0
 17,social,2013T3,2703.0,3074.0,-24.0,0.0,-24.0
@@ -3671,6 +3738,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 17,social,2025T4,3539.0,3580.0,-30.0,0.0,-30.0
 17,social,2026T1,3580.0,3673.0,-17.0,0.0,-17.0
 17,social,2026T2,3673.0,4111.0,327.0,0.0,327.0
+17,social,2026T3,4111.0,4467.0,-5.0,0.0,-5.0
 18,civil,2013T1,22199.0,19861.0,-60.0,,
 18,civil,2013T2,19861.0,18882.0,285.0,0.0,285.0
 18,civil,2013T3,18882.0,19573.0,99.0,0.0,99.0
@@ -3725,6 +3793,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 18,civil,2025T4,35601.0,32941.0,-89.0,0.0,-89.0
 18,civil,2026T1,32941.0,33159.0,-302.0,0.0,-302.0
 18,civil,2026T2,33159.0,33983.0,417.0,0.0,417.0
+18,civil,2026T3,33983.0,35422.0,275.0,0.0,275.0
 18,contencioso,2013T1,3184.0,2629.0,81.0,,
 18,contencioso,2013T2,2629.0,2299.0,30.0,0.0,30.0
 18,contencioso,2013T3,2299.0,2342.0,33.0,0.0,33.0
@@ -3779,6 +3848,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 18,contencioso,2025T4,2998.0,2647.0,58.0,0.0,58.0
 18,contencioso,2026T1,2647.0,2631.0,55.0,0.0,55.0
 18,contencioso,2026T2,2631.0,2675.0,16.0,0.0,16.0
+18,contencioso,2026T3,2675.0,2857.0,17.0,0.0,17.0
 18,mercantil,2013T1,1169.0,1081.0,0.0,,
 18,mercantil,2013T2,1081.0,1089.0,0.0,0.0,0.0
 18,mercantil,2013T3,1089.0,1144.0,-3.0,0.0,-3.0
@@ -3833,6 +3903,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 18,mercantil,2025T4,1475.0,1451.0,22.0,0.0,22.0
 18,mercantil,2026T1,1451.0,1479.0,97.0,0.0,97.0
 18,mercantil,2026T2,1479.0,1498.0,13.0,0.0,13.0
+18,mercantil,2026T3,1498.0,1569.0,-8.0,0.0,-8.0
 18,social,2013T1,5889.0,5881.0,-298.0,,
 18,social,2013T2,5881.0,5806.0,-550.0,0.0,-550.0
 18,social,2013T3,5806.0,6005.0,-386.0,0.0,-386.0
@@ -3887,6 +3958,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 18,social,2025T4,12198.0,12416.0,-34.0,0.0,-34.0
 18,social,2026T1,12416.0,12542.0,-44.0,0.0,-44.0
 18,social,2026T2,12542.0,13157.0,-23.0,0.0,-23.0
+18,social,2026T3,13157.0,14219.0,-13.0,0.0,-13.0
 19,civil,2013T1,4835.0,4625.0,122.0,,
 19,civil,2013T2,4625.0,4244.0,-96.0,0.0,-96.0
 19,civil,2013T3,4244.0,4347.0,2.0,0.0,2.0
@@ -3941,6 +4013,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 19,civil,2025T4,18417.0,18421.0,-267.0,0.0,-267.0
 19,civil,2026T1,18421.0,19581.0,-34.0,0.0,-34.0
 19,civil,2026T2,19581.0,19855.0,-1064.0,0.0,-1064.0
+19,civil,2026T3,19855.0,20470.0,0.0,0.0,0.0
 19,contencioso,2013T1,1563.0,1485.0,0.0,,
 19,contencioso,2013T2,1485.0,1484.0,0.0,0.0,0.0
 19,contencioso,2013T3,1484.0,1480.0,0.0,0.0,0.0
@@ -3995,6 +4068,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 19,contencioso,2025T4,301.0,288.0,0.0,0.0,0.0
 19,contencioso,2026T1,288.0,302.0,0.0,0.0,0.0
 19,contencioso,2026T2,302.0,312.0,0.0,0.0,0.0
+19,contencioso,2026T3,312.0,324.0,0.0,0.0,0.0
 19,mercantil,2013T1,176.0,154.0,0.0,,
 19,mercantil,2013T2,154.0,175.0,0.0,0.0,0.0
 19,mercantil,2013T3,175.0,186.0,0.0,0.0,0.0
@@ -4049,6 +4123,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 19,mercantil,2025T4,713.0,766.0,0.0,0.0,0.0
 19,mercantil,2026T1,766.0,823.0,0.0,0.0,0.0
 19,mercantil,2026T2,823.0,958.0,54.0,0.0,54.0
+19,mercantil,2026T3,958.0,974.0,-1.0,0.0,-1.0
 19,social,2013T1,1779.0,1874.0,-4.0,,
 19,social,2013T2,1874.0,1641.0,-180.0,0.0,-180.0
 19,social,2013T3,1641.0,1758.0,-5.0,0.0,-5.0
@@ -4103,6 +4178,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 19,social,2025T4,2781.0,2964.0,-1.0,0.0,-1.0
 19,social,2026T1,2964.0,3035.0,-6.0,0.0,-6.0
 19,social,2026T2,3035.0,3211.0,-12.0,0.0,-12.0
+19,social,2026T3,3211.0,3525.0,-4.0,0.0,-4.0
 20,civil,2013T1,6822.0,6070.0,17.0,,
 20,civil,2013T2,6070.0,5674.0,3.0,0.0,3.0
 20,civil,2013T3,5674.0,5791.0,-88.0,0.0,-88.0
@@ -4157,6 +4233,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 20,civil,2025T4,27290.0,26868.0,401.0,0.0,401.0
 20,civil,2026T1,26868.0,26590.0,110.0,0.0,110.0
 20,civil,2026T2,26590.0,26891.0,272.0,0.0,272.0
+20,civil,2026T3,26891.0,27908.0,23.0,0.0,23.0
 20,contencioso,2013T1,1383.0,1149.0,17.0,,
 20,contencioso,2013T2,1149.0,994.0,10.0,0.0,10.0
 20,contencioso,2013T3,994.0,1011.0,17.0,0.0,17.0
@@ -4211,6 +4288,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 20,contencioso,2025T4,697.0,718.0,1.0,0.0,1.0
 20,contencioso,2026T1,718.0,704.0,5.0,0.0,5.0
 20,contencioso,2026T2,704.0,629.0,4.0,0.0,4.0
+20,contencioso,2026T3,629.0,735.0,1.0,0.0,1.0
 20,mercantil,2013T1,577.0,568.0,-37.0,,
 20,mercantil,2013T2,568.0,535.0,10.0,0.0,10.0
 20,mercantil,2013T3,535.0,553.0,0.0,0.0,0.0
@@ -4265,6 +4343,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 20,mercantil,2025T4,317.0,341.0,-1.0,0.0,-1.0
 20,mercantil,2026T1,341.0,261.0,-1.0,0.0,-1.0
 20,mercantil,2026T2,261.0,318.0,-2.0,0.0,-2.0
+20,mercantil,2026T3,318.0,358.0,0.0,0.0,0.0
 20,social,2013T1,1742.0,1939.0,-16.0,,
 20,social,2013T2,1939.0,2027.0,-99.0,0.0,-99.0
 20,social,2013T3,2027.0,3052.0,-16.0,0.0,-16.0
@@ -4319,6 +4398,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 20,social,2025T4,3699.0,3780.0,-47.0,0.0,-47.0
 20,social,2026T1,3780.0,3821.0,-40.0,0.0,-40.0
 20,social,2026T2,3821.0,3789.0,-10.0,0.0,-10.0
+20,social,2026T3,3789.0,4133.0,4.0,0.0,4.0
 21,civil,2013T1,13238.0,11937.0,287.0,,
 21,civil,2013T2,11937.0,11104.0,224.0,0.0,224.0
 21,civil,2013T3,11104.0,11649.0,380.0,0.0,380.0
@@ -4373,6 +4453,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 21,civil,2025T4,32243.0,31762.0,686.0,0.0,686.0
 21,civil,2026T1,31762.0,31456.0,-49.0,0.0,-49.0
 21,civil,2026T2,31456.0,32384.0,1268.0,0.0,1268.0
+21,civil,2026T3,32384.0,33222.0,58.0,0.0,58.0
 21,contencioso,2013T1,2895.0,2848.0,0.0,,
 21,contencioso,2013T2,2848.0,2914.0,2.0,0.0,2.0
 21,contencioso,2013T3,2914.0,2905.0,3.0,0.0,3.0
@@ -4427,6 +4508,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 21,contencioso,2025T4,1209.0,1263.0,68.0,0.0,68.0
 21,contencioso,2026T1,1263.0,1405.0,0.0,0.0,0.0
 21,contencioso,2026T2,1405.0,1388.0,47.0,0.0,47.0
+21,contencioso,2026T3,1388.0,1509.0,2.0,0.0,2.0
 21,mercantil,2013T1,405.0,389.0,-1.0,,
 21,mercantil,2013T2,389.0,404.0,0.0,0.0,0.0
 21,mercantil,2013T3,404.0,478.0,-1.0,0.0,-1.0
@@ -4481,6 +4563,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 21,mercantil,2025T4,723.0,835.0,-1.0,0.0,-1.0
 21,mercantil,2026T1,835.0,778.0,-3.0,0.0,-3.0
 21,mercantil,2026T2,778.0,691.0,-7.0,0.0,-7.0
+21,mercantil,2026T3,691.0,725.0,-8.0,0.0,-8.0
 21,social,2013T1,3811.0,3972.0,-31.0,,
 21,social,2013T2,3972.0,4006.0,-27.0,0.0,-27.0
 21,social,2013T3,4006.0,4400.0,-12.0,0.0,-12.0
@@ -4535,6 +4618,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 21,social,2025T4,5838.0,5842.0,49.0,0.0,49.0
 21,social,2026T1,5842.0,5998.0,-51.0,0.0,-51.0
 21,social,2026T2,5998.0,6250.0,-8.0,0.0,-8.0
+21,social,2026T3,6250.0,6926.0,-8.0,0.0,-8.0
 22,civil,2013T1,3747.0,3395.0,29.0,,
 22,civil,2013T2,3395.0,3214.0,24.0,0.0,24.0
 22,civil,2013T3,3214.0,3320.0,87.0,0.0,87.0
@@ -4589,6 +4673,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 22,civil,2025T4,5881.0,6128.0,-2.0,0.0,-2.0
 22,civil,2026T1,6130.0,6458.0,35.0,2.0,37.0
 22,civil,2026T2,6458.0,6694.0,42.0,0.0,42.0
+22,civil,2026T3,6694.0,6882.0,-2.0,0.0,-2.0
 22,contencioso,2013T1,433.0,350.0,1.0,,
 22,contencioso,2013T2,350.0,358.0,0.0,0.0,0.0
 22,contencioso,2013T3,358.0,355.0,0.0,0.0,0.0
@@ -4643,6 +4728,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 22,contencioso,2025T4,282.0,296.0,1.0,0.0,1.0
 22,contencioso,2026T1,296.0,317.0,0.0,0.0,0.0
 22,contencioso,2026T2,317.0,335.0,5.0,0.0,5.0
+22,contencioso,2026T3,335.0,343.0,0.0,0.0,0.0
 22,mercantil,2013T1,328.0,324.0,0.0,,
 22,mercantil,2013T2,324.0,322.0,0.0,0.0,0.0
 22,mercantil,2013T3,322.0,314.0,0.0,0.0,0.0
@@ -4697,6 +4783,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 22,mercantil,2025T4,217.0,227.0,-1.0,0.0,-1.0
 22,mercantil,2026T1,227.0,242.0,-1.0,0.0,-1.0
 22,mercantil,2026T2,242.0,245.0,2.0,0.0,2.0
+22,mercantil,2026T3,245.0,251.0,0.0,0.0,0.0
 22,social,2013T1,464.0,571.0,-12.0,,
 22,social,2013T2,571.0,574.0,-31.0,0.0,-31.0
 22,social,2013T3,574.0,659.0,-20.0,0.0,-20.0
@@ -4751,6 +4838,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 22,social,2025T4,1310.0,1385.0,0.0,0.0,0.0
 22,social,2026T1,1385.0,1431.0,0.0,0.0,0.0
 22,social,2026T2,1431.0,1537.0,-2.0,0.0,-2.0
+22,social,2026T3,1537.0,1660.0,-2.0,0.0,-2.0
 23,civil,2013T1,10800.0,8948.0,-96.0,,
 23,civil,2013T2,8948.0,8248.0,-1.0,0.0,-1.0
 23,civil,2013T3,8248.0,8414.0,6.0,0.0,6.0
@@ -4805,6 +4893,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 23,civil,2025T4,21028.0,18994.0,51.0,0.0,51.0
 23,civil,2026T1,18994.0,20087.0,400.0,0.0,400.0
 23,civil,2026T2,20087.0,19064.0,-156.0,0.0,-156.0
+23,civil,2026T3,19064.0,19063.0,591.0,0.0,591.0
 23,contencioso,2013T1,2002.0,1785.0,0.0,,
 23,contencioso,2013T2,1785.0,1926.0,21.0,0.0,21.0
 23,contencioso,2013T3,1926.0,2164.0,1.0,0.0,1.0
@@ -4859,6 +4948,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 23,contencioso,2025T4,636.0,669.0,0.0,0.0,0.0
 23,contencioso,2026T1,669.0,770.0,0.0,0.0,0.0
 23,contencioso,2026T2,770.0,797.0,0.0,0.0,0.0
+23,contencioso,2026T3,797.0,936.0,0.0,0.0,0.0
 23,mercantil,2013T1,204.0,213.0,0.0,,
 23,mercantil,2013T2,213.0,208.0,0.0,0.0,0.0
 23,mercantil,2013T3,208.0,243.0,-2.0,0.0,-2.0
@@ -4913,6 +5003,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 23,mercantil,2025T4,530.0,531.0,-4.0,0.0,-4.0
 23,mercantil,2026T1,531.0,547.0,-12.0,0.0,-12.0
 23,mercantil,2026T2,547.0,799.0,156.0,0.0,156.0
+23,mercantil,2026T3,799.0,858.0,-4.0,0.0,-4.0
 23,social,2013T1,1573.0,1713.0,-17.0,,
 23,social,2013T2,1713.0,1722.0,-26.0,0.0,-26.0
 23,social,2013T3,1722.0,1886.0,-28.0,0.0,-28.0
@@ -4967,6 +5058,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 23,social,2025T4,4618.0,4619.0,-40.0,0.0,-40.0
 23,social,2026T1,4619.0,4764.0,0.0,0.0,0.0
 23,social,2026T2,4764.0,4725.0,2.0,0.0,2.0
+23,social,2026T3,4725.0,5060.0,0.0,0.0,0.0
 24,civil,2013T1,10427.0,9118.0,81.0,,
 24,civil,2013T2,9118.0,8644.0,0.0,0.0,0.0
 24,civil,2013T3,8644.0,9081.0,-55.0,0.0,-55.0
@@ -5021,6 +5113,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 24,civil,2025T4,17124.0,16105.0,72.0,1.0,73.0
 24,civil,2026T1,16105.0,16188.0,2.0,0.0,2.0
 24,civil,2026T2,16188.0,16294.0,9.0,0.0,9.0
+24,civil,2026T3,16294.0,16645.0,15.0,0.0,15.0
 24,contencioso,2013T1,1985.0,1862.0,-5.0,,
 24,contencioso,2013T2,1862.0,1634.0,0.0,0.0,0.0
 24,contencioso,2013T3,1634.0,1631.0,0.0,0.0,0.0
@@ -5075,6 +5168,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 24,contencioso,2025T4,554.0,626.0,0.0,0.0,0.0
 24,contencioso,2026T1,626.0,693.0,0.0,0.0,0.0
 24,contencioso,2026T2,693.0,698.0,0.0,0.0,0.0
+24,contencioso,2026T3,698.0,759.0,0.0,0.0,0.0
 24,mercantil,2013T1,383.0,368.0,-9.0,,
 24,mercantil,2013T2,368.0,402.0,0.0,0.0,0.0
 24,mercantil,2013T3,402.0,424.0,0.0,0.0,0.0
@@ -5129,6 +5223,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 24,mercantil,2025T4,778.0,708.0,7.0,0.0,7.0
 24,mercantil,2026T1,708.0,867.0,2.0,0.0,2.0
 24,mercantil,2026T2,867.0,1022.0,0.0,0.0,0.0
+24,mercantil,2026T3,1022.0,1073.0,0.0,0.0,0.0
 24,social,2013T1,4400.0,4836.0,-37.0,,
 24,social,2013T2,4836.0,5782.0,-18.0,0.0,-18.0
 24,social,2013T3,5782.0,6176.0,-115.0,0.0,-115.0
@@ -5183,6 +5278,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 24,social,2025T4,3252.0,2894.0,-47.0,0.0,-47.0
 24,social,2026T1,2894.0,2729.0,-25.0,0.0,-25.0
 24,social,2026T2,2729.0,2726.0,-1.0,0.0,-1.0
+24,social,2026T3,2726.0,2696.0,-96.0,0.0,-96.0
 25,civil,2013T1,9476.0,8610.0,-122.0,,
 25,civil,2013T2,8610.0,7933.0,-64.0,0.0,-64.0
 25,civil,2013T3,7933.0,8106.0,71.0,0.0,71.0
@@ -5235,6 +5331,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 25,civil,2025T4,23189.0,22012.0,-145.0,0.0,-145.0
 25,civil,2026T1,22012.0,22384.0,1.0,0.0,1.0
 25,civil,2026T2,22384.0,22938.0,177.0,0.0,177.0
+25,civil,2026T3,22938.0,23788.0,33.0,0.0,33.0
 25,contencioso,2013T1,1082.0,1068.0,0.0,,
 25,contencioso,2013T2,1068.0,1126.0,0.0,0.0,0.0
 25,contencioso,2013T3,1126.0,1085.0,-3.0,0.0,-3.0
@@ -5287,6 +5384,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 25,contencioso,2025T4,440.0,373.0,12.0,0.0,12.0
 25,contencioso,2026T1,373.0,406.0,0.0,0.0,0.0
 25,contencioso,2026T2,406.0,415.0,0.0,0.0,0.0
+25,contencioso,2026T3,415.0,426.0,0.0,0.0,0.0
 25,mercantil,2013T1,431.0,418.0,0.0,,
 25,mercantil,2013T2,418.0,452.0,0.0,0.0,0.0
 25,mercantil,2013T3,452.0,458.0,0.0,0.0,0.0
@@ -5339,6 +5437,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 25,mercantil,2025T4,1111.0,1226.0,0.0,0.0,0.0
 25,mercantil,2026T1,1226.0,1289.0,0.0,0.0,0.0
 25,mercantil,2026T2,1289.0,1314.0,2.0,0.0,2.0
+25,mercantil,2026T3,1314.0,1393.0,0.0,0.0,0.0
 25,social,2013T1,1774.0,1888.0,-4.0,,
 25,social,2013T2,1888.0,1975.0,-3.0,0.0,-3.0
 25,social,2013T3,1975.0,2416.0,181.0,0.0,181.0
@@ -5391,6 +5490,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 25,social,2025T4,2198.0,2105.0,-1.0,0.0,-1.0
 25,social,2026T1,2105.0,2051.0,-43.0,0.0,-43.0
 25,social,2026T2,2051.0,2019.0,-8.0,0.0,-8.0
+25,social,2026T3,2019.0,2100.0,0.0,0.0,0.0
 26,civil,2013T1,4364.0,4027.0,233.0,,
 26,civil,2013T2,4027.0,3875.0,-42.0,0.0,-42.0
 26,civil,2013T3,3875.0,4300.0,-1.0,0.0,-1.0
@@ -5445,6 +5545,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 26,civil,2025T4,9133.0,8203.0,-3.0,0.0,-3.0
 26,civil,2026T1,8203.0,8623.0,-138.0,0.0,-138.0
 26,civil,2026T2,8623.0,8434.0,-40.0,0.0,-40.0
+26,civil,2026T3,8434.0,8355.0,1.0,0.0,1.0
 26,contencioso,2013T1,838.0,751.0,3.0,,
 26,contencioso,2013T2,751.0,802.0,3.0,0.0,3.0
 26,contencioso,2013T3,802.0,885.0,6.0,0.0,6.0
@@ -5499,6 +5600,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 26,contencioso,2025T4,299.0,370.0,7.0,0.0,7.0
 26,contencioso,2026T1,370.0,353.0,14.0,0.0,14.0
 26,contencioso,2026T2,353.0,378.0,3.0,0.0,3.0
+26,contencioso,2026T3,378.0,401.0,0.0,0.0,0.0
 26,mercantil,2013T1,265.0,293.0,0.0,,
 26,mercantil,2013T2,293.0,302.0,-12.0,0.0,-12.0
 26,mercantil,2013T3,302.0,334.0,0.0,0.0,0.0
@@ -5553,6 +5655,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 26,mercantil,2025T4,408.0,410.0,-6.0,0.0,-6.0
 26,mercantil,2026T1,410.0,469.0,-8.0,0.0,-8.0
 26,mercantil,2026T2,469.0,554.0,5.0,0.0,5.0
+26,mercantil,2026T3,554.0,531.0,-11.0,0.0,-11.0
 26,social,2013T1,1330.0,1382.0,-9.0,,
 26,social,2013T2,1382.0,1718.0,-8.0,0.0,-8.0
 26,social,2013T3,1718.0,1938.0,-34.0,0.0,-34.0
@@ -5607,6 +5710,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 26,social,2025T4,3157.0,3454.0,-4.0,0.0,-4.0
 26,social,2026T1,3454.0,3524.0,-12.0,0.0,-12.0
 26,social,2026T2,3524.0,3580.0,11.0,0.0,11.0
+26,social,2026T3,3580.0,3746.0,-9.0,0.0,-9.0
 27,civil,2013T1,6068.0,5557.0,-77.0,,
 27,civil,2013T2,5557.0,5675.0,-29.0,0.0,-29.0
 27,civil,2013T3,5675.0,5791.0,-106.0,0.0,-106.0
@@ -5661,6 +5765,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 27,civil,2025T4,14003.0,13619.0,1.0,0.0,1.0
 27,civil,2026T1,13619.0,14488.0,-57.0,0.0,-57.0
 27,civil,2026T2,14488.0,14895.0,-100.0,0.0,-100.0
+27,civil,2026T3,14895.0,15238.0,-180.0,0.0,-180.0
 27,contencioso,2013T1,1101.0,979.0,1.0,,
 27,contencioso,2013T2,979.0,839.0,0.0,0.0,0.0
 27,contencioso,2013T3,839.0,841.0,0.0,0.0,0.0
@@ -5715,6 +5820,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 27,contencioso,2025T4,440.0,463.0,0.0,0.0,0.0
 27,contencioso,2026T1,463.0,457.0,-1.0,0.0,-1.0
 27,contencioso,2026T2,457.0,439.0,0.0,0.0,0.0
+27,contencioso,2026T3,439.0,432.0,0.0,0.0,0.0
 27,mercantil,2013T1,176.0,164.0,0.0,,
 27,mercantil,2013T2,164.0,166.0,0.0,0.0,0.0
 27,mercantil,2013T3,166.0,161.0,0.0,0.0,0.0
@@ -5769,6 +5875,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 27,mercantil,2025T4,180.0,156.0,0.0,0.0,0.0
 27,mercantil,2026T1,156.0,188.0,0.0,0.0,0.0
 27,mercantil,2026T2,188.0,228.0,0.0,0.0,0.0
+27,mercantil,2026T3,228.0,195.0,0.0,0.0,0.0
 27,social,2013T1,2016.0,1989.0,-45.0,,
 27,social,2013T2,1989.0,2249.0,-31.0,0.0,-31.0
 27,social,2013T3,2249.0,2489.0,-11.0,0.0,-11.0
@@ -5823,6 +5930,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 27,social,2025T4,4561.0,4327.0,4.0,0.0,4.0
 27,social,2026T1,4327.0,4421.0,-5.0,0.0,-5.0
 27,social,2026T2,4421.0,4272.0,-7.0,0.0,-7.0
+27,social,2026T3,4272.0,4379.0,-1.0,0.0,-1.0
 28,civil,2013T1,155882.0,143203.0,953.0,,
 28,civil,2013T2,143203.0,133534.0,-843.0,0.0,-843.0
 28,civil,2013T3,133534.0,133498.0,-545.0,0.0,-545.0
@@ -5872,11 +5980,12 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 28,civil,2024T3,429240.0,467399.0,256.0,-7.0,249.0
 28,civil,2024T4,467399.0,504791.0,1790.0,0.0,1790.0
 28,civil,2025T1,504791.0,549332.0,769.0,0.0,769.0
-28,civil,2025T2,549361.0,549998.0,-942.0,29.0,-913.0
+28,civil,2025T2,549332.0,549998.0,-934.0,0.0,-934.0
 28,civil,2025T3,549998.0,538880.0,-461.0,0.0,-461.0
 28,civil,2025T4,538880.0,542160.0,3224.0,0.0,3224.0
 28,civil,2026T1,542160.0,547803.0,1015.0,0.0,1015.0
 28,civil,2026T2,547803.0,549787.0,567.0,0.0,567.0
+28,civil,2026T3,549787.0,575595.0,6939.0,0.0,6939.0
 28,contencioso,2013T1,44823.0,41940.0,76.0,,
 28,contencioso,2013T2,41940.0,38248.0,82.0,0.0,82.0
 28,contencioso,2013T3,38248.0,37579.0,55.0,0.0,55.0
@@ -5931,6 +6040,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 28,contencioso,2025T4,17567.0,17464.0,43.0,0.0,43.0
 28,contencioso,2026T1,17464.0,19080.0,60.0,0.0,60.0
 28,contencioso,2026T2,19080.0,18837.0,192.0,0.0,192.0
+28,contencioso,2026T3,18837.0,19150.0,92.0,0.0,92.0
 28,mercantil,2013T1,10258.0,10579.0,-6.0,,
 28,mercantil,2013T2,10579.0,11013.0,-5.0,0.0,-5.0
 28,mercantil,2013T3,11013.0,11543.0,-12.0,0.0,-12.0
@@ -5985,6 +6095,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 28,mercantil,2025T4,18902.0,22747.0,323.0,0.0,323.0
 28,mercantil,2026T1,22747.0,24192.0,690.0,0.0,690.0
 28,mercantil,2026T2,24192.0,24585.0,-147.0,0.0,-147.0
+28,mercantil,2026T3,24585.0,26943.0,-23.0,0.0,-23.0
 28,social,2013T1,43687.0,45281.0,-1564.0,,
 28,social,2013T2,45281.0,46236.0,-1246.0,0.0,-1246.0
 28,social,2013T3,46236.0,49022.0,-1087.0,0.0,-1087.0
@@ -6039,6 +6150,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 28,social,2025T4,71664.0,75461.0,285.0,0.0,285.0
 28,social,2026T1,75461.0,77770.0,-146.0,0.0,-146.0
 28,social,2026T2,77770.0,80476.0,-68.0,0.0,-68.0
+28,social,2026T3,80476.0,86857.0,57.0,0.0,57.0
 29,civil,2013T1,60529.0,56414.0,641.0,,
 29,civil,2013T2,56414.0,52304.0,256.0,0.0,256.0
 29,civil,2013T3,52304.0,50647.0,292.0,0.0,292.0
@@ -6093,6 +6205,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 29,civil,2025T4,101543.0,99106.0,763.0,0.0,763.0
 29,civil,2026T1,99072.0,103413.0,4270.0,-34.0,4236.0
 29,civil,2026T2,103413.0,100314.0,340.0,0.0,340.0
+29,civil,2026T3,100314.0,102284.0,-263.0,0.0,-263.0
 29,contencioso,2013T1,7564.0,6790.0,119.0,,
 29,contencioso,2013T2,6790.0,7145.0,905.0,0.0,905.0
 29,contencioso,2013T3,7145.0,7197.0,32.0,0.0,32.0
@@ -6147,6 +6260,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 29,contencioso,2025T4,4993.0,4681.0,41.0,0.0,41.0
 29,contencioso,2026T1,4681.0,4830.0,2.0,0.0,2.0
 29,contencioso,2026T2,4830.0,4888.0,-4.0,0.0,-4.0
+29,contencioso,2026T3,4888.0,5194.0,-1.0,0.0,-1.0
 29,mercantil,2013T1,3083.0,3174.0,-2.0,,
 29,mercantil,2013T2,3174.0,3117.0,-1.0,0.0,-1.0
 29,mercantil,2013T3,3117.0,3308.0,-4.0,0.0,-4.0
@@ -6201,6 +6315,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 29,mercantil,2025T4,3944.0,3866.0,-26.0,0.0,-26.0
 29,mercantil,2026T1,3866.0,3846.0,-25.0,0.0,-25.0
 29,mercantil,2026T2,3846.0,3777.0,-36.0,0.0,-36.0
+29,mercantil,2026T3,3777.0,3808.0,-12.0,0.0,-12.0
 29,social,2013T1,13352.0,13126.0,-782.0,,
 29,social,2013T2,13126.0,12242.0,-1410.0,0.0,-1410.0
 29,social,2013T3,12242.0,12790.0,-976.0,0.0,-976.0
@@ -6255,6 +6370,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 29,social,2025T4,28185.0,30383.0,406.0,0.0,406.0
 29,social,2026T1,30383.0,30652.0,-9.0,0.0,-9.0
 29,social,2026T2,30652.0,31001.0,6.0,0.0,6.0
+29,social,2026T3,31001.0,32455.0,151.0,0.0,151.0
 30,civil,2013T1,54827.0,52947.0,1228.0,,
 30,civil,2013T2,52947.0,51496.0,132.0,0.0,132.0
 30,civil,2013T3,51496.0,51763.0,-70.0,0.0,-70.0
@@ -6309,6 +6425,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 30,civil,2025T4,139487.0,135272.0,79.0,0.0,79.0
 30,civil,2026T1,135271.0,136058.0,656.0,-1.0,655.0
 30,civil,2026T2,136058.0,138945.0,-97.0,0.0,-97.0
+30,civil,2026T3,138955.0,139448.0,-783.0,10.0,-773.0
 30,contencioso,2013T1,6947.0,5877.0,55.0,,
 30,contencioso,2013T2,5877.0,5079.0,70.0,0.0,70.0
 30,contencioso,2013T3,5079.0,4924.0,29.0,0.0,29.0
@@ -6363,6 +6480,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 30,contencioso,2025T4,4449.0,4341.0,5.0,0.0,5.0
 30,contencioso,2026T1,4341.0,4324.0,3.0,0.0,3.0
 30,contencioso,2026T2,4324.0,4534.0,16.0,0.0,16.0
+30,contencioso,2026T3,4534.0,4795.0,57.0,0.0,57.0
 30,mercantil,2013T1,2391.0,2396.0,0.0,,
 30,mercantil,2013T2,2396.0,2358.0,35.0,0.0,35.0
 30,mercantil,2013T3,2358.0,2421.0,0.0,0.0,0.0
@@ -6417,6 +6535,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 30,mercantil,2025T4,2143.0,2023.0,0.0,0.0,0.0
 30,mercantil,2026T1,2023.0,1923.0,-65.0,0.0,-65.0
 30,mercantil,2026T2,1923.0,1887.0,24.0,0.0,24.0
+30,mercantil,2026T3,1887.0,1932.0,-9.0,0.0,-9.0
 30,social,2013T1,12238.0,11355.0,-205.0,,
 30,social,2013T2,11355.0,11315.0,-106.0,0.0,-106.0
 30,social,2013T3,11315.0,12122.0,-60.0,0.0,-60.0
@@ -6471,6 +6590,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 30,social,2025T4,17731.0,17760.0,-5.0,0.0,-5.0
 30,social,2026T1,17760.0,17312.0,-42.0,0.0,-42.0
 30,social,2026T2,17312.0,17739.0,-69.0,0.0,-69.0
+30,social,2026T3,17739.0,18966.0,-16.0,0.0,-16.0
 31,civil,2013T1,7178.0,6146.0,-221.0,,
 31,civil,2013T2,6146.0,6283.0,10.0,0.0,10.0
 31,civil,2013T3,6283.0,6228.0,-154.0,0.0,-154.0
@@ -6525,6 +6645,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 31,civil,2025T4,15804.0,14241.0,-737.0,0.0,-737.0
 31,civil,2026T1,15489.0,17074.0,121.0,1248.0,1369.0
 31,civil,2026T2,17074.0,15765.0,-1490.0,0.0,-1490.0
+31,civil,2026T3,17380.0,17722.0,201.0,1615.0,1816.0
 31,contencioso,2013T1,1813.0,1621.0,11.0,,
 31,contencioso,2013T2,1621.0,1447.0,4.0,0.0,4.0
 31,contencioso,2013T3,1447.0,1415.0,4.0,0.0,4.0
@@ -6579,6 +6700,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 31,contencioso,2025T4,624.0,663.0,35.0,0.0,35.0
 31,contencioso,2026T1,663.0,595.0,0.0,0.0,0.0
 31,contencioso,2026T2,595.0,563.0,0.0,0.0,0.0
+31,contencioso,2026T3,563.0,585.0,5.0,0.0,5.0
 31,mercantil,2013T1,580.0,618.0,0.0,,
 31,mercantil,2013T2,618.0,649.0,0.0,0.0,0.0
 31,mercantil,2013T3,649.0,662.0,0.0,0.0,0.0
@@ -6633,6 +6755,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 31,mercantil,2025T4,820.0,898.0,-1.0,0.0,-1.0
 31,mercantil,2026T1,898.0,927.0,-3.0,0.0,-3.0
 31,mercantil,2026T2,927.0,1171.0,64.0,0.0,64.0
+31,mercantil,2026T3,1171.0,1231.0,3.0,0.0,3.0
 31,social,2013T1,3193.0,3340.0,-10.0,,
 31,social,2013T2,3340.0,4033.0,-10.0,0.0,-10.0
 31,social,2013T3,4033.0,4655.0,-8.0,0.0,-8.0
@@ -6687,6 +6810,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 31,social,2025T4,4641.0,4748.0,5.0,0.0,5.0
 31,social,2026T1,4748.0,4789.0,-8.0,0.0,-8.0
 31,social,2026T2,4789.0,4855.0,-5.0,0.0,-5.0
+31,social,2026T3,4855.0,5166.0,7.0,0.0,7.0
 32,civil,2013T1,5269.0,4933.0,-29.0,,
 32,civil,2013T2,4933.0,4962.0,-6.0,0.0,-6.0
 32,civil,2013T3,4962.0,5411.0,-6.0,0.0,-6.0
@@ -6741,6 +6865,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 32,civil,2025T4,9554.0,9182.0,-47.0,0.0,-47.0
 32,civil,2026T1,9182.0,9729.0,6.0,0.0,6.0
 32,civil,2026T2,9729.0,10481.0,-5.0,0.0,-5.0
+32,civil,2026T3,10481.0,10809.0,0.0,0.0,0.0
 32,contencioso,2013T1,467.0,400.0,5.0,,
 32,contencioso,2013T2,400.0,353.0,3.0,0.0,3.0
 32,contencioso,2013T3,353.0,362.0,5.0,0.0,5.0
@@ -6795,6 +6920,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 32,contencioso,2025T4,450.0,517.0,42.0,0.0,42.0
 32,contencioso,2026T1,517.0,593.0,0.0,0.0,0.0
 32,contencioso,2026T2,593.0,609.0,0.0,0.0,0.0
+32,contencioso,2026T3,609.0,658.0,0.0,0.0,0.0
 32,mercantil,2013T1,265.0,289.0,0.0,,
 32,mercantil,2013T2,289.0,308.0,-5.0,0.0,-5.0
 32,mercantil,2013T3,308.0,307.0,0.0,0.0,0.0
@@ -6849,6 +6975,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 32,mercantil,2025T4,432.0,413.0,-5.0,0.0,-5.0
 32,mercantil,2026T1,413.0,437.0,-9.0,0.0,-9.0
 32,mercantil,2026T2,437.0,468.0,-8.0,0.0,-8.0
+32,mercantil,2026T3,468.0,440.0,-5.0,0.0,-5.0
 32,social,2013T1,606.0,616.0,-10.0,,
 32,social,2013T2,616.0,645.0,-6.0,0.0,-6.0
 32,social,2013T3,645.0,787.0,-14.0,0.0,-14.0
@@ -6903,6 +7030,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 32,social,2025T4,1014.0,964.0,0.0,0.0,0.0
 32,social,2026T1,964.0,1118.0,1.0,0.0,1.0
 32,social,2026T2,1118.0,1180.0,4.0,0.0,4.0
+32,social,2026T3,1180.0,1292.0,0.0,0.0,0.0
 33,civil,2013T1,16223.0,13593.0,-31.0,,
 33,civil,2013T2,13593.0,12874.0,-10.0,0.0,-10.0
 33,civil,2013T3,12874.0,13496.0,-26.0,0.0,-26.0
@@ -6957,6 +7085,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 33,civil,2025T4,28501.0,28125.0,103.0,0.0,103.0
 33,civil,2026T1,28125.0,28519.0,9.0,0.0,9.0
 33,civil,2026T2,28519.0,28223.0,389.0,0.0,389.0
+33,civil,2026T3,28223.0,28762.0,-147.0,0.0,-147.0
 33,contencioso,2013T1,1674.0,1382.0,2.0,,
 33,contencioso,2013T2,1382.0,1269.0,7.0,0.0,7.0
 33,contencioso,2013T3,1269.0,1324.0,3.0,0.0,3.0
@@ -7011,6 +7140,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 33,contencioso,2025T4,1149.0,1067.0,6.0,0.0,6.0
 33,contencioso,2026T1,1067.0,1021.0,7.0,0.0,7.0
 33,contencioso,2026T2,1021.0,964.0,6.0,0.0,6.0
+33,contencioso,2026T3,964.0,1083.0,7.0,0.0,7.0
 33,mercantil,2013T1,1240.0,1004.0,-271.0,,
 33,mercantil,2013T2,1004.0,1070.0,2.0,0.0,2.0
 33,mercantil,2013T3,1070.0,1089.0,0.0,0.0,0.0
@@ -7065,6 +7195,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 33,mercantil,2025T4,1681.0,1722.0,-13.0,0.0,-13.0
 33,mercantil,2026T1,1722.0,1645.0,-1.0,0.0,-1.0
 33,mercantil,2026T2,1645.0,1766.0,136.0,0.0,136.0
+33,mercantil,2026T3,1766.0,1753.0,-1.0,0.0,-1.0
 33,social,2013T1,5737.0,5788.0,-407.0,,
 33,social,2013T2,5788.0,6413.0,-589.0,0.0,-589.0
 33,social,2013T3,6413.0,7178.0,-265.0,0.0,-265.0
@@ -7119,6 +7250,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 33,social,2025T4,8061.0,8244.0,-164.0,0.0,-164.0
 33,social,2026T1,8244.0,7994.0,-129.0,0.0,-129.0
 33,social,2026T2,7994.0,8051.0,-313.0,0.0,-313.0
+33,social,2026T3,8051.0,9455.0,9.0,0.0,9.0
 34,civil,2013T1,2594.0,3029.0,646.0,,
 34,civil,2013T2,3029.0,2870.0,-83.0,0.0,-83.0
 34,civil,2013T3,2870.0,3072.0,-26.0,0.0,-26.0
@@ -7173,6 +7305,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 34,civil,2025T4,5353.0,4977.0,0.0,0.0,0.0
 34,civil,2026T1,4977.0,4979.0,-36.0,0.0,-36.0
 34,civil,2026T2,4979.0,4766.0,52.0,0.0,52.0
+34,civil,2026T3,4766.0,5017.0,335.0,0.0,335.0
 34,contencioso,2013T1,81.0,161.0,163.0,,
 34,contencioso,2013T2,161.0,159.0,0.0,0.0,0.0
 34,contencioso,2013T3,159.0,211.0,0.0,0.0,0.0
@@ -7227,6 +7360,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 34,contencioso,2025T4,119.0,152.0,0.0,0.0,0.0
 34,contencioso,2026T1,152.0,125.0,1.0,0.0,1.0
 34,contencioso,2026T2,125.0,174.0,0.0,0.0,0.0
+34,contencioso,2026T3,174.0,226.0,0.0,0.0,0.0
 34,mercantil,2013T1,206.0,160.0,-52.0,,
 34,mercantil,2013T2,160.0,172.0,0.0,0.0,0.0
 34,mercantil,2013T3,172.0,176.0,0.0,0.0,0.0
@@ -7281,6 +7415,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 34,mercantil,2025T4,235.0,289.0,0.0,0.0,0.0
 34,mercantil,2026T1,289.0,283.0,0.0,0.0,0.0
 34,mercantil,2026T2,283.0,232.0,0.0,0.0,0.0
+34,mercantil,2026T3,232.0,229.0,0.0,0.0,0.0
 34,social,2013T1,481.0,409.0,-3.0,,
 34,social,2013T2,409.0,364.0,0.0,0.0,0.0
 34,social,2013T3,364.0,399.0,0.0,0.0,0.0
@@ -7335,6 +7470,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 34,social,2025T4,1277.0,1336.0,0.0,0.0,0.0
 34,social,2026T1,1336.0,1467.0,0.0,0.0,0.0
 34,social,2026T2,1467.0,1673.0,-8.0,0.0,-8.0
+34,social,2026T3,1673.0,1807.0,0.0,0.0,0.0
 35,civil,2013T1,32029.0,28303.0,-236.0,,
 35,civil,2013T2,28303.0,25862.0,44.0,0.0,44.0
 35,civil,2013T3,25862.0,25938.0,100.0,0.0,100.0
@@ -7389,6 +7525,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 35,civil,2025T4,80816.0,80484.0,362.0,0.0,362.0
 35,civil,2026T1,80482.0,82498.0,-596.0,-2.0,-598.0
 35,civil,2026T2,82498.0,86139.0,-309.0,0.0,-309.0
+35,civil,2026T3,86139.0,87920.0,-401.0,0.0,-401.0
 35,contencioso,2013T1,4466.0,4197.0,78.0,,
 35,contencioso,2013T2,4197.0,3971.0,90.0,0.0,90.0
 35,contencioso,2013T3,3971.0,4270.0,161.0,0.0,161.0
@@ -7443,6 +7580,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 35,contencioso,2025T4,2262.0,2461.0,27.0,0.0,27.0
 35,contencioso,2026T1,2461.0,2853.0,23.0,0.0,23.0
 35,contencioso,2026T2,2853.0,3208.0,16.0,0.0,16.0
+35,contencioso,2026T3,3208.0,3563.0,8.0,0.0,8.0
 35,mercantil,2013T1,1217.0,1234.0,-1.0,,
 35,mercantil,2013T2,1234.0,1266.0,0.0,0.0,0.0
 35,mercantil,2013T3,1266.0,1309.0,-2.0,0.0,-2.0
@@ -7497,6 +7635,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 35,mercantil,2025T4,2480.0,2652.0,-8.0,0.0,-8.0
 35,mercantil,2026T1,2652.0,2872.0,34.0,0.0,34.0
 35,mercantil,2026T2,2872.0,2867.0,11.0,0.0,11.0
+35,mercantil,2026T3,2867.0,2932.0,-3.0,0.0,-3.0
 35,social,2013T1,10343.0,10134.0,-163.0,,
 35,social,2013T2,10134.0,10186.0,-129.0,0.0,-129.0
 35,social,2013T3,10186.0,10878.0,-67.0,0.0,-67.0
@@ -7551,6 +7690,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 35,social,2025T4,14331.0,14757.0,95.0,0.0,95.0
 35,social,2026T1,14757.0,15319.0,8.0,0.0,8.0
 35,social,2026T2,15319.0,16505.0,-148.0,0.0,-148.0
+35,social,2026T3,16505.0,18189.0,-7.0,0.0,-7.0
 36,civil,2013T1,23246.0,20080.0,-184.0,,
 36,civil,2013T2,20080.0,19772.0,-304.0,0.0,-304.0
 36,civil,2013T3,19772.0,20173.0,-82.0,0.0,-82.0
@@ -7605,6 +7745,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 36,civil,2025T4,40806.0,38915.0,-789.0,0.0,-789.0
 36,civil,2026T1,38915.0,40519.0,178.0,0.0,178.0
 36,civil,2026T2,40519.0,41823.0,-88.0,0.0,-88.0
+36,civil,2026T3,41823.0,43331.0,-231.0,0.0,-231.0
 36,contencioso,2013T1,1407.0,1327.0,24.0,,
 36,contencioso,2013T2,1327.0,1184.0,3.0,0.0,3.0
 36,contencioso,2013T3,1184.0,1214.0,1.0,0.0,1.0
@@ -7659,6 +7800,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 36,contencioso,2025T4,1128.0,1151.0,12.0,0.0,12.0
 36,contencioso,2026T1,1151.0,1121.0,8.0,0.0,8.0
 36,contencioso,2026T2,1121.0,1176.0,15.0,0.0,15.0
+36,contencioso,2026T3,1176.0,1265.0,10.0,0.0,10.0
 36,mercantil,2013T1,933.0,902.0,0.0,,
 36,mercantil,2013T2,902.0,880.0,1.0,0.0,1.0
 36,mercantil,2013T3,880.0,933.0,-1.0,0.0,-1.0
@@ -7713,6 +7855,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 36,mercantil,2025T4,3885.0,3496.0,-3.0,0.0,-3.0
 36,mercantil,2026T1,3496.0,3232.0,26.0,0.0,26.0
 36,mercantil,2026T2,3232.0,2866.0,-1.0,0.0,-1.0
+36,mercantil,2026T3,2866.0,2488.0,-40.0,0.0,-40.0
 36,social,2013T1,5519.0,5648.0,-67.0,,
 36,social,2013T2,5648.0,5628.0,-73.0,0.0,-73.0
 36,social,2013T3,5628.0,6470.0,-82.0,0.0,-82.0
@@ -7767,6 +7910,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 36,social,2025T4,8235.0,7905.0,-89.0,0.0,-89.0
 36,social,2026T1,7905.0,7599.0,-46.0,0.0,-46.0
 36,social,2026T2,7599.0,7250.0,-10.0,0.0,-10.0
+36,social,2026T3,7250.0,8037.0,-42.0,0.0,-42.0
 37,civil,2013T1,4352.0,3865.0,-9.0,,
 37,civil,2013T2,3865.0,3308.0,0.0,0.0,0.0
 37,civil,2013T3,3308.0,3478.0,-21.0,0.0,-21.0
@@ -7821,6 +7965,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 37,civil,2025T4,8299.0,8056.0,-8.0,0.0,-8.0
 37,civil,2026T1,8056.0,8867.0,1.0,0.0,1.0
 37,civil,2026T2,8867.0,8804.0,6.0,0.0,6.0
+37,civil,2026T3,8804.0,9051.0,145.0,0.0,145.0
 37,contencioso,2013T1,1158.0,1036.0,10.0,,
 37,contencioso,2013T2,1036.0,935.0,-1.0,0.0,-1.0
 37,contencioso,2013T3,935.0,911.0,0.0,0.0,0.0
@@ -7875,6 +8020,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 37,contencioso,2025T4,428.0,430.0,0.0,0.0,0.0
 37,contencioso,2026T1,430.0,412.0,0.0,0.0,0.0
 37,contencioso,2026T2,412.0,346.0,0.0,0.0,0.0
+37,contencioso,2026T3,346.0,411.0,0.0,0.0,0.0
 37,mercantil,2013T1,348.0,380.0,0.0,,
 37,mercantil,2013T2,380.0,380.0,0.0,0.0,0.0
 37,mercantil,2013T3,380.0,423.0,0.0,0.0,0.0
@@ -7929,6 +8075,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 37,mercantil,2025T4,639.0,673.0,2.0,0.0,2.0
 37,mercantil,2026T1,673.0,729.0,0.0,0.0,0.0
 37,mercantil,2026T2,729.0,777.0,0.0,0.0,0.0
+37,mercantil,2026T3,777.0,824.0,0.0,0.0,0.0
 37,social,2013T1,419.0,474.0,-85.0,,
 37,social,2013T2,474.0,516.0,-142.0,0.0,-142.0
 37,social,2013T3,516.0,621.0,-110.0,0.0,-110.0
@@ -7983,6 +8130,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 37,social,2025T4,712.0,613.0,50.0,0.0,50.0
 37,social,2026T1,613.0,540.0,-27.0,0.0,-27.0
 37,social,2026T2,540.0,626.0,0.0,0.0,0.0
+37,social,2026T3,626.0,713.0,-94.0,0.0,-94.0
 38,civil,2013T1,30953.0,27694.0,147.0,,
 38,civil,2013T2,27668.0,25081.0,29.0,-26.0,3.0
 38,civil,2013T3,25081.0,24329.0,8.0,0.0,8.0
@@ -8037,6 +8185,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 38,civil,2025T4,82401.0,80141.0,2.0,0.0,2.0
 38,civil,2026T1,80141.0,79941.0,-1438.0,0.0,-1438.0
 38,civil,2026T2,79941.0,83967.0,-224.0,0.0,-224.0
+38,civil,2026T3,83967.0,85161.0,-39.0,0.0,-39.0
 38,contencioso,2013T1,2054.0,2207.0,12.0,,
 38,contencioso,2013T2,2207.0,1883.0,13.0,0.0,13.0
 38,contencioso,2013T3,1883.0,1886.0,29.0,0.0,29.0
@@ -8091,6 +8240,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 38,contencioso,2025T4,3351.0,3124.0,3.0,0.0,3.0
 38,contencioso,2026T1,3124.0,3143.0,15.0,0.0,15.0
 38,contencioso,2026T2,3143.0,3092.0,11.0,0.0,11.0
+38,contencioso,2026T3,3092.0,3237.0,8.0,0.0,8.0
 38,mercantil,2013T1,999.0,676.0,-249.0,,
 38,mercantil,2013T2,676.0,769.0,-2.0,0.0,-2.0
 38,mercantil,2013T3,769.0,835.0,0.0,0.0,0.0
@@ -8145,6 +8295,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 38,mercantil,2025T4,2132.0,2337.0,-3.0,0.0,-3.0
 38,mercantil,2026T1,2337.0,2614.0,-3.0,0.0,-3.0
 38,mercantil,2026T2,2614.0,2976.0,-4.0,0.0,-4.0
+38,mercantil,2026T3,2976.0,3230.0,5.0,0.0,5.0
 38,social,2013T1,6486.0,6801.0,-484.0,,
 38,social,2013T2,6801.0,6848.0,-186.0,0.0,-186.0
 38,social,2013T3,6848.0,7577.0,-279.0,0.0,-279.0
@@ -8199,6 +8350,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 38,social,2025T4,8368.0,8598.0,-20.0,0.0,-20.0
 38,social,2026T1,8598.0,8811.0,-28.0,0.0,-28.0
 38,social,2026T2,8811.0,9117.0,-10.0,0.0,-10.0
+38,social,2026T3,9117.0,9498.0,-182.0,0.0,-182.0
 39,civil,2013T1,14703.0,12823.0,-103.0,,
 39,civil,2013T2,12823.0,12291.0,-154.0,0.0,-154.0
 39,civil,2013T3,12291.0,12734.0,13.0,0.0,13.0
@@ -8253,6 +8405,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 39,civil,2025T4,20705.0,20080.0,2.0,0.0,2.0
 39,civil,2026T1,20080.0,21254.0,25.0,0.0,25.0
 39,civil,2026T2,21254.0,22215.0,315.0,0.0,315.0
+39,civil,2026T3,22238.0,22773.0,199.0,23.0,222.0
 39,contencioso,2013T1,988.0,807.0,3.0,,
 39,contencioso,2013T2,807.0,619.0,3.0,0.0,3.0
 39,contencioso,2013T3,619.0,653.0,9.0,0.0,9.0
@@ -8307,6 +8460,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 39,contencioso,2025T4,659.0,827.0,4.0,0.0,4.0
 39,contencioso,2026T1,827.0,857.0,0.0,0.0,0.0
 39,contencioso,2026T2,857.0,833.0,0.0,0.0,0.0
+39,contencioso,2026T3,833.0,867.0,0.0,0.0,0.0
 39,mercantil,2013T1,686.0,706.0,0.0,,
 39,mercantil,2013T2,706.0,694.0,0.0,0.0,0.0
 39,mercantil,2013T3,694.0,710.0,0.0,0.0,0.0
@@ -8361,6 +8515,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 39,mercantil,2025T4,791.0,715.0,0.0,0.0,0.0
 39,mercantil,2026T1,715.0,843.0,19.0,0.0,19.0
 39,mercantil,2026T2,843.0,1095.0,-22.0,0.0,-22.0
+39,mercantil,2026T3,1095.0,1178.0,-2.0,0.0,-2.0
 39,social,2013T1,3283.0,3259.0,-45.0,,
 39,social,2013T2,3259.0,3016.0,-70.0,0.0,-70.0
 39,social,2013T3,3016.0,3720.0,-41.0,0.0,-41.0
@@ -8415,6 +8570,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 39,social,2025T4,6470.0,6778.0,-9.0,0.0,-9.0
 39,social,2026T1,6778.0,7250.0,-17.0,0.0,-17.0
 39,social,2026T2,7250.0,7592.0,-17.0,0.0,-17.0
+39,social,2026T3,7592.0,8278.0,-11.0,0.0,-11.0
 40,civil,2013T1,2845.0,2605.0,29.0,,
 40,civil,2013T2,2605.0,2494.0,80.0,0.0,80.0
 40,civil,2013T3,2494.0,2265.0,-4.0,0.0,-4.0
@@ -8469,6 +8625,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 40,civil,2025T4,5410.0,5055.0,35.0,0.0,35.0
 40,civil,2026T1,5055.0,5325.0,44.0,0.0,44.0
 40,civil,2026T2,5325.0,5356.0,-33.0,0.0,-33.0
+40,civil,2026T3,5356.0,5519.0,0.0,0.0,0.0
 40,contencioso,2013T1,137.0,144.0,0.0,,
 40,contencioso,2013T2,144.0,103.0,0.0,0.0,0.0
 40,contencioso,2013T3,103.0,116.0,0.0,0.0,0.0
@@ -8523,6 +8680,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 40,contencioso,2025T4,145.0,150.0,1.0,0.0,1.0
 40,contencioso,2026T1,150.0,150.0,2.0,0.0,2.0
 40,contencioso,2026T2,150.0,158.0,0.0,0.0,0.0
+40,contencioso,2026T3,158.0,170.0,0.0,0.0,0.0
 40,mercantil,2013T1,251.0,215.0,0.0,,
 40,mercantil,2013T2,215.0,221.0,0.0,0.0,0.0
 40,mercantil,2013T3,221.0,255.0,0.0,0.0,0.0
@@ -8577,6 +8735,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 40,mercantil,2025T4,323.0,331.0,-3.0,0.0,-3.0
 40,mercantil,2026T1,331.0,334.0,-2.0,0.0,-2.0
 40,mercantil,2026T2,334.0,337.0,-3.0,0.0,-3.0
+40,mercantil,2026T3,337.0,336.0,-1.0,0.0,-1.0
 40,social,2013T1,508.0,501.0,-18.0,,
 40,social,2013T2,501.0,751.0,-25.0,0.0,-25.0
 40,social,2013T3,751.0,801.0,-31.0,0.0,-31.0
@@ -8631,6 +8790,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 40,social,2025T4,545.0,477.0,1.0,0.0,1.0
 40,social,2026T1,477.0,511.0,3.0,0.0,3.0
 40,social,2026T2,511.0,565.0,0.0,0.0,0.0
+40,social,2026T3,565.0,644.0,0.0,0.0,0.0
 41,civil,2013T1,63004.0,60026.0,346.0,,
 41,civil,2013T2,60026.0,56126.0,-416.0,0.0,-416.0
 41,civil,2013T3,56126.0,56333.0,304.0,0.0,304.0
@@ -8685,6 +8845,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 41,civil,2025T4,119867.0,116505.0,1008.0,2.0,1010.0
 41,civil,2026T1,116506.0,118938.0,470.0,1.0,471.0
 41,civil,2026T2,118938.0,121875.0,1284.0,0.0,1284.0
+41,civil,2026T3,121966.0,125591.0,-7.0,91.0,84.0
 41,contencioso,2013T1,11180.0,10052.0,55.0,,
 41,contencioso,2013T2,10052.0,9205.0,37.0,0.0,37.0
 41,contencioso,2013T3,9205.0,9076.0,8.0,0.0,8.0
@@ -8739,6 +8900,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 41,contencioso,2025T4,4502.0,4559.0,19.0,0.0,19.0
 41,contencioso,2026T1,4559.0,4343.0,7.0,0.0,7.0
 41,contencioso,2026T2,4343.0,4423.0,16.0,0.0,16.0
+41,contencioso,2026T3,4423.0,4778.0,74.0,0.0,74.0
 41,mercantil,2013T1,2437.0,2504.0,-15.0,,
 41,mercantil,2013T2,2504.0,2482.0,-2.0,0.0,-2.0
 41,mercantil,2013T3,2482.0,2687.0,66.0,0.0,66.0
@@ -8793,6 +8955,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 41,mercantil,2025T4,2032.0,2037.0,-1.0,0.0,-1.0
 41,mercantil,2026T1,2037.0,2269.0,6.0,0.0,6.0
 41,mercantil,2026T2,2269.0,1898.0,-140.0,0.0,-140.0
+41,mercantil,2026T3,1898.0,2169.0,-9.0,0.0,-9.0
 41,social,2013T1,17447.0,17660.0,-40.0,,
 41,social,2013T2,17660.0,18243.0,-115.0,0.0,-115.0
 41,social,2013T3,18243.0,19463.0,-40.0,0.0,-40.0
@@ -8847,6 +9010,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 41,social,2025T4,29076.0,28959.0,-4.0,0.0,-4.0
 41,social,2026T1,28959.0,29295.0,-8.0,0.0,-8.0
 41,social,2026T2,29294.0,29907.0,96.0,-1.0,95.0
+41,social,2026T3,29907.0,31879.0,5.0,0.0,5.0
 42,civil,2013T1,1310.0,1144.0,4.0,,
 42,civil,2013T2,1144.0,1034.0,-32.0,0.0,-32.0
 42,civil,2013T3,1034.0,1135.0,0.0,0.0,0.0
@@ -8901,6 +9065,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 42,civil,2025T4,2267.0,2321.0,-6.0,0.0,-6.0
 42,civil,2026T1,2321.0,2314.0,-104.0,0.0,-104.0
 42,civil,2026T2,2314.0,2509.0,-1.0,0.0,-1.0
+42,civil,2026T3,2509.0,2639.0,0.0,0.0,0.0
 42,contencioso,2013T1,389.0,338.0,0.0,,
 42,contencioso,2013T2,338.0,370.0,0.0,0.0,0.0
 42,contencioso,2013T3,370.0,438.0,0.0,0.0,0.0
@@ -8955,6 +9120,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 42,contencioso,2025T4,61.0,62.0,0.0,0.0,0.0
 42,contencioso,2026T1,62.0,56.0,0.0,0.0,0.0
 42,contencioso,2026T2,56.0,77.0,0.0,0.0,0.0
+42,contencioso,2026T3,77.0,94.0,-2.0,0.0,-2.0
 42,mercantil,2013T1,56.0,59.0,9.0,,
 42,mercantil,2013T2,59.0,72.0,0.0,0.0,0.0
 42,mercantil,2013T3,72.0,76.0,7.0,0.0,7.0
@@ -9009,6 +9175,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 42,mercantil,2025T4,75.0,94.0,0.0,0.0,0.0
 42,mercantil,2026T1,94.0,108.0,0.0,0.0,0.0
 42,mercantil,2026T2,108.0,110.0,3.0,0.0,3.0
+42,mercantil,2026T3,110.0,111.0,0.0,0.0,0.0
 42,social,2013T1,144.0,191.0,-29.0,,
 42,social,2013T2,191.0,194.0,-19.0,0.0,-19.0
 42,social,2013T3,194.0,223.0,-23.0,0.0,-23.0
@@ -9063,6 +9230,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 42,social,2025T4,422.0,518.0,10.0,0.0,10.0
 42,social,2026T1,518.0,523.0,-16.0,0.0,-16.0
 42,social,2026T2,523.0,509.0,-10.0,0.0,-10.0
+42,social,2026T3,509.0,493.0,-3.0,0.0,-3.0
 43,civil,2013T1,22856.0,20812.0,-687.0,,
 43,civil,2013T2,20812.0,19899.0,-2.0,0.0,-2.0
 43,civil,2013T3,19899.0,19914.0,-335.0,0.0,-335.0
@@ -9117,6 +9285,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 43,civil,2025T4,45086.0,43362.0,-48.0,0.0,-48.0
 43,civil,2026T1,43362.0,44790.0,32.0,0.0,32.0
 43,civil,2026T2,44790.0,47520.0,234.0,0.0,234.0
+43,civil,2026T3,47520.0,49039.0,18.0,0.0,18.0
 43,contencioso,2013T1,1476.0,1390.0,16.0,,
 43,contencioso,2013T2,1390.0,1325.0,23.0,0.0,23.0
 43,contencioso,2013T3,1325.0,1350.0,10.0,0.0,10.0
@@ -9171,6 +9340,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 43,contencioso,2025T4,1458.0,1448.0,-3.0,0.0,-3.0
 43,contencioso,2026T1,1448.0,1433.0,31.0,0.0,31.0
 43,contencioso,2026T2,1433.0,1378.0,-3.0,0.0,-3.0
+43,contencioso,2026T3,1378.0,1328.0,1.0,0.0,1.0
 43,mercantil,2013T1,941.0,944.0,0.0,,
 43,mercantil,2013T2,944.0,964.0,-4.0,0.0,-4.0
 43,mercantil,2013T3,964.0,1040.0,0.0,0.0,0.0
@@ -9225,6 +9395,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 43,mercantil,2025T4,1374.0,1296.0,0.0,0.0,0.0
 43,mercantil,2026T1,1296.0,1501.0,0.0,0.0,0.0
 43,mercantil,2026T2,1501.0,1607.0,0.0,0.0,0.0
+43,mercantil,2026T3,1607.0,1812.0,25.0,0.0,25.0
 43,social,2013T1,4872.0,4886.0,-46.0,,
 43,social,2013T2,4886.0,4694.0,-47.0,0.0,-47.0
 43,social,2013T3,4694.0,4779.0,-66.0,0.0,-66.0
@@ -9279,6 +9450,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 43,social,2025T4,7804.0,7983.0,-6.0,0.0,-6.0
 43,social,2026T1,7983.0,8281.0,-7.0,0.0,-7.0
 43,social,2026T2,8281.0,8223.0,-27.0,0.0,-27.0
+43,social,2026T3,8223.0,8649.0,-4.0,0.0,-4.0
 44,civil,2013T1,1253.0,1158.0,0.0,,
 44,civil,2013T2,1158.0,1089.0,-14.0,0.0,-14.0
 44,civil,2013T3,1089.0,1161.0,0.0,0.0,0.0
@@ -9333,6 +9505,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 44,civil,2025T4,2279.0,2267.0,129.0,0.0,129.0
 44,civil,2026T1,2267.0,2509.0,3.0,0.0,3.0
 44,civil,2026T2,2509.0,2398.0,21.0,0.0,21.0
+44,civil,2026T3,2398.0,2428.0,0.0,0.0,0.0
 44,contencioso,2013T1,61.0,34.0,0.0,,
 44,contencioso,2013T2,34.0,35.0,-1.0,0.0,-1.0
 44,contencioso,2013T3,35.0,41.0,-2.0,0.0,-2.0
@@ -9387,6 +9560,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 44,contencioso,2025T4,89.0,115.0,0.0,0.0,0.0
 44,contencioso,2026T1,115.0,141.0,10.0,0.0,10.0
 44,contencioso,2026T2,141.0,154.0,0.0,0.0,0.0
+44,contencioso,2026T3,154.0,156.0,-15.0,0.0,-15.0
 44,mercantil,2013T1,63.0,79.0,0.0,,
 44,mercantil,2013T2,79.0,83.0,0.0,0.0,0.0
 44,mercantil,2013T3,83.0,89.0,-1.0,0.0,-1.0
@@ -9441,6 +9615,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 44,mercantil,2025T4,86.0,110.0,25.0,0.0,25.0
 44,mercantil,2026T1,110.0,90.0,0.0,0.0,0.0
 44,mercantil,2026T2,90.0,103.0,0.0,0.0,0.0
+44,mercantil,2026T3,103.0,133.0,0.0,0.0,0.0
 44,social,2013T1,131.0,157.0,0.0,,
 44,social,2013T2,157.0,120.0,0.0,0.0,0.0
 44,social,2013T3,120.0,160.0,0.0,0.0,0.0
@@ -9495,6 +9670,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 44,social,2025T4,268.0,238.0,-6.0,0.0,-6.0
 44,social,2026T1,238.0,210.0,-5.0,0.0,-5.0
 44,social,2026T2,210.0,218.0,-5.0,0.0,-5.0
+44,social,2026T3,218.0,364.0,-5.0,0.0,-5.0
 45,civil,2013T1,18907.0,17502.0,22.0,,
 45,civil,2013T2,17502.0,16716.0,-61.0,0.0,-61.0
 45,civil,2013T3,16716.0,16806.0,120.0,0.0,120.0
@@ -9549,6 +9725,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 45,civil,2025T4,53905.0,52924.0,-1191.0,0.0,-1191.0
 45,civil,2026T1,52924.0,54421.0,-757.0,0.0,-757.0
 45,civil,2026T2,54421.0,55017.0,89.0,0.0,89.0
+45,civil,2026T3,55005.0,58989.0,39.0,-12.0,27.0
 45,contencioso,2013T1,2965.0,2845.0,1.0,,
 45,contencioso,2013T2,2845.0,2727.0,0.0,0.0,0.0
 45,contencioso,2013T3,2727.0,2689.0,1.0,0.0,1.0
@@ -9603,6 +9780,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 45,contencioso,2025T4,1995.0,2105.0,5.0,0.0,5.0
 45,contencioso,2026T1,2105.0,2141.0,0.0,0.0,0.0
 45,contencioso,2026T2,2141.0,2195.0,2.0,0.0,2.0
+45,contencioso,2026T3,2195.0,2410.0,0.0,0.0,0.0
 45,mercantil,2013T1,960.0,984.0,0.0,,
 45,mercantil,2013T2,984.0,998.0,0.0,0.0,0.0
 45,mercantil,2013T3,998.0,998.0,0.0,0.0,0.0
@@ -9657,6 +9835,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 45,mercantil,2025T4,2345.0,2383.0,-9.0,0.0,-9.0
 45,mercantil,2026T1,2383.0,2413.0,-2.0,0.0,-2.0
 45,mercantil,2026T2,2413.0,2594.0,-1.0,0.0,-1.0
+45,mercantil,2026T3,2594.0,2721.0,-3.0,0.0,-3.0
 45,social,2013T1,5816.0,5703.0,-98.0,,
 45,social,2013T2,5703.0,4970.0,-330.0,0.0,-330.0
 45,social,2013T3,4970.0,4334.0,-906.0,0.0,-906.0
@@ -9711,6 +9890,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 45,social,2025T4,3541.0,3314.0,151.0,0.0,151.0
 45,social,2026T1,3314.0,3228.0,-16.0,0.0,-16.0
 45,social,2026T2,3228.0,3130.0,-15.0,0.0,-15.0
+45,social,2026T3,3130.0,3815.0,-20.0,0.0,-20.0
 46,civil,2013T1,63215.0,58125.0,540.0,,
 46,civil,2013T2,58125.0,56355.0,-59.0,0.0,-59.0
 46,civil,2013T3,56355.0,57871.0,-508.0,0.0,-508.0
@@ -9765,6 +9945,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 46,civil,2025T4,122915.0,118671.0,978.0,0.0,978.0
 46,civil,2026T1,118671.0,119811.0,393.0,0.0,393.0
 46,civil,2026T2,119811.0,119535.0,408.0,0.0,408.0
+46,civil,2026T3,119535.0,124112.0,-370.0,0.0,-370.0
 46,contencioso,2013T1,6868.0,6190.0,39.0,,
 46,contencioso,2013T2,6190.0,5892.0,53.0,0.0,53.0
 46,contencioso,2013T3,5892.0,6029.0,36.0,0.0,36.0
@@ -9819,6 +10000,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 46,contencioso,2025T4,3214.0,3361.0,73.0,0.0,73.0
 46,contencioso,2026T1,3361.0,3306.0,17.0,0.0,17.0
 46,contencioso,2026T2,3306.0,3395.0,101.0,0.0,101.0
+46,contencioso,2026T3,3395.0,3715.0,89.0,0.0,89.0
 46,mercantil,2013T1,3418.0,3479.0,2.0,,
 46,mercantil,2013T2,3479.0,3445.0,1.0,0.0,1.0
 46,mercantil,2013T3,3445.0,3492.0,-23.0,0.0,-23.0
@@ -9873,6 +10055,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 46,mercantil,2025T4,3947.0,3818.0,-5.0,0.0,-5.0
 46,mercantil,2026T1,3818.0,3863.0,-11.0,0.0,-11.0
 46,mercantil,2026T2,3863.0,3961.0,8.0,0.0,8.0
+46,mercantil,2026T3,3961.0,4890.0,373.0,0.0,373.0
 46,social,2013T1,17823.0,19225.0,-120.0,,
 46,social,2013T2,19225.0,19403.0,-1124.0,0.0,-1124.0
 46,social,2013T3,19403.0,20813.0,-777.0,0.0,-777.0
@@ -9927,6 +10110,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 46,social,2025T4,31243.0,32450.0,-56.0,0.0,-56.0
 46,social,2026T1,32450.0,33881.0,-111.0,0.0,-111.0
 46,social,2026T2,33881.0,35174.0,-124.0,0.0,-124.0
+46,social,2026T3,35174.0,38285.0,59.0,0.0,59.0
 47,civil,2013T1,7426.0,6001.0,-176.0,,
 47,civil,2013T2,6001.0,5999.0,-186.0,0.0,-186.0
 47,civil,2013T3,5999.0,6744.0,39.0,0.0,39.0
@@ -9981,6 +10165,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 47,civil,2025T4,21821.0,19136.0,-189.0,0.0,-189.0
 47,civil,2026T1,19136.0,19855.0,277.0,0.0,277.0
 47,civil,2026T2,19855.0,20344.0,39.0,0.0,39.0
+47,civil,2026T3,20344.0,18581.0,-3029.0,0.0,-3029.0
 47,contencioso,2013T1,1691.0,1336.0,0.0,,
 47,contencioso,2013T2,1336.0,1151.0,2.0,0.0,2.0
 47,contencioso,2013T3,1151.0,1167.0,4.0,0.0,4.0
@@ -10035,6 +10220,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 47,contencioso,2025T4,559.0,500.0,2.0,0.0,2.0
 47,contencioso,2026T1,500.0,406.0,0.0,0.0,0.0
 47,contencioso,2026T2,406.0,434.0,0.0,0.0,0.0
+47,contencioso,2026T3,434.0,485.0,-1.0,0.0,-1.0
 47,mercantil,2013T1,436.0,461.0,0.0,,
 47,mercantil,2013T2,461.0,476.0,4.0,0.0,4.0
 47,mercantil,2013T3,476.0,492.0,5.0,0.0,5.0
@@ -10089,6 +10275,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 47,mercantil,2025T4,1189.0,1087.0,-1.0,0.0,-1.0
 47,mercantil,2026T1,1087.0,839.0,0.0,0.0,0.0
 47,mercantil,2026T2,839.0,925.0,99.0,0.0,99.0
+47,mercantil,2026T3,925.0,1118.0,-2.0,0.0,-2.0
 47,social,2013T1,4190.0,4169.0,0.0,,
 47,social,2013T2,4169.0,4547.0,1.0,0.0,1.0
 47,social,2013T3,4547.0,4577.0,0.0,0.0,0.0
@@ -10143,6 +10330,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 47,social,2025T4,4306.0,4071.0,1.0,0.0,1.0
 47,social,2026T1,4071.0,3973.0,-6.0,0.0,-6.0
 47,social,2026T2,3973.0,3912.0,4.0,0.0,4.0
+47,social,2026T3,3912.0,4520.0,1.0,0.0,1.0
 48,civil,2013T1,15911.0,14044.0,-73.0,,
 48,civil,2013T2,14044.0,13609.0,170.0,0.0,170.0
 48,civil,2013T3,13609.0,13808.0,3.0,0.0,3.0
@@ -10197,6 +10385,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 48,civil,2025T4,50465.0,48700.0,166.0,0.0,166.0
 48,civil,2026T1,48700.0,48067.0,-203.0,0.0,-203.0
 48,civil,2026T2,48067.0,48029.0,-30.0,0.0,-30.0
+48,civil,2026T3,48029.0,48770.0,-28.0,0.0,-28.0
 48,contencioso,2013T1,1849.0,1582.0,5.0,,
 48,contencioso,2013T2,1582.0,1551.0,26.0,0.0,26.0
 48,contencioso,2013T3,1551.0,1661.0,72.0,0.0,72.0
@@ -10251,6 +10440,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 48,contencioso,2025T4,1305.0,1298.0,0.0,0.0,0.0
 48,contencioso,2026T1,1298.0,1266.0,1.0,0.0,1.0
 48,contencioso,2026T2,1266.0,1143.0,-2.0,0.0,-2.0
+48,contencioso,2026T3,1143.0,1197.0,66.0,0.0,66.0
 48,mercantil,2013T1,1092.0,1123.0,0.0,,
 48,mercantil,2013T2,1123.0,1186.0,0.0,0.0,0.0
 48,mercantil,2013T3,1186.0,1213.0,0.0,0.0,0.0
@@ -10305,6 +10495,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 48,mercantil,2025T4,911.0,790.0,10.0,0.0,10.0
 48,mercantil,2026T1,790.0,918.0,-1.0,0.0,-1.0
 48,mercantil,2026T2,918.0,876.0,14.0,0.0,14.0
+48,mercantil,2026T3,876.0,1055.0,-1.0,0.0,-1.0
 48,social,2013T1,5268.0,5846.0,-15.0,,
 48,social,2013T2,5846.0,6972.0,-15.0,0.0,-15.0
 48,social,2013T3,6972.0,9403.0,-3.0,0.0,-3.0
@@ -10359,6 +10550,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 48,social,2025T4,13758.0,13615.0,-10.0,0.0,-10.0
 48,social,2026T1,13615.0,13778.0,51.0,0.0,51.0
 48,social,2026T2,13778.0,13928.0,85.0,0.0,85.0
+48,social,2026T3,13928.0,14553.0,21.0,0.0,21.0
 49,civil,2013T1,3219.0,2538.0,-221.0,,
 49,civil,2013T2,2538.0,2443.0,2.0,0.0,2.0
 49,civil,2013T3,2443.0,2774.0,8.0,0.0,8.0
@@ -10629,6 +10821,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 50,civil,2025T4,31248.0,30125.0,-117.0,0.0,-117.0
 50,civil,2026T1,30125.0,32242.0,15.0,0.0,15.0
 50,civil,2026T2,32242.0,32677.0,-148.0,0.0,-148.0
+50,civil,2026T3,32677.0,33901.0,-43.0,0.0,-43.0
 50,contencioso,2013T1,1521.0,1232.0,2.0,,
 50,contencioso,2013T2,1232.0,992.0,0.0,0.0,0.0
 50,contencioso,2013T3,992.0,1051.0,0.0,0.0,0.0
@@ -10683,6 +10876,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 50,contencioso,2025T4,1525.0,1509.0,3.0,0.0,3.0
 50,contencioso,2026T1,1509.0,1501.0,0.0,0.0,0.0
 50,contencioso,2026T2,1501.0,1482.0,-1.0,0.0,-1.0
+50,contencioso,2026T3,1482.0,1591.0,-2.0,0.0,-2.0
 50,mercantil,2013T1,1275.0,1152.0,-1.0,,
 50,mercantil,2013T2,1152.0,1158.0,-3.0,0.0,-3.0
 50,mercantil,2013T3,1158.0,1256.0,89.0,0.0,89.0
@@ -10737,6 +10931,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 50,mercantil,2025T4,1178.0,1206.0,1.0,0.0,1.0
 50,mercantil,2026T1,1206.0,1176.0,-2.0,0.0,-2.0
 50,mercantil,2026T2,1176.0,1153.0,-101.0,0.0,-101.0
+50,mercantil,2026T3,1153.0,1164.0,39.0,0.0,39.0
 50,social,2013T1,6090.0,6494.0,1.0,,
 50,social,2013T2,6494.0,6874.0,12.0,0.0,12.0
 50,social,2013T3,6874.0,7675.0,7.0,0.0,7.0
@@ -10791,6 +10986,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 50,social,2025T4,5989.0,5815.0,-8.0,0.0,-8.0
 50,social,2026T1,5815.0,5681.0,-6.0,0.0,-6.0
 50,social,2026T2,5681.0,5658.0,-1.0,0.0,-1.0
+50,social,2026T3,5658.0,6275.0,-12.0,0.0,-12.0
 51,civil,2013T1,1348.0,1090.0,-4.0,,
 51,civil,2013T2,1090.0,976.0,-17.0,0.0,-17.0
 51,civil,2013T3,976.0,1055.0,39.0,0.0,39.0
@@ -10845,6 +11041,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 51,civil,2025T4,2536.0,2626.0,0.0,0.0,0.0
 51,civil,2026T1,2626.0,2888.0,39.0,0.0,39.0
 51,civil,2026T2,2888.0,2990.0,0.0,0.0,0.0
+51,civil,2026T3,2990.0,3275.0,-60.0,0.0,-60.0
 51,contencioso,2013T1,349.0,216.0,0.0,,
 51,contencioso,2013T2,216.0,247.0,0.0,0.0,0.0
 51,contencioso,2013T3,247.0,316.0,0.0,0.0,0.0
@@ -10899,6 +11096,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 51,contencioso,2025T4,293.0,373.0,0.0,0.0,0.0
 51,contencioso,2026T1,373.0,489.0,0.0,0.0,0.0
 51,contencioso,2026T2,489.0,668.0,0.0,0.0,0.0
+51,contencioso,2026T3,668.0,789.0,0.0,0.0,0.0
 51,mercantil,2013T1,19.0,14.0,0.0,,
 51,mercantil,2013T2,14.0,14.0,0.0,0.0,0.0
 51,mercantil,2013T3,14.0,14.0,0.0,0.0,0.0
@@ -10953,6 +11151,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 51,mercantil,2025T4,10.0,9.0,0.0,0.0,0.0
 51,mercantil,2026T1,9.0,13.0,0.0,0.0,0.0
 51,mercantil,2026T2,13.0,15.0,0.0,0.0,0.0
+51,mercantil,2026T3,15.0,8.0,-9.0,0.0,-9.0
 51,social,2013T1,191.0,176.0,-46.0,,
 51,social,2013T2,176.0,160.0,-11.0,0.0,-11.0
 51,social,2013T3,160.0,218.0,-20.0,0.0,-20.0
@@ -11007,6 +11206,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 51,social,2025T4,624.0,631.0,-6.0,0.0,-6.0
 51,social,2026T1,631.0,686.0,-10.0,0.0,-10.0
 51,social,2026T2,686.0,757.0,0.0,0.0,0.0
+51,social,2026T3,757.0,700.0,0.0,0.0,0.0
 52,civil,2013T1,1224.0,945.0,-24.0,,
 52,civil,2013T2,945.0,918.0,1.0,0.0,1.0
 52,civil,2013T3,918.0,957.0,40.0,0.0,40.0
@@ -11061,6 +11261,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 52,civil,2025T4,4752.0,4698.0,3.0,0.0,3.0
 52,civil,2026T1,4698.0,4482.0,0.0,0.0,0.0
 52,civil,2026T2,4482.0,4299.0,-2.0,0.0,-2.0
+52,civil,2026T3,4299.0,4305.0,0.0,0.0,0.0
 52,contencioso,2013T1,375.0,408.0,7.0,,
 52,contencioso,2013T2,408.0,377.0,-14.0,0.0,-14.0
 52,contencioso,2013T3,377.0,408.0,3.0,0.0,3.0
@@ -11115,6 +11316,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 52,contencioso,2025T4,327.0,291.0,1.0,0.0,1.0
 52,contencioso,2026T1,291.0,305.0,-1.0,0.0,-1.0
 52,contencioso,2026T2,305.0,297.0,0.0,0.0,0.0
+52,contencioso,2026T3,297.0,324.0,-2.0,0.0,-2.0
 52,mercantil,2013T1,17.0,16.0,0.0,,
 52,mercantil,2013T2,16.0,15.0,0.0,0.0,0.0
 52,mercantil,2013T3,15.0,15.0,0.0,0.0,0.0
@@ -11169,6 +11371,7 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 52,mercantil,2025T4,156.0,175.0,0.0,0.0,0.0
 52,mercantil,2026T1,175.0,185.0,0.0,0.0,0.0
 52,mercantil,2026T2,185.0,164.0,-24.0,0.0,-24.0
+52,mercantil,2026T3,164.0,170.0,0.0,0.0,0.0
 52,social,2013T1,454.0,521.0,-8.0,,
 52,social,2013T2,521.0,710.0,-92.0,0.0,-92.0
 52,social,2013T3,710.0,670.0,-279.0,0.0,-279.0
@@ -11223,3 +11426,4 @@ provincia,area,periodo,pend_ini,pend_fin,ajustes,salto_stock,cambio_no_explicado
 52,social,2025T4,2564.0,3742.0,154.0,0.0,154.0
 52,social,2026T1,3742.0,4023.0,-10.0,0.0,-10.0
 52,social,2026T2,4023.0,4038.0,1.0,0.0,1.0
+52,social,2026T3,4038.0,3951.0,0.0,0.0,0.0

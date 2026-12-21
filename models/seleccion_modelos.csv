@@ -1,9 +1,9 @@
 var,h,modelo,WAPE_val_%,n_val,WAPE_por_defecto_%,mejor_alternativa,WAPE_mejor_alternativa_%,motivo
-ingresados,1,Ensamblado ponderado,12.651965995816806,1664,12.651965995816806,Media Ridge + SARIMA,12.660963913189132,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
-ingresados,2,Ensamblado ponderado,13.192058508941086,1664,13.192058508941086,HGB (judicial),13.238570112030065,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
-ingresados,3,Ensamblado ponderado,14.322267175517158,1664,14.322267175517158,Jerarquico Top-Down,13.341066873047781,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
-ingresados,4,Jerarquico Top-Down,14.035529690509565,1664,14.846813939703429,Jerarquico Top-Down,14.035529690509565,supera al ensamblado con prob. 0.99
-resueltos,1,Media Ridge + SARIMA,8.65188757180928,1664,9.189350281675997,Media Ridge + SARIMA,8.65188757180928,supera al ensamblado con prob. 1.00
-resueltos,2,Ensamblado ponderado,11.197258281911362,1664,11.197258281911362,Ridge (judicial),10.816267746859559,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
-resueltos,3,Ensamblado ponderado,13.149553304077397,1664,13.149553304077397,Ridge (judicial),12.20159366259965,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
-resueltos,4,Ridge (judicial + nacional),12.372367451278631,1664,13.744526170393376,Ridge (judicial + nacional),12.372367451278631,supera al ensamblado con prob. 0.98
+ingresados,1,Ensamblado ponderado,12.651965995816852,1664,12.651965995816852,Media Ridge + SARIMA,12.660963913189125,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
+ingresados,2,Ensamblado ponderado,13.192058508941095,1664,13.192058508941095,HGB (judicial),13.238570112030065,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
+ingresados,3,Ensamblado ponderado,14.322267175517108,1664,14.322267175517108,Jerarquico Top-Down,13.34106687304779,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
+ingresados,4,Jerarquico Top-Down,14.035529690509563,1664,14.846813939703392,Jerarquico Top-Down,14.035529690509563,supera al ensamblado con prob. 0.99
+resueltos,1,Media Ridge + SARIMA,8.651887571809281,1664,9.189350281676006,Media Ridge + SARIMA,8.651887571809281,supera al ensamblado con prob. 1.00
+resueltos,2,Ensamblado ponderado,11.197258281911392,1664,11.197258281911392,Ridge (judicial),10.816267746859554,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
+resueltos,3,Ensamblado ponderado,13.149553304077386,1664,13.149553304077386,Ridge (judicial),12.201593662599654,"por defecto (ninguna alternativa mejora con prob. ≥ 0,90)"
+resueltos,4,Ridge (judicial + nacional),12.372367451278976,1664,13.744526170393387,Ridge (judicial + nacional),12.372367451278976,supera al ensamblado con prob. 0.98

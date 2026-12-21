@@ -1,9 +1,9 @@
 var,h,modelo,WAPE_%
-ingresados,1,Ensamblado ponderado,12.651965995816806
-ingresados,2,Ensamblado ponderado,13.192058508941086
+ingresados,1,Ensamblado ponderado,12.651965995816852
+ingresados,2,Ensamblado ponderado,13.192058508941095
 ingresados,3,CatBoost (judicial + nacional + EPA),13.219184780652977
 ingresados,4,CatBoost (judicial + nacional),12.592179095939503
-resueltos,1,Media Ridge + SARIMA,8.65188757180928
-resueltos,2,Ridge (judicial),10.816267746859559
-resueltos,3,Ridge (judicial),12.20159366259965
-resueltos,4,Ridge (judicial + nacional),12.372367451278631
+resueltos,1,Media Ridge + SARIMA,8.651887571809281
+resueltos,2,Ridge (judicial),10.816267746859554
+resueltos,3,Ridge (judicial),12.201593662599654
+resueltos,4,Ridge (judicial + nacional),12.372367451278976
