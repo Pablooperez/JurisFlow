@@ -46,7 +46,9 @@ def tiempo_absorcion_meses(stock_inicial: float, res_trimestrales: np.ndarray) -
     Incorpora la estacionalidad trimestral (p. ej. caída de agosto en T3) y devuelve
     `(meses, extrapolado)` donde `extrapolado=True` indica que supera el horizonte de 12 meses.
     """
-    if not np.isfinite(stock_inicial) or stock_inicial <= 0:
+    if not np.isfinite(stock_inicial):
+        return np.nan, False
+    if stock_inicial <= 0:
         return 0.0, False
     res = np.asarray(res_trimestrales, dtype=float)
     valid = res[np.isfinite(res) & (res > 0)]
@@ -187,11 +189,11 @@ def fila_comparativa(p: str, a: str, h_ref: int):
         "cod_prov": p,
         "Provincia": D.CATALOGO_PROVINCIAS[p],
         "Órganos": int(s_["organos"]) if np.isfinite(s_["organos"]) else None,
-        "Bolsa actual": round(s_["pend_fin"]),
+        "Bolsa actual": round(s_["pend_fin"]) if np.isfinite(s_["pend_fin"]) else None,
         "Pendientes / órgano": round(s_["pendientes_por_organo"]) if np.isfinite(s_["pendientes_por_organo"]) else None,
         "Ventana resolución (meses)": round(t_abs, 1) if np.isfinite(t_abs) else None,
-        "Variación bolsa %": round(100 * (pp["P_pred"] / pp["P_t"] - 1), 1) if pp["P_t"] > 0 else None,
-        "Tasa resolución": round(s_["tasa_resolucion"], 2),
+        "Variación bolsa %": round(100 * (pp["P_pred"] / pp["P_t"] - 1), 1) if np.isfinite(pp["P_t"]) and pp["P_t"] > 0 and np.isfinite(pp["P_pred"]) else None,
+        "Tasa resolución": round(s_["tasa_resolucion"], 2) if np.isfinite(s_["tasa_resolucion"]) else None,
         "Diagnóstico": R.lectura_conjunta(sg["dem"], sg["pres"]),
     }
 
@@ -399,6 +401,13 @@ fr = f[f["var"] == "resueltos"].set_index("h").sort_index()
 pe = pend[(pend.provincia == prov) & (pend.area == area)].set_index("h").sort_index()
 last_row = serie[serie.q == LAST].iloc[0]
 P0 = float(last_row["pend_fin"])
+if not np.isfinite(P0):
+    st.title(f"{NOMBRE} · {D.AREAS[area]}")
+    st.warning(
+        f"No hay dato publicado de asuntos pendientes en {meta['ultimo_trimestre_publicado']} "
+        "para esta jurisdicción en la provincia seleccionada."
+    )
+    st.stop()
 n_org = int(last_row["organos"]) if np.isfinite(last_row["organos"]) else None
 fut_q = [LAST + h for h in range(1, 5)]
 traj = T.simulate(P0, fi["y_pred"].to_numpy(), fr["y_pred"].to_numpy(), vecs, area)
